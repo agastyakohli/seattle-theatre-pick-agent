@@ -157,7 +157,7 @@ def is_ticketing_host(host):
     host = (host or "").casefold().removeprefix("www.")
     return any(domain in host for domain in (
         "eventbrite.", "ticketmaster.", "showclix.", "brownpapertickets.",
-        "ticketweb.", "tixr.", "universe.com", "etix.com", "seetickets.", "ludus.com"
+        "ticketweb.", "tixr.", "universe.com", "etix.com", "seetickets.", "ludus.com", "evvnt.com"
     ))
 
 
@@ -508,8 +508,12 @@ def extract(source):
         venue_node = node.select_one('[itemprop="location"], .venue, .event-venue')
         desc_node = node.select_one('[itemprop="description"], .event-description')
         producer_node = node.select_one("[itemprop=organizer], .organizer, .presented-by, .producer")
-        results.append({"title":title, "start_date":start, "end_date":start,
-          "performance_dates":[start], "venue":clean(venue_node) if venue_node else "",
+        discovery_only = bool(source.get("discovery_only"))
+        results.append({"title":title,
+          "start_date":None if discovery_only else start,
+          "end_date":None if discovery_only else start,
+          "performance_dates":[] if discovery_only else [start],
+          "venue":clean(venue_node) if venue_node else "",
           "producer":clean(producer_node) if producer_node else "",
           "description":clean(desc_node)[:600] if desc_node else "",
           "url":urljoin(source["url"], anchor["href"]) if anchor and anchor.get("href") else source["url"],
@@ -524,6 +528,10 @@ def extract(source):
               "performance_dates":[], "venue":"", "producer":"", "description":summary[:600], "url":entry.get("link", source["url"]),
               "source":source["name"]})
     for item in results:
+        # Aggregator organization names are not the producing company.
+        if (source.get("producer_type") == "aggregator"
+                and clean(item.get("producer")).casefold() == clean(source.get("name")).casefold()):
+            item["producer"] = ""
         event_url = item.get("event_url") or item.get("url") or source["url"]
         item["source_priority"] = source.get("priority", 3)
         if source.get("producer") and not item.get("producer"):
@@ -563,6 +571,11 @@ def verify_discovery_schedule(item):
             path = parsed.path.strip("/").casefold()
             if path in ("", "holiday", "events", "browse"):
                 return False
+        # EVVNT organization pages are generic producer calendars, not
+        # show-specific schedules; dates from unrelated productions must not
+        # verify the BroadwayWorld lead being checked.
+        if host.endswith("evvnt.com") and re.search(r"/(?:organizations|organizers)/", parsed.path, re.I):
+            return False
         return True
 
     def fetch(url):
@@ -1095,6 +1108,7 @@ def main():
     discovery_leads = [item for item in found if item.get("source") == "BroadwayWorld Seattle Regional Shows"]
     verified_leads = 0
     discovery_leads.sort(key=lambda item: (item.get("run_end_date") or "9999-12-31", item.get("run_start_date") or "9999-12-31"))
+    verified_discovery_ids = set()
     for lead in discovery_leads[:20]:
         occurrences = verify_discovery_schedule(lead)
         if occurrences:
@@ -1104,10 +1118,34 @@ def main():
             lead["performance_occurrences"] = occurrences
             lead["event_url"] = lead.get("producer_url") or lead.get("verified_schedule_url") or lead.get("event_url")
             lead["url"] = lead["event_url"]
+            verified_discovery_ids.add(identity(lead["title"], lead.get("producer") or lead.get("venue", "")))
             verified_leads += 1
+        else:
+            # A generic card date/run range is not an actual performance date.
+            lead["performance_dates"] = []
+            lead["start_date"] = None
+            lead["end_date"] = None
+            lead["performance_occurrences"] = []
     print("DISCOVERY SCHEDULE SUMMARY:", min(20, len(discovery_leads)), "of", len(discovery_leads), "leads checked;",
           verified_leads, "productions with explicit dates verified")
+    # Repair legacy records where TPS was incorrectly treated as the producer.
+    for prior in productions:
+        if (clean(prior.get("producer")).casefold() == "theatre puget sound"
+                and "Theatre Puget Sound Community Events Calendar" in (prior.get("sources") or [])):
+            prior["producer"] = ""
+            prior["producer_type"] = "aggregator"
     productions = merge(productions, found)
+    # Unverified BroadwayWorld-only records must not retain dates previously
+    # harvested from generic listing cards or stale saved inventory.
+    for production in productions:
+        sources = set(production.get("sources") or [])
+        if ("BroadwayWorld Seattle Regional Shows" in sources
+                and not (sources - {"BroadwayWorld Seattle Regional Shows"})
+                and production.get("id") not in verified_discovery_ids):
+            production["performance_dates"] = []
+            production["start_date"] = None
+            production["end_date"] = None
+            production["performance_occurrences"] = []
     # Apply verified metadata corrections before producer-diversity selection.
     for production in productions:
         for override in CFG.get("production_overrides", []):
