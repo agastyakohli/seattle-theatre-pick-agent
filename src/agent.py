@@ -19,6 +19,7 @@ CFG = json.loads((ROOT / "config/sources.json").read_text())
 DATA = ROOT / "data"
 TZ = ZoneInfo(CFG.get("timezone", "America/Los_Angeles"))
 HEADERS = {"User-Agent": "SeattleTheatrePickBot/1.0 (community theatre calendar)"}
+MAX_DESCRIPTION_CHARS = 2000
 
 def clean(value):
     # Avoid parsing plain URLs as HTML; this also prevents noisy BeautifulSoup warnings.
@@ -130,7 +131,7 @@ def parse_ai1ec_ical(text, source):
         end_dt = parse_ical_value(end_raw, end_params) if end_raw else None
         url = ical_unescape(first("URL")[0]) or source["url"]
         location = clean(ical_unescape(first("LOCATION")[0]))
-        description = clean(ical_unescape(first("DESCRIPTION")[0]))[:600]
+        description = clean(ical_unescape(first("DESCRIPTION")[0]))[:MAX_DESCRIPTION_CHARS]
         categories = clean(ical_unescape(first("CATEGORIES")[0]))
         results.append({
             "title": title, "start_date": future_dates[0],
@@ -257,7 +258,7 @@ def event_links(event_url, fallback=None, item=None):
             if not ticket_url and (any(term in host for term in ("eventbrite.", "ticketmaster.", "showclix.", "brownpapertickets.")) or any(term in label for term in ("buy tickets", "get tickets", "tickets"))):
                 ticket_url = href
         if item is not None and page_description:
-            item["description"] = page_description[:600]
+            item["description"] = page_description[:MAX_DESCRIPTION_CHARS]
         # If this is a producer's own event URL (as configured), retain that
         # specific event link even when the site redirects to a ticketing host.
         original_host = urlparse(event_url).netloc.casefold()
@@ -373,7 +374,7 @@ def event_links(event_url, fallback=None, item=None):
                             if obj.get("description"):
                                 official_description = clean(obj["description"])
             if official_description:
-                item["description"] = official_description[:600]
+                item["description"] = official_description[:MAX_DESCRIPTION_CHARS]
         except Exception as exc:
             print("OFFICIAL SHOW ENRICHMENT WARNING:", str(exc))
     return producer_url or ticket_url or event_url or fallback, producer_url, ticket_url
@@ -483,7 +484,7 @@ def extract(source):
                           "end_date":None if discovery_only else end,
                           "performance_dates":[] if discovery_only else [start],
                           "venue":clean(venue), "producer":clean(producer),
-                          "description":clean(obj.get("description"))[:600],
+                          "description":clean(obj.get("description"))[:MAX_DESCRIPTION_CHARS],
                           "url":link, "event_url":link, "source":source["name"]}
                         if end and start and end > start:
                             event_item["run_start_date"] = start
@@ -515,7 +516,7 @@ def extract(source):
           "performance_dates":[] if discovery_only else [start],
           "venue":clean(venue_node) if venue_node else "",
           "producer":clean(producer_node) if producer_node else "",
-          "description":clean(desc_node)[:600] if desc_node else "",
+          "description":clean(desc_node)[:MAX_DESCRIPTION_CHARS] if desc_node else "",
           "url":urljoin(source["url"], anchor["href"]) if anchor and anchor.get("href") else source["url"],
           "source":source["name"]})
     # Feed entries are discovery leads; published dates are not performance dates,
@@ -525,7 +526,7 @@ def extract(source):
         for entry in feed.entries:
             summary = clean(entry.get("summary", ""))
             results.append({"title":clean(entry.get("title")), "start_date":None, "end_date":None,
-              "performance_dates":[], "venue":"", "producer":"", "description":summary[:600], "url":entry.get("link", source["url"]),
+              "performance_dates":[], "venue":"", "producer":"", "description":summary[:MAX_DESCRIPTION_CHARS], "url":entry.get("link", source["url"]),
               "source":source["name"]})
     for item in results:
         # Aggregator organization names are not the producing company.
@@ -1187,7 +1188,9 @@ def main():
             continue
         if published_date.toordinal() >= recent_cutoff:
             key = producer_key(entry)
-            if key:
+            # Union Arts Center is a venue, not a single producing company.
+            # Do not let its recent appearance suppress another UAC production.
+            if key and "union arts center" not in key:
                 recent_producers.add(key)
 
     for p in productions:
@@ -1222,7 +1225,8 @@ def main():
             print("SKIPPED MUSIC CONCERT:", p.get("title", "(untitled)"), "-", music_reason)
             continue
         key = producer_key(p)
-        if key and key in recent_producers:
+        is_uac_venue = "union arts center" in key
+        if key and key in recent_producers and not is_uac_venue:
             print("SKIPPED FOR PRODUCER VARIETY:", p.get("title", "(untitled)"), "-", p.get("producer") or p.get("venue"))
             continue
         candidates.append(p)
