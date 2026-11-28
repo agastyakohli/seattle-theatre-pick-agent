@@ -7,7 +7,8 @@
       "url": "https://theatrepugetsound.org/community-events-calendar/",
       "type": "html",
       "enabled": true,
-      "priority": 1
+      "priority": 1,
+      "producer_type": "aggregator"
     },
     {
       "name": "NWTheatre Calendar",
