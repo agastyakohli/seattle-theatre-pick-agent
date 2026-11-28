@@ -5876,7 +5876,7 @@
   {
     "title": "Christmastown",
     "start_date": "2026-11-27",
-    "end_date": "2026-12-13",
+    "end_date": "2026-12-17",
     "performance_dates": [
       "2026-11-27",
       "2026-11-28",
@@ -5888,7 +5888,8 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-12",
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-17"
     ],
     "venue": "Jefferson Street Arts Center",
     "producer": "Jefferson Street Arts Center",
@@ -5948,6 +5949,10 @@
       },
       {
         "date": "2026-12-13",
+        "event_url": "https://tickets.evvnt.com/organizations/battleground-productions?fbclid=IwY2xjawVtj-xleHRuA2FlbQIxMABwZG9mBWJyaWQRMWFKQXpya0VuM1pOQ3V6S09zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfV-14TlsFq4MBzLR-0NcdoPv9Q16VHbEJldh3EUbrC4MmphdENZuTJW1THdY_aem_Ajqwq3xW5kcpTtPMuAJa0w"
+      },
+      {
+        "date": "2026-12-17",
         "event_url": "https://tickets.evvnt.com/organizations/battleground-productions?fbclid=IwY2xjawVtj-xleHRuA2FlbQIxMABwZG9mBWJyaWQRMWFKQXpya0VuM1pOQ3V6S09zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfV-14TlsFq4MBzLR-0NcdoPv9Q16VHbEJldh3EUbrC4MmphdENZuTJW1THdY_aem_Ajqwq3xW5kcpTtPMuAJa0w"
       }
     ],
@@ -6023,14 +6028,14 @@
     ],
     "venue": "Unexpected Productions",
     "producer": "Unexpected Productions",
-    "description": "It's part holiday concert, part Hallmark movie parody, and completely unpredictable! A hilarious, completely improvised holiday musical where your suggestions inspire the fun",
-    "url": "https://www.broadwayworld.com/seattle/regional/Fa-la-la-la-laha-ha-ha-haA-Holiday-Improvised-Musical-Extravaganza--4418620",
+    "description": "A Hallmark holiday movie gone hilariously off-script! Join Unexpected Productions for a festive musical comedy where every romantic mishap, outrageous plot twist, and original song is completely improvised from audience suggestions. A Seattle holiday favorite since 2022, this one-of-a-kind show deli",
+    "url": "https://www.eventbrite.com/e/1988213191176?aff=oddtdtcreator",
     "event_url": "https://www.broadwayworld.com/seattle/regional/Fa-la-la-la-laha-ha-ha-haA-Holiday-Improvised-Musical-Extravaganza--4418620",
     "run_end_date": "2026-12-19",
     "source_priority": 2,
     "producer_type": "aggregator",
     "producer_url": "",
-    "ticket_url": "",
+    "ticket_url": "https://www.eventbrite.com/e/1988213191176?aff=oddtdtcreator",
     "id": "0f787a3e8561b21f",
     "performance_occurrences": [
       {
@@ -6041,7 +6046,7 @@
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
-    "featured": false
+    "featured": true
   },
   {
     "title": "Atomic Wild",
