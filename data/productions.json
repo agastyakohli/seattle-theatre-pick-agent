@@ -79,7 +79,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": true
+    "featured": true,
+    "producer_type": "aggregator"
   },
   {
     "title": "A Christmas Carol",
@@ -96,14 +97,14 @@
       "2026-12-06"
     ],
     "venue": "Union Arts Center",
-    "producer": "Theatre Puget Sound",
+    "producer": "",
     "description": "A snowy Christmas Eve comes vividly to life, brimming with memorable characters, ghostly apparitions, and visits to the past, present, and future as miserly Ebenezer Scrooge goes on a transformative […] \\n",
     "url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-11-27/",
     "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-11-27/",
     "source_priority": 1,
     "producer_url": "",
     "ticket_url": "",
-    "id": "0ca88efed98a3da3",
+    "id": "59aec8650eeb8757",
     "performance_occurrences": [
       {
         "date": "2026-12-06",
@@ -155,7 +156,8 @@
     ],
     "featured": false,
     "run_end_date": "2026-12-27",
-    "run_end_source": "NWTheatre 2026 Shows directory"
+    "run_end_source": "NWTheatre 2026 Shows directory",
+    "producer_type": "aggregator"
   },
   {
     "title": "Snowed In",
@@ -170,14 +172,14 @@
       "2026-12-06"
     ],
     "venue": "ArtsWest",
-    "producer": "Theatre Puget Sound",
-    "description": "Snowed In is a joyful holiday musical that has become a Seattle theater tradition. Inspired by classic holiday TV specials and musicals about putting on a musical, Snowed In takes […] \\n",
-    "url": "https://theatrepugetsound.org/event/snowed-in/2026-11-28/",
-    "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-11-28/",
-    "source_priority": 1,
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "47b202c1d39eaec8",
+    "producer": "ArtsWest",
+    "description": "Inspired by classic holiday TV specials and musicals about putting on a musical, witness the birth of a new Seattle theater tradition as four of the city’s most beloved musical theater stars take you on a journey of song, dance, friendship, family, and the true meaning of the holidays.",
+    "url": "https://www.artswest.org/events/snowed-in/",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/Snowed-In",
+    "source_priority": 2,
+    "producer_url": "https://www.artswest.org/events/snowed-in/",
+    "ticket_url": "https://theatrepugetsound.org/event/snowed-in/2026-11-29/",
+    "id": "e68819d1dc6f1bdf",
     "performance_occurrences": [
       {
         "date": "2026-12-06",
@@ -206,12 +208,19 @@
       {
         "date": "2026-11-28",
         "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-11-28/"
+      },
+      {
+        "date": "2026-11-28",
+        "event_url": "https://www.broadwayworld.com/seattle/regional/Snowed-In"
       }
     ],
     "sources": [
-      "Theatre Puget Sound Community Events Calendar"
+      "Theatre Puget Sound Community Events Calendar",
+      "BroadwayWorld Seattle Regional Shows"
     ],
-    "featured": false
+    "featured": true,
+    "producer_type": "aggregator",
+    "run_end_date": "2026-12-20"
   },
   {
     "title": "A Klingon Christmas Carol",
@@ -223,14 +232,14 @@
       "2026-12-06"
     ],
     "venue": "Center Theatre at Seattle Center Armory",
-    "producer": "Theatre Puget Sound",
+    "producer": "",
     "description": "Scrooge has no honor, nor any courage. Can three ghosts help him to become the true warrior he ought to be in time to save Tiny Tim from a horrible […] \\n",
     "url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-04/",
     "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-04/",
     "source_priority": 1,
     "producer_url": "",
     "ticket_url": "",
-    "id": "b1385508c6d43b76",
+    "id": "7d8cc63683a75f72",
     "performance_occurrences": [
       {
         "date": "2026-12-06",
@@ -248,7 +257,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "The Dina Martina Christmas Show",
@@ -260,14 +270,14 @@
       "2026-12-06"
     ],
     "venue": "Union Arts Center",
-    "producer": "Theatre Puget Sound",
+    "producer": "",
     "description": "This winter, Dina Martina returns with her annual Christmas extravaganza! A beloved tradition for over 25 years, Dina’s cabaret performance offers a hilarious take on traditional and contemporary holiday tunes, […] \\n",
     "url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-04/",
     "event_url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-04/",
     "source_priority": 1,
     "producer_url": "",
     "ticket_url": "",
-    "id": "53e83cab7796f12e",
+    "id": "c44eb5b592eb61a1",
     "performance_occurrences": [
       {
         "date": "2026-12-06",
@@ -289,7 +299,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "ALL IN: a speakeasy casino…with a supernatural twist!",
@@ -310,14 +321,14 @@
       "2026-12-05"
     ],
     "venue": "1907 3rd Avenue",
-    "producer": "Theatre Puget Sound",
+    "producer": "",
     "description": "Discover unique and interactive projects by Curious Levity, from immersive parties to captivating space markets. Join the adventure today!",
     "url": "https://www.curiouslevity.com/experiences",
     "event_url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2026-10-30/",
     "source_priority": 1,
     "producer_url": "https://www.curiouslevity.com/experiences",
     "ticket_url": "",
-    "id": "a2787b64437ba2f3",
+    "id": "62a34a538b38d66f",
     "performance_occurrences": [
       {
         "date": "2026-12-05",
@@ -371,7 +382,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "नेहा & Neel (Neha and Neel | नेहा और नील)",
@@ -400,14 +412,14 @@
       "2026-12-05"
     ],
     "venue": "Seattle Public Theater",
-    "producer": "Theatre Puget Sound",
+    "producer": "",
     "description": "Seattle Public Theater and Pratidhwani present नेहा & Neel. Neha (नेहा) fears she has failed to pass her language and culture down to her seventeen-year-old son, Neel (नील). A summer […] \\n",
     "url": "https://theatrepugetsound.org/event/%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-neel-neha-and-neel-%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-%e0%a4%94%e0%a4%b0-%e0%a4%a8%e0%a5%80%e0%a4%b2/2026-10-28/",
     "event_url": "https://theatrepugetsound.org/event/%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-neel-neha-and-neel-%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-%e0%a4%94%e0%a4%b0-%e0%a4%a8%e0%a5%80%e0%a4%b2/2026-10-28/",
     "source_priority": 1,
     "producer_url": "",
     "ticket_url": "",
-    "id": "cc3983c894827769",
+    "id": "a272abb2d073074f",
     "performance_occurrences": [
       {
         "date": "2026-12-05",
@@ -493,7 +505,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "Poe Unexpected: Edgar Allan Poe Improvised",
@@ -514,14 +527,14 @@
       "2026-12-05"
     ],
     "venue": "Unexpected Productions Improv",
-    "producer": "Theatre Puget Sound",
+    "producer": "",
     "description": "A hauntingly hilarious Edgar Allan Poe-inspired improv comedy show where gothic mystery, audience suggestions, and Seattle laughs collide. Step into the shadows and uncover the lost tales of Edgar Allan […] \\n",
     "url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-10-30/",
     "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-10-30/",
     "source_priority": 1,
     "producer_url": "",
     "ticket_url": "",
-    "id": "68119a76fddc60e6",
+    "id": "12d0653079a1d050",
     "performance_occurrences": [
       {
         "date": "2026-12-05",
@@ -575,7 +588,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "The Chinese Lady",
@@ -602,14 +616,14 @@
       "2026-12-05"
     ],
     "venue": "ArtsWest",
-    "producer": "Theatre Puget Sound",
+    "producer": "",
     "description": "The Chinese Lady is based on the true story of Afong Moy, a Chinese woman displayed as a living exhibit in 1800s America. Told in first person from her point […] \\n",
     "url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-10-29/",
     "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-10-29/",
     "source_priority": 1,
     "producer_url": "",
     "ticket_url": "",
-    "id": "ae9e481d31cf641d",
+    "id": "88d0e10541d3ef3a",
     "performance_occurrences": [
       {
         "date": "2026-12-05",
@@ -689,7 +703,8 @@
     ],
     "featured": false,
     "run_end_date": "2026-10-11",
-    "run_end_source": "NWTheatre 2026 Shows directory"
+    "run_end_source": "NWTheatre 2026 Shows directory",
+    "producer_type": "aggregator"
   },
   {
     "title": "Nanay",
@@ -719,14 +734,14 @@
       "2026-12-05"
     ],
     "venue": "Theatre Off Jackson",
-    "producer": "Theatre Puget Sound",
+    "producer": "",
     "description": "Pork Filled Productions Presents the World Premiere of a Spooky New play about sisterhood, loss and mothering. Angela arrives to congratulate her twin sister on her new baby, but instead […] \\n",
     "url": "https://theatrepugetsound.org/event/nanay/2026-10-30/",
     "event_url": "https://theatrepugetsound.org/event/nanay/2026-10-30/",
     "source_priority": 1,
     "producer_url": "",
     "ticket_url": "",
-    "id": "b009384b4b01a754",
+    "id": "e944d841137dcb67",
     "performance_occurrences": [
       {
         "date": "2026-12-05",
@@ -822,7 +837,8 @@
     ],
     "featured": false,
     "run_end_date": "2026-11-14",
-    "run_end_source": "NWTheatre 2026 Shows directory"
+    "run_end_source": "NWTheatre 2026 Shows directory",
+    "producer_type": "aggregator"
   },
   {
     "title": "THE DUMB WAITER by Harold Pinter",
@@ -840,14 +856,14 @@
       "2026-11-28"
     ],
     "venue": "Trinity Parish Hall",
-    "producer": "Theatre Puget Sound",
+    "producer": "",
     "description": "Sneaky Cat Acting Academy presents PROFESSIONAL SERIES PREMIERE THE DUMB WAITER By Harold Pinter Directed by Paul O’Connell Starring Terry Edward Moore* & Anthony Duckett* Thursdays, Fridays and Saturdays at […] \\n",
     "url": "https://theatrepugetsound.org/event/the-dumb-waiter-by-harold-pinter/2026-10-29/",
     "event_url": "https://theatrepugetsound.org/event/the-dumb-waiter-by-harold-pinter/2026-10-29/",
     "source_priority": 1,
     "producer_url": "",
     "ticket_url": "",
-    "id": "a4509238fcc8ce9a",
+    "id": "a06a0ced561bbe5d",
     "performance_occurrences": [
       {
         "date": "2026-11-28",
@@ -889,7 +905,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "Come On-A My House",
@@ -899,14 +916,14 @@
       "2026-11-28"
     ],
     "venue": "North City Bistro",
-    "producer": "Theatre Puget Sound",
+    "producer": "",
     "description": "Sugartime Trio Sophia Emanuel, Caitlin Frances, & Meg McLynn backed by their jazz trio The Mighty Few comprised of Phill Demaree, Chris Monroe, and Leeran Raphaely. The will be delivering […] \\n",
     "url": "https://theatrepugetsound.org/event/come-on-a-my-house/",
     "event_url": "https://theatrepugetsound.org/event/come-on-a-my-house/",
     "source_priority": 1,
     "producer_url": "",
     "ticket_url": "",
-    "id": "a80583c89bfbb1f8",
+    "id": "593c8f009790724e",
     "performance_occurrences": [
       {
         "date": "2026-11-28",
@@ -916,7 +933,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "Cinema Unexpected: An Improvised Movie Live",
@@ -929,14 +947,14 @@
       "2026-11-22"
     ],
     "venue": "Unexpected Productions Improv",
-    "producer": "Theatre Puget Sound",
+    "producer": "",
     "description": "Local Improv talent meets local filmmakers in this magical comedy show Cinema Unexpected is a one-of-a-kind movie experience where local improv talent and filmmakers come together to create a film […] \\n",
     "url": "https://theatrepugetsound.org/event/cinema-unexpected-an-improvised-movie-live/2026-11-01/",
     "event_url": "https://theatrepugetsound.org/event/cinema-unexpected-an-improvised-movie-live/2026-11-01/",
     "source_priority": 1,
     "producer_url": "",
     "ticket_url": "",
-    "id": "1c9167def47938b2",
+    "id": "43c6471b3c7d90d3",
     "performance_occurrences": [
       {
         "date": "2026-11-22",
@@ -958,7 +976,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "St. Luke’s Theatre Company Presents “Working: A Musical”",
@@ -973,14 +992,14 @@
       "2026-11-22"
     ],
     "venue": "St. Luke’s Theatre Company",
-    "producer": "Theatre Puget Sound",
+    "producer": "",
     "description": "Working is a powerful and heartfelt musical that celebrates the hopes, dreams, and daily lives of ordinary Americans. Workers from all walks of life – from waitresses and teachers to […] \\n",
     "url": "https://theatrepugetsound.org/event/st-lukes-theatre-company-presents-working-a-musical/2026-11-13/",
     "event_url": "https://theatrepugetsound.org/event/st-lukes-theatre-company-presents-working-a-musical/2026-11-13/",
     "source_priority": 1,
     "producer_url": "",
     "ticket_url": "",
-    "id": "440290ad3939d509",
+    "id": "ed804e209c007624",
     "performance_occurrences": [
       {
         "date": "2026-11-22",
@@ -1018,7 +1037,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "Little Mermaid Original Musical Adaptation",
@@ -1029,14 +1049,14 @@
       "2026-11-22"
     ],
     "venue": "STG at Kerry Hall",
-    "producer": "Theatre Puget Sound",
+    "producer": "",
     "description": "Variety Plus Theater presents an Original Musical Adaptation of the Little Mermaid Written & directed by Bob Gribas and Original Music by Angela Rinaldi-Gribas Fun for the whole family! November […] \\n",
     "url": "https://theatrepugetsound.org/event/little-mermaid-original-musical-adaptation/2026-11-21/",
     "event_url": "https://theatrepugetsound.org/event/little-mermaid-original-musical-adaptation/2026-11-21/",
     "source_priority": 1,
     "producer_url": "",
     "ticket_url": "",
-    "id": "95978641e8bf01b4",
+    "id": "8d1a5d36959d2e5e",
     "performance_occurrences": [
       {
         "date": "2026-11-22",
@@ -1050,7 +1070,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "Kit, Cat and Caboodle: An Improvised Musical Retrospective",
@@ -1064,14 +1085,14 @@
       "2026-11-21"
     ],
     "venue": "Unexpected Productions Improv",
-    "producer": "Theatre Puget Sound",
+    "producer": "",
     "description": "A completely improvised musical about the rise, drama, and legendary songs of the world’s most iconic trio. Every legendary group has a story. The meteoric rise. The backstage drama. The... \\n",
     "url": "https://www.unexpectedproductions.org/series/kit-cat-and-caboodle-an-improvised-musical-retrospective/",
     "event_url": "https://theatrepugetsound.org/event/kit-cat-and-caboodle-an-improvised-musical-retrospective/2026-11-07/",
     "source_priority": 1,
     "producer_url": "https://www.unexpectedproductions.org/series/kit-cat-and-caboodle-an-improvised-musical-retrospective/",
     "ticket_url": "https://theatrepugetsound.org/event/kit-cat-and-caboodle-an-improvised-musical-retrospective/2026-11-21/",
-    "id": "82fcb919f7080b0e",
+    "id": "e10fff6163f92e50",
     "performance_occurrences": [
       {
         "date": "2026-11-21",
@@ -1097,7 +1118,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "Table 17",
@@ -1121,14 +1143,14 @@
       "2026-11-15"
     ],
     "venue": "Union Arts Center",
-    "producer": "Theatre Puget Sound",
+    "producer": "",
     "description": "If your ex called, would you answer? Jada and Dallas were once engaged. Now, two years after their breakup, they’re sitting across from each other at their favorite restaurant, trying […] \\n",
     "url": "https://theatrepugetsound.org/event/table-17/2026-10-28/",
     "event_url": "https://theatrepugetsound.org/event/table-17/2026-10-28/",
     "source_priority": 1,
     "producer_url": "",
     "ticket_url": "",
-    "id": "10facaac78b54698",
+    "id": "c8c4a7dabd978b0c",
     "performance_occurrences": [
       {
         "date": "2026-11-15",
@@ -1220,7 +1242,8 @@
     ],
     "featured": false,
     "run_end_date": "2026-11-15",
-    "run_end_source": "NWTheatre 2026 Shows directory"
+    "run_end_source": "NWTheatre 2026 Shows directory",
+    "producer_type": "aggregator"
   },
   {
     "title": "Smoke on the Mountain",
@@ -1241,14 +1264,14 @@
       "2026-11-14"
     ],
     "venue": "Taproot Theatre",
-    "producer": "Theatre Puget Sound",
+    "producer": "",
     "description": "Smoke on the Mountain Book by Connie Ray Conceived by Alan Bailey Musical arrangements by Mike Craver and Mark Hardwick It’s the summer of 1938 in Appalachia, and the Sanders […] \\n",
     "url": "https://theatrepugetsound.org/event/smoke-on-the-mountain/2026-10-28/",
     "event_url": "https://theatrepugetsound.org/event/smoke-on-the-mountain/2026-10-28/",
     "source_priority": 1,
     "producer_url": "",
     "ticket_url": "",
-    "id": "51d3fc4fdee75d19",
+    "id": "75a325863ace0caa",
     "performance_occurrences": [
       {
         "date": "2026-11-14",
@@ -1302,7 +1325,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "Cold Reads/Cold Brews",
@@ -1312,14 +1336,14 @@
       "2026-11-11"
     ],
     "venue": "The Watershed Pub & Kitchen",
-    "producer": "Theatre Puget Sound",
+    "producer": "",
     "description": "Cold Reads/Cold Brews is a monthly gathering of people interested in reading plays while quaffing a beverage of choice at a local public house. It is also a way that […] \\n",
     "url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-11-11/",
     "event_url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-11-11/",
     "source_priority": 1,
     "producer_url": "",
     "ticket_url": "",
-    "id": "3ce64c3aba3cd5e3",
+    "id": "b50c2e7b3258492a",
     "performance_occurrences": [
       {
         "date": "2026-11-11",
@@ -1329,7 +1353,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "TPS Board Meeting",
@@ -1356,7 +1381,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "Young Frankenstein",
@@ -1372,14 +1398,14 @@
       "2026-11-08"
     ],
     "venue": "Studio East",
-    "producer": "Theatre Puget Sound",
+    "producer": "",
     "description": "Studio East’s Pre-Professional Program is back with Young Frankenstein! Our cast, aged 9-20, brings Mel Brooks’ legendary film to life with an electrifying performance. Get tickets today! SHOW SYNOPSIS From […] \\n",
     "url": "https://theatrepugetsound.org/event/young-frankenstein/2026-10-30/",
     "event_url": "https://theatrepugetsound.org/event/young-frankenstein/2026-10-30/",
     "source_priority": 1,
     "producer_url": "",
     "ticket_url": "",
-    "id": "e2d4b8c35bbfef23",
+    "id": "2d8f93f1cf14665e",
     "performance_occurrences": [
       {
         "date": "2026-11-08",
@@ -1417,7 +1443,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "Improv & Flow: Seattle Center",
@@ -1444,7 +1471,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "Trouble Feature at Jules Maes Saloon",
@@ -1456,14 +1484,14 @@
       "2026-11-01"
     ],
     "venue": "Jules Maes Saloon",
-    "producer": "Theatre Puget Sound",
+    "producer": "",
     "description": "In this improvised role-playing game show, a rotating cast of performers compete to survive a horror movie by pulling blocks from an increasingly shaky tower. In an innovative format inspired […] \\n",
     "url": "https://theatrepugetsound.org/event/trouble-feature-at-jules-maes-saloon/2026-10-28/",
     "event_url": "https://theatrepugetsound.org/event/trouble-feature-at-jules-maes-saloon/2026-10-28/",
     "source_priority": 1,
     "producer_url": "",
     "ticket_url": "",
-    "id": "648f7ad4a23da81b",
+    "id": "16458254369e8af9",
     "performance_occurrences": [
       {
         "date": "2026-11-01",
@@ -1481,7 +1509,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "The Guy Who Didn’t Like Musicals",
@@ -1493,14 +1522,14 @@
       "2026-11-01"
     ],
     "venue": "Youngstown Cultural Arts Center",
-    "producer": "Theatre Puget Sound",
+    "producer": "",
     "description": "In this campy horror-comedy, everything in Hatchetfield seemed normal until people began singing... Then, they began dancing... And now, a musical pandemic is sweeping the entire city. It’s up to […] \\n",
     "url": "https://theatrepugetsound.org/event/the-guy-who-didnt-like-musicals/2026-10-30/",
     "event_url": "https://theatrepugetsound.org/event/the-guy-who-didnt-like-musicals/2026-10-30/",
     "source_priority": 1,
     "producer_url": "",
     "ticket_url": "",
-    "id": "4eaaf527d4098775",
+    "id": "fa787602114697ec",
     "performance_occurrences": [
       {
         "date": "2026-11-01",
@@ -1518,7 +1547,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "2026 Gregory Awards: A Grand Bacchanal",
@@ -1545,7 +1575,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "Rocky Horror Improv Show",
@@ -1622,7 +1653,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "2026 Gregory Awards: A Grand Bacchanal",
@@ -1649,7 +1681,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "Smoke on the Mountain",
@@ -1726,7 +1759,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "Table 17",
@@ -1815,7 +1849,8 @@
     ],
     "featured": false,
     "run_end_date": "2026-11-15",
-    "run_end_source": "NWTheatre 2026 Shows directory"
+    "run_end_source": "NWTheatre 2026 Shows directory",
+    "producer_type": "aggregator"
   },
   {
     "title": "नेहा & Neel (Neha and Neel | नेहा और नील)",
@@ -1847,7 +1882,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "Young Frankenstein",
@@ -1889,7 +1925,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "The Guy Who Didn’t Like Musicals",
@@ -1921,7 +1958,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "Nanay",
@@ -2000,7 +2038,8 @@
     ],
     "featured": false,
     "run_end_date": "2026-11-14",
-    "run_end_source": "NWTheatre 2026 Shows directory"
+    "run_end_source": "NWTheatre 2026 Shows directory",
+    "producer_type": "aggregator"
   },
   {
     "title": "Improv & Flow: Seattle Center",
@@ -2027,7 +2066,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "Cold Reads/Cold Brews",
@@ -2054,7 +2094,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "St. Luke’s Theatre Company Presents “Working: A Musical”",
@@ -2110,7 +2151,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "The Chinese Lady",
@@ -2154,7 +2196,8 @@
     ],
     "featured": false,
     "run_end_date": "2026-10-11",
-    "run_end_source": "NWTheatre 2026 Shows directory"
+    "run_end_source": "NWTheatre 2026 Shows directory",
+    "producer_type": "aggregator"
   },
   {
     "title": "Little Mermaid Original Musical Adaptation",
@@ -2186,7 +2229,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "A Christmas Carol",
@@ -2250,7 +2294,8 @@
     ],
     "featured": false,
     "run_end_date": "2026-12-27",
-    "run_end_source": "NWTheatre 2026 Shows directory"
+    "run_end_source": "NWTheatre 2026 Shows directory",
+    "producer_type": "aggregator"
   },
   {
     "title": "Come On-A My House",
@@ -2277,7 +2322,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "Snowed In",
@@ -2309,7 +2355,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "A Klingon Christmas Carol",
@@ -2341,7 +2388,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "The Dina Martina Christmas Show",
@@ -2373,7 +2421,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "Cold Reads/Cold Brews – Latitude Theatre @ Halcyon Brewing Co. (Seattle – Greenwood)",
@@ -5697,7 +5746,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "Broadway + Performing Arts Workshop Series: THE OUTSIDERS Dance Masterclass",
@@ -5729,11 +5779,9 @@
   },
   {
     "title": "Sorry! Wrong Chimney!",
-    "start_date": "2026-11-27",
-    "end_date": "2026-11-27",
-    "performance_dates": [
-      "2026-11-27"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "Phoenix Theatre",
     "producer": "Phoenix Theatre",
     "description": "By Jack Sharkey, Leo W. Sears.",
@@ -5745,41 +5793,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "9620110fe5070666",
-    "performance_occurrences": [
-      {
-        "date": "2026-11-27",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/SorryWrong-Chimney--4417460"
-      }
-    ],
-    "sources": [
-      "BroadwayWorld Seattle Regional Shows"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Snowed In",
-    "start_date": "2026-11-28",
-    "end_date": "2026-11-28",
-    "performance_dates": [
-      "2026-11-28"
-    ],
-    "venue": "ArtsWest",
-    "producer": "ArtsWest",
-    "description": "Snowed In is an original Christmas musical by Corinne Park-Buffelen and Mathew Wright, with music by David Taylor Gomes. The show celebrates the messy joy of collaboration as a group of artists trapped together by a winter storm attempt to create the perfect holiday show, discovering friendship, music, and unexpected connection along the way.",
-    "url": "https://www.broadwayworld.com/seattle/regional/Snowed-In",
-    "event_url": "https://www.broadwayworld.com/seattle/regional/Snowed-In",
-    "run_end_date": "2026-12-20",
-    "source_priority": 2,
-    "producer_type": "aggregator",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "e68819d1dc6f1bdf",
-    "performance_occurrences": [
-      {
-        "date": "2026-11-28",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/Snowed-In"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -5787,11 +5801,9 @@
   },
   {
     "title": "Scrooge!",
-    "start_date": "2026-12-04",
-    "end_date": "2026-12-04",
-    "performance_dates": [
-      "2026-12-04"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "Renton Civic Theatre",
     "producer": "Renton Civic Theatre",
     "description": "By Leslie Bricusse.",
@@ -5803,12 +5815,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "8641e2e147d1069d",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-04",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/Scrooge--4417463"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -5816,11 +5823,9 @@
   },
   {
     "title": "Little Women",
-    "start_date": "2026-11-27",
-    "end_date": "2026-11-27",
-    "performance_dates": [
-      "2026-11-27"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "Red Curtain Foundation for the Arts",
     "producer": "Red Curtain Foundation for the Arts",
     "description": "By Louisa May Alcott, Kate Hamill.",
@@ -5832,12 +5837,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "c5a38d5d05c0461c",
-    "performance_occurrences": [
-      {
-        "date": "2026-11-27",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/Little-Women-4417461"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -5846,11 +5846,9 @@
   },
   {
     "title": "Come From Away",
-    "start_date": "2026-11-10",
-    "end_date": "2026-11-10",
-    "performance_dates": [
-      "2026-11-10"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "Village Theatre",
     "producer": "Village Theatre",
     "description": "Welcome to the rock! This exuberant, Tony Award–winning musical has captivated audiences around the world with its astonishing true story of kindness in the face of crisis. On September 11, 2001, nearly 7,000 airline passengers were unexpectedly diverted to the tiny town of Gander, Newfoundland. Overnight, strangers from across the globe found themselves stranded far from home—but the people of Gander answered uncertainty with compassion and generosity, opening their hearts, their homes, and...",
@@ -5862,12 +5860,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "084fb52c24feb340",
-    "performance_occurrences": [
-      {
-        "date": "2026-11-10",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/Come-From-Away-4365801"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -5875,87 +5868,21 @@
   },
   {
     "title": "Christmastown",
-    "start_date": "2026-11-27",
-    "end_date": "2026-12-17",
-    "performance_dates": [
-      "2026-11-27",
-      "2026-11-28",
-      "2026-11-29",
-      "2026-12-03",
-      "2026-12-04",
-      "2026-12-05",
-      "2026-12-06",
-      "2026-12-10",
-      "2026-12-11",
-      "2026-12-12",
-      "2026-12-13",
-      "2026-12-17"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "Jefferson Street Arts Center",
     "producer": "Jefferson Street Arts Center",
     "description": "A private eye gets wrapped up in a mystery involving an elf fatale, thuggish reindeer and maybe even Big Red himself!",
     "url": "https://tickets.evvnt.com/organizations/battleground-productions?fbclid=IwY2xjawVtj-xleHRuA2FlbQIxMABwZG9mBWJyaWQRMWFKQXpya0VuM1pOQ3V6S09zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfV-14TlsFq4MBzLR-0NcdoPv9Q16VHbEJldh3EUbrC4MmphdENZuTJW1THdY_aem_Ajqwq3xW5kcpTtPMuAJa0w",
-    "event_url": "https://tickets.evvnt.com/organizations/battleground-productions?fbclid=IwY2xjawVtj-xleHRuA2FlbQIxMABwZG9mBWJyaWQRMWFKQXpya0VuM1pOQ3V6S09zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfV-14TlsFq4MBzLR-0NcdoPv9Q16VHbEJldh3EUbrC4MmphdENZuTJW1THdY_aem_Ajqwq3xW5kcpTtPMuAJa0w",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/Christmastown-4404905",
     "run_end_date": "2026-12-20",
     "source_priority": 2,
     "producer_type": "aggregator",
     "producer_url": "https://tickets.evvnt.com/organizations/battleground-productions?fbclid=IwY2xjawVtj-xleHRuA2FlbQIxMABwZG9mBWJyaWQRMWFKQXpya0VuM1pOQ3V6S09zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfV-14TlsFq4MBzLR-0NcdoPv9Q16VHbEJldh3EUbrC4MmphdENZuTJW1THdY_aem_Ajqwq3xW5kcpTtPMuAJa0w",
     "ticket_url": "",
     "id": "db978fdbbbed0b27",
-    "performance_occurrences": [
-      {
-        "date": "2026-11-27",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/Christmastown-4404905"
-      },
-      {
-        "date": "2026-11-27",
-        "event_url": "https://tickets.evvnt.com/organizations/battleground-productions?fbclid=IwY2xjawVtj-xleHRuA2FlbQIxMABwZG9mBWJyaWQRMWFKQXpya0VuM1pOQ3V6S09zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfV-14TlsFq4MBzLR-0NcdoPv9Q16VHbEJldh3EUbrC4MmphdENZuTJW1THdY_aem_Ajqwq3xW5kcpTtPMuAJa0w"
-      },
-      {
-        "date": "2026-11-28",
-        "event_url": "https://tickets.evvnt.com/organizations/battleground-productions?fbclid=IwY2xjawVtj-xleHRuA2FlbQIxMABwZG9mBWJyaWQRMWFKQXpya0VuM1pOQ3V6S09zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfV-14TlsFq4MBzLR-0NcdoPv9Q16VHbEJldh3EUbrC4MmphdENZuTJW1THdY_aem_Ajqwq3xW5kcpTtPMuAJa0w"
-      },
-      {
-        "date": "2026-11-29",
-        "event_url": "https://tickets.evvnt.com/organizations/battleground-productions?fbclid=IwY2xjawVtj-xleHRuA2FlbQIxMABwZG9mBWJyaWQRMWFKQXpya0VuM1pOQ3V6S09zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfV-14TlsFq4MBzLR-0NcdoPv9Q16VHbEJldh3EUbrC4MmphdENZuTJW1THdY_aem_Ajqwq3xW5kcpTtPMuAJa0w"
-      },
-      {
-        "date": "2026-12-03",
-        "event_url": "https://tickets.evvnt.com/organizations/battleground-productions?fbclid=IwY2xjawVtj-xleHRuA2FlbQIxMABwZG9mBWJyaWQRMWFKQXpya0VuM1pOQ3V6S09zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfV-14TlsFq4MBzLR-0NcdoPv9Q16VHbEJldh3EUbrC4MmphdENZuTJW1THdY_aem_Ajqwq3xW5kcpTtPMuAJa0w"
-      },
-      {
-        "date": "2026-12-04",
-        "event_url": "https://tickets.evvnt.com/organizations/battleground-productions?fbclid=IwY2xjawVtj-xleHRuA2FlbQIxMABwZG9mBWJyaWQRMWFKQXpya0VuM1pOQ3V6S09zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfV-14TlsFq4MBzLR-0NcdoPv9Q16VHbEJldh3EUbrC4MmphdENZuTJW1THdY_aem_Ajqwq3xW5kcpTtPMuAJa0w"
-      },
-      {
-        "date": "2026-12-05",
-        "event_url": "https://tickets.evvnt.com/organizations/battleground-productions?fbclid=IwY2xjawVtj-xleHRuA2FlbQIxMABwZG9mBWJyaWQRMWFKQXpya0VuM1pOQ3V6S09zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfV-14TlsFq4MBzLR-0NcdoPv9Q16VHbEJldh3EUbrC4MmphdENZuTJW1THdY_aem_Ajqwq3xW5kcpTtPMuAJa0w"
-      },
-      {
-        "date": "2026-12-06",
-        "event_url": "https://tickets.evvnt.com/organizations/battleground-productions?fbclid=IwY2xjawVtj-xleHRuA2FlbQIxMABwZG9mBWJyaWQRMWFKQXpya0VuM1pOQ3V6S09zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfV-14TlsFq4MBzLR-0NcdoPv9Q16VHbEJldh3EUbrC4MmphdENZuTJW1THdY_aem_Ajqwq3xW5kcpTtPMuAJa0w"
-      },
-      {
-        "date": "2026-12-10",
-        "event_url": "https://tickets.evvnt.com/organizations/battleground-productions?fbclid=IwY2xjawVtj-xleHRuA2FlbQIxMABwZG9mBWJyaWQRMWFKQXpya0VuM1pOQ3V6S09zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfV-14TlsFq4MBzLR-0NcdoPv9Q16VHbEJldh3EUbrC4MmphdENZuTJW1THdY_aem_Ajqwq3xW5kcpTtPMuAJa0w"
-      },
-      {
-        "date": "2026-12-11",
-        "event_url": "https://tickets.evvnt.com/organizations/battleground-productions?fbclid=IwY2xjawVtj-xleHRuA2FlbQIxMABwZG9mBWJyaWQRMWFKQXpya0VuM1pOQ3V6S09zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfV-14TlsFq4MBzLR-0NcdoPv9Q16VHbEJldh3EUbrC4MmphdENZuTJW1THdY_aem_Ajqwq3xW5kcpTtPMuAJa0w"
-      },
-      {
-        "date": "2026-12-12",
-        "event_url": "https://tickets.evvnt.com/organizations/battleground-productions?fbclid=IwY2xjawVtj-xleHRuA2FlbQIxMABwZG9mBWJyaWQRMWFKQXpya0VuM1pOQ3V6S09zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfV-14TlsFq4MBzLR-0NcdoPv9Q16VHbEJldh3EUbrC4MmphdENZuTJW1THdY_aem_Ajqwq3xW5kcpTtPMuAJa0w"
-      },
-      {
-        "date": "2026-12-13",
-        "event_url": "https://tickets.evvnt.com/organizations/battleground-productions?fbclid=IwY2xjawVtj-xleHRuA2FlbQIxMABwZG9mBWJyaWQRMWFKQXpya0VuM1pOQ3V6S09zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfV-14TlsFq4MBzLR-0NcdoPv9Q16VHbEJldh3EUbrC4MmphdENZuTJW1THdY_aem_Ajqwq3xW5kcpTtPMuAJa0w"
-      },
-      {
-        "date": "2026-12-17",
-        "event_url": "https://tickets.evvnt.com/organizations/battleground-productions?fbclid=IwY2xjawVtj-xleHRuA2FlbQIxMABwZG9mBWJyaWQRMWFKQXpya0VuM1pOQ3V6S09zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfV-14TlsFq4MBzLR-0NcdoPv9Q16VHbEJldh3EUbrC4MmphdENZuTJW1THdY_aem_Ajqwq3xW5kcpTtPMuAJa0w"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -5963,11 +5890,9 @@
   },
   {
     "title": "Almost, Maine",
-    "start_date": "2026-12-03",
-    "end_date": "2026-12-03",
-    "performance_dates": [
-      "2026-12-03"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "SecondStory Repertory",
     "producer": "SecondStory Repertory",
     "description": "By John Cariani.",
@@ -5979,12 +5904,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "0d0b74c66e316985",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-03",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/AlmostMaine-4417462"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -5992,11 +5912,9 @@
   },
   {
     "title": "Aladdin, a Holiday Panto",
-    "start_date": "2026-11-28",
-    "end_date": "2026-11-28",
-    "performance_dates": [
-      "2026-11-28"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "Centerstage Theatre",
     "producer": "Centerstage Theatre",
     "description": "Aladdin, a Holiday Panto By Vince Brady Directed by Trista Duval Join us for another magical holiday adventure in Aladdin: A Holiday Panto! Filled with laugh-out-loud comedy, pop music favorites, and all your favorite characters, this retelling of the classic fairytale follows Aladdin as he gets caught up in an evil sorcerer’s scheme and must find a way out, for him and for the Princess who’s stolen his heart. Centerstage’s Holiday Panto is the perfect family outing, date night, or solo break...",
@@ -6008,12 +5926,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "69f8a113f1954759",
-    "performance_occurrences": [
-      {
-        "date": "2026-11-28",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/Aladdina-Holiday-Panto-4401195"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -6021,11 +5934,9 @@
   },
   {
     "title": "Fa la la la la, ha ha ha ha: A Holiday Improvised Musical Extravaganza!",
-    "start_date": "2026-11-28",
-    "end_date": "2026-11-28",
-    "performance_dates": [
-      "2026-11-28"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "Unexpected Productions",
     "producer": "Unexpected Productions",
     "description": "A Hallmark holiday movie gone hilariously off-script! Join Unexpected Productions for a festive musical comedy where every romantic mishap, outrageous plot twist, and original song is completely improvised from audience suggestions. A Seattle holiday favorite since 2022, this one-of-a-kind show deli",
@@ -6037,12 +5948,7 @@
     "producer_url": "",
     "ticket_url": "https://www.eventbrite.com/e/1988213191176?aff=oddtdtcreator",
     "id": "0f787a3e8561b21f",
-    "performance_occurrences": [
-      {
-        "date": "2026-11-28",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/Fa-la-la-la-laha-ha-ha-haA-Holiday-Improvised-Musical-Extravaganza--4418620"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -6050,11 +5956,9 @@
   },
   {
     "title": "Atomic Wild",
-    "start_date": "2026-12-03",
-    "end_date": "2026-12-03",
-    "performance_dates": [
-      "2026-12-03"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "Annex Theatre",
     "producer": "Annex Theatre",
     "description": "Conceived by Maridee Slater, this devised piece moves between Seattle's Century 21 World's Fair, the uranium boom of the Atomic West, and 40 years of art-making at Annex Theatre. It looks at the strange promises made about what comes next, including the futures advertised, the futures built, and the stories that survive their makers. The show was developed with the Annex community through a collaborative process, asking what is inherited, what is buried, and what refuses to disappear.",
@@ -6066,12 +5970,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "7f5853a9dca6ab59",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-03",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/Atomic-Wild"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -6079,11 +5978,9 @@
   },
   {
     "title": "Anita Spritzer's Gay Apparel",
-    "start_date": "2026-12-11",
-    "end_date": "2026-12-11",
-    "performance_dates": [
-      "2026-12-11"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "Tagney Jones Hall at the Opera Center",
     "producer": "Tagney Jones Hall at the Opera Center",
     "description": "Seattle's favorite opera-singing drag queen Anita Spritzer brings her holiday confection Gay Apparel back to Seattle Opera. Together with pianist Jay Rozendaal and a few special guests, Spritzer serves up a classic Christmas special in operatic drag, complete with festive tunes, holiday gags, and heartfelt stories. The performance on Thursday, December 17 is a relaxed performance designed for first-time audiences and those with sensitivity concerns or disabilities. The show runs approximately 1...",
@@ -6095,12 +5992,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "ee3779cb2eff6595",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-11",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/Anita-Spritzer-s-Gay-Apparel"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -6108,11 +6000,9 @@
   },
   {
     "title": "The Wiz",
-    "start_date": "2026-12-17",
-    "end_date": "2026-12-17",
-    "performance_dates": [
-      "2026-12-17"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "Capitol Theatre",
     "producer": "Capitol Theatre",
     "description": "It’s got rock. It’s got gospel. It’s got soul. And oh my, the dancing! In a dream collaboration, Dallas Theater Center and Dallas Black Dance Theatre, the city’s oldest continuously operating dance company, fill the Wyly Theatre with dancing, singing and laughter for the dazzling musical that won seven Tony Awards when it opened on Broadway in 1975. Featuring Brierley Resident Acting Company members Liz Mikel and Hassan El-Amin, this eye-popping, high-energy family hit starts with a tornado and...",
@@ -6124,12 +6014,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "0a1ef8a586758ad2",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-17",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/the-wiz-yakima-62447"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -6137,11 +6022,9 @@
   },
   {
     "title": "The Nutcracker",
-    "start_date": "2026-12-11",
-    "end_date": "2026-12-11",
-    "performance_dates": [
-      "2026-12-11"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "Everett Performing Arts Center",
     "producer": "Everett Performing Arts Center",
     "description": "Olympic Ballet Theatre's annual production of The Nutcracker brings Clara's magical journey to life with Tchaikovsky's beloved score. Choreography is by OBT Artistic Directors Mara Vinson and Oleg Gorboulev. Abridged school and group morning matinees are also offered, including an Introduction to the Magic of Theatre intermission segment.",
@@ -6153,12 +6036,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "4706bb303184c1b4",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-11",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/The-Nutcracker-4404044"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -6167,11 +6045,9 @@
   },
   {
     "title": "The Hitch-Hiker",
-    "start_date": "2026-12-04",
-    "end_date": "2026-12-04",
-    "performance_dates": [
-      "2026-12-04"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "Shoreline Community College",
     "producer": "Shoreline Community College",
     "description": "By Lucille Fletcher.",
@@ -6183,12 +6059,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "350f1769eccf9125",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-04",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/The-Hitch-Hiker-4417464"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -6196,11 +6067,9 @@
   },
   {
     "title": "A Christmas Story: The Musical",
-    "start_date": "2026-11-20",
-    "end_date": "2026-11-20",
-    "performance_dates": [
-      "2026-11-20"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "Tacoma Musical Playhouse",
     "producer": "Tacoma Musical Playhouse",
     "description": "Based on the 1983 holiday film, A Christmas Story: The Musical is set in 1940s Indiana and follows young Ralphie Parker as he dreams of receiving an Official Red Ryder Carbine Action 200-shot Range Model air rifle for Christmas. The production revisits iconic moments including the leg lamp, a tongue stuck to a frozen flagpole, and a department store Santa. It features music and lyrics by Benj Pasek and Justin Paul and a book by Joseph Robinette.",
@@ -6212,12 +6081,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "52127c510afc1607",
-    "performance_occurrences": [
-      {
-        "date": "2026-11-20",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/A-Christmas-StoryThe-Musical"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -6225,11 +6089,9 @@
   },
   {
     "title": "Hip Hop Nutcracker",
-    "start_date": "2026-12-11",
-    "end_date": "2026-12-11",
-    "performance_dates": [
-      "2026-12-11"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "The Moore",
     "producer": "The Moore",
     "description": "Directed and choreographed by Tony and Olivier Award-nominated Jennifer Weber, Hip Hop Nutcracker is a contemporary dance spectacle that is a re-mixed and re-imagined version of the classic Nutcracker, combining hip-hop dance with Tchaikovsky's music. The show features a powerhouse cast of a dozen all-star dancers, a DJ, a violinist, and MC Kurtis Blow, one of hip hop's founding fathers, who opens the show with a short set. Innovative digital graffiti and visuals transform the story from 19th...",
@@ -6241,12 +6103,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "f980352462d5020a",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-11",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/Hip-Hop-Nutcracker"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -6254,11 +6111,9 @@
   },
   {
     "title": "The Outsiders",
-    "start_date": "2026-11-27",
-    "end_date": "2026-11-27",
-    "performance_dates": [
-      "2026-11-27"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "Paramount Theatre",
     "producer": "Paramount Theatre",
     "description": "In Tulsa, Oklahoma, 1967, Ponyboy Curtis, his best friend Johnny Cade and their Greaser family of “outsiders” battle with their affluent rivals, the Socs. This thrilling new Broadway musical navigates the complexities of self-discovery as the Greasers dream about who they want to become in a wor",
@@ -6270,12 +6125,7 @@
     "producer_url": "",
     "ticket_url": "https://outsidersmusical.com/",
     "id": "9b1b2ce74f7d9af6",
-    "performance_occurrences": [
-      {
-        "date": "2026-11-27",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/the-outsiders-seattle-61393"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -6283,11 +6133,9 @@
   },
   {
     "title": "SCMS Signature Series Concert IV: Balourdet Quartet with Marc-André Hamelin",
-    "start_date": "2026-12-06",
-    "end_date": "2026-12-06",
-    "performance_dates": [
-      "2026-12-06"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "Nordstrom Recital Hall",
     "producer": "Nordstrom Recital Hall",
     "description": "Marc-André Hamelin joins the Balourdet Quartet for a program featuring Dvořák's Piano Quintet No. 2 in A Major, one of the most beloved works in chamber music. The concert also includes a new commission by composer Hannah Ishizaki, the current Composer-in-Residence of Young Concert Artists, as well as Puccini's Crisantemi and Shostakovich's String Quartet No. 3.",
@@ -6298,12 +6146,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "47f3986601ed6b23",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-06",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/SCMS-Signature-Series-Concert-IVBalourdet-Quartet-with-Marc-Andr-Hamelin"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -6311,11 +6154,9 @@
   },
   {
     "title": "Don't Call It a Journey",
-    "start_date": "2026-09-30",
-    "end_date": "2026-09-30",
-    "performance_dates": [
-      "2026-09-30"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "The Auditorium at University Heights, Seattle",
     "producer": "The Auditorium at University Heights, Seattle",
     "description": "eSe Teatro presents the world premiere of Don't Call It a Journey, an original play co-created by playwright Julieta Vitullo and performer Iveliz Martel. Built from objects, inside jokes, mistranslations between Spanish and English, and the absurd bureaucracy of illness, the solo performance moves between a Seattle kitchen, a hospital room, and a dreamscape where crabs, hydras, and robins carry what words can't. Told through analog technologies like a tape recorder, an overhead projector, and a...",
@@ -6327,12 +6168,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "00b2eb6249ef2c02",
-    "performance_occurrences": [
-      {
-        "date": "2026-09-30",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/Don-t-Call-It-a-Journey-4404833"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -6340,11 +6176,9 @@
   },
   {
     "title": "Black Artists Market",
-    "start_date": "2026-12-04",
-    "end_date": "2026-12-04",
-    "performance_dates": [
-      "2026-12-04"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "Midtown Square / The Opera Center",
     "producer": "Midtown Square / The Opera Center",
     "description": "Seattle Opera brings back its Black Artists Market in partnership with ARTE NOIR, featuring crafts, gifts, and treats made by two dozen local Black artists, artisans, and Black-owned small businesses. The market spans two days, running at Midtown Square in the Central District and at the Opera Center. Shoppers at the Opera Center will be serenaded by local Black singers, including Yusef Seevers, Ibidunni Ojikutu, and Brandi Birdsong, performing holiday and operatic favorites.",
@@ -6356,12 +6190,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "22ff34f97c821698",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-04",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/Black-Artists-Market"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -6369,11 +6198,9 @@
   },
   {
     "title": "Haunting Holidays III",
-    "start_date": "2026-12-04",
-    "end_date": "2026-12-04",
-    "performance_dates": [
-      "2026-12-04"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "Spartan Theatre",
     "producer": "Spartan Theatre",
     "description": "This annual one-page play festival, directed by Rebecca Cook, is a one-night-only Reader's Theatre event. It features tiny plays selected from submissions by writers from around the world, throughout the Spokane community and across the SFCC campus. The result is a fast-paced evening showcasing storytelling, humor and mischief.",
@@ -6384,12 +6211,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "8fb9c2022ef08823",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-04",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/Haunting-Holidays-III"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -6397,11 +6219,9 @@
   },
   {
     "title": "Village Theatre Presents: A Very Die Hard Christmas",
-    "start_date": "2026-11-21",
-    "end_date": "2026-11-21",
-    "performance_dates": [
-      "2026-11-21"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "Village Theatre",
     "producer": "Village Theatre",
     "description": "Yippee-Ki-Yay — it’s back! After last year’s sold-out run, The Habit returns with their outrageous spoofcomedy that is sure to blow the roof off the joint. Perfect for those who like their holiday entertainment with lots of action, 80s jokes, soft rock jams, and villains sassier than your in-laws. It’s festive.It’s explosive.It’s one weekend only. And unlike fruitcake, it won’t last forever.So grab your tickets now, because nothing says Christmas cheer like Nerf guns, nefarious terrorists, and...",
@@ -6413,12 +6233,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "38106e93883bba76",
-    "performance_occurrences": [
-      {
-        "date": "2026-11-21",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/Village-Theatre-PresentsA-Very-Die-Hard-Christmas-4401707"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -6426,11 +6241,9 @@
   },
   {
     "title": "Ride the Cyclone",
-    "start_date": "2026-11-05",
-    "end_date": "2026-11-05",
-    "performance_dates": [
-      "2026-11-05"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "Whidbey Playhouse, Inc",
     "producer": "Whidbey Playhouse, Inc",
     "description": "By Brooke Maxwell, Jacob Richmond.",
@@ -6442,12 +6255,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "850cbb4913d59e6b",
-    "performance_occurrences": [
-      {
-        "date": "2026-11-05",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/Ride-the-Cyclone-4417452"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -6455,11 +6263,9 @@
   },
   {
     "title": "Ooh La La",
-    "start_date": "2026-11-05",
-    "end_date": "2026-11-05",
-    "performance_dates": [
-      "2026-11-05"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "Can Can Culinary Cabaret",
     "producer": "Can Can Culinary Cabaret",
     "description": "You are cordially invited under the petticoats of Can Can Culinary Cabaret for an evening of over-the-top opulence with an all-new original Parisian inspired production, \"Ooh La La!\" Paint the town pink and revel in Can Can’s latest and loveliest rose-colored soirée to remember. Sip on lavish libations and dine on delectable delicacies and fall in love with a stage brimming with burlesque beauty, daring dance, sultry song and lively laughter. Can Can’s heart-shaped world is brought to you once...",
@@ -6471,12 +6277,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "63b7f6eae3ecc5fb",
-    "performance_occurrences": [
-      {
-        "date": "2026-11-05",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/Ooh-La-La-4414299"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -6484,11 +6285,9 @@
   },
   {
     "title": "Dom We Now Our Gay Apparel",
-    "start_date": "2026-11-29",
-    "end_date": "2026-11-29",
-    "performance_dates": [
-      "2026-11-29"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "The Rendezvous",
     "producer": "The Rendezvous",
     "description": "Dominick Pupa, (RAISING SPIRITS, LO on ROKU) nightclub sensation and cohost of the hit podcast FixingFamousPeople, returns to Seattle and makes his Rendezvous debut with Dom We Now Our Gay Apparel, his acclaimed annual skewering of the year that was. It’s a pop culture roasting with holiday music parodies that will ruin the Christmas classics for you forever. TimeOutNY calls it “One of the 50 Best Things to do at Christmas.” Jokes, songs, one elf, no shelf. BIO • Dominick Pupa is a comedian...",
@@ -6499,12 +6298,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "cd531c5474df044e",
-    "performance_occurrences": [
-      {
-        "date": "2026-11-29",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/Dom-We-Now-Our-Gay-Apparel-4418512"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -6512,11 +6306,9 @@
   },
   {
     "title": "Peter Pan Goes Wrong",
-    "start_date": "2026-11-27",
-    "end_date": "2026-11-27",
-    "performance_dates": [
-      "2026-11-27"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "Seattle Rep Theater",
     "producer": "Seattle Rep Theater",
     "description": "Going wrong has never felt so right. Someone at Seattle Rep had the brilliant idea to invite the Cornley Drama Society back this season—yes, the same troupe whose legendary disaster, The Murder at Haversham Manor, left audiences crying with laughter and our backstage crews crying for... other reasons. And yet, despite their trainwreck of a debut, Cornley is back to prove that this time, they’ll finally get it right. From the creators of the smash-hit The Play That Goes Wrong, don’t miss...",
@@ -6528,12 +6320,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "19a32673378238a3",
-    "performance_occurrences": [
-      {
-        "date": "2026-11-27",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/Peter-Pan-Goes-Wrong-4414427"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -6542,11 +6329,9 @@
   },
   {
     "title": "The Wizard of Oz",
-    "start_date": "2026-11-27",
-    "end_date": "2026-11-27",
-    "performance_dates": [
-      "2026-11-27"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "The 5th Avenue Theatre",
     "producer": "The 5th Avenue Theatre",
     "description": "The Wizard of Oz runs November 27 through December 27, 2026 at The 5th Avenue Theatre in Seattle as part of the theatre's 2026/27 season. The production is one of five shows in a season that also includes A Chorus Line, Operation Mincemeat: A New Musical, Alice in Neverland, and Maybe Happy Ending. Additional casting and creative team details have not yet been announced.",
@@ -6558,12 +6343,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "6052f61233238ec0",
-    "performance_occurrences": [
-      {
-        "date": "2026-11-27",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/The-Wizard-of-Oz-4368986"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -6572,11 +6352,9 @@
   },
   {
     "title": "A Sherlock Carol",
-    "start_date": "2026-11-27",
-    "end_date": "2026-11-27",
-    "performance_dates": [
-      "2026-11-27"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "State Theater",
     "producer": "State Theater",
     "description": "Moriarty is dead, to begin with. And Sherlock Holmes is a haunted man. But, when a grown-up Tiny Tim asks Holmes to investigate the death of Ebenezer Scrooge, the Great Detective must use his gifts to solve a Dickens of a Christmas mystery! Six actors take on the beloved characters of Arthur Conan Doyle and Charles Dickens in this heartwarming and highly theatrical holiday treat for all ages.",
@@ -6588,12 +6366,7 @@
     "producer_url": "",
     "ticket_url": "",
     "id": "6b33922b2e6b53a4",
-    "performance_occurrences": [
-      {
-        "date": "2026-11-27",
-        "event_url": "https://www.broadwayworld.com/seattle/regional/A-Sherlock-Carol-4414856"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -6629,7 +6402,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "Clownesque Bodies Workshop",
@@ -6656,7 +6430,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "Clownesque Bodies Workshop",
@@ -6683,7 +6458,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "GRA",
@@ -6710,7 +6486,8 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "producer_type": "aggregator"
   },
   {
     "title": "Haunting Holidays",
@@ -6778,6 +6555,1353 @@
       {
         "date": "2026-11-27",
         "event_url": "https://theatrepugetsound.org/event/the-dumb-waiter-by-harold-pinter/2026-11-27/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false,
+    "producer_type": "aggregator"
+  },
+  {
+    "title": "A Christmas Carol",
+    "start_date": "2026-11-27",
+    "end_date": "2026-12-06",
+    "performance_dates": [
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06"
+    ],
+    "venue": "Union Arts Center",
+    "producer": "Theatre Puget Sound",
+    "description": "A snowy Christmas Eve comes vividly to life, brimming with memorable characters, ghostly apparitions, and visits to the past, present, and future as miserly Ebenezer Scrooge goes on a transformative […] \\n",
+    "url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-11-27/",
+    "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-11-27/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "0ca88efed98a3da3",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-06",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-06/2/"
+      },
+      {
+        "date": "2026-12-06",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-06/1/"
+      },
+      {
+        "date": "2026-12-05",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-05/2/"
+      },
+      {
+        "date": "2026-12-05",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-05/1/"
+      },
+      {
+        "date": "2026-12-04",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-04/"
+      },
+      {
+        "date": "2026-12-03",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-03/"
+      },
+      {
+        "date": "2026-12-02",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-02/"
+      },
+      {
+        "date": "2026-11-29",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-11-29/"
+      },
+      {
+        "date": "2026-11-28",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-11-28/2/"
+      },
+      {
+        "date": "2026-11-28",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-11-28/1/"
+      },
+      {
+        "date": "2026-11-27",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-11-27/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false,
+    "run_end_date": "2026-12-27",
+    "run_end_source": "NWTheatre 2026 Shows directory"
+  },
+  {
+    "title": "Snowed In",
+    "start_date": "2026-11-28",
+    "end_date": "2026-12-06",
+    "performance_dates": [
+      "2026-11-28",
+      "2026-11-29",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06"
+    ],
+    "venue": "ArtsWest",
+    "producer": "Theatre Puget Sound",
+    "description": "Snowed In is a joyful holiday musical that has become a Seattle theater tradition. Inspired by classic holiday TV specials and musicals about putting on a musical, Snowed In takes […] \\n",
+    "url": "https://theatrepugetsound.org/event/snowed-in/2026-11-28/",
+    "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-11-28/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "47b202c1d39eaec8",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-06",
+        "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-12-06/"
+      },
+      {
+        "date": "2026-12-05",
+        "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-12-05/2/"
+      },
+      {
+        "date": "2026-12-05",
+        "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-12-05/1/"
+      },
+      {
+        "date": "2026-12-04",
+        "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-12-04/"
+      },
+      {
+        "date": "2026-12-03",
+        "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-12-03/"
+      },
+      {
+        "date": "2026-11-29",
+        "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-11-29/"
+      },
+      {
+        "date": "2026-11-28",
+        "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-11-28/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "A Klingon Christmas Carol",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-06",
+    "performance_dates": [
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06"
+    ],
+    "venue": "Center Theatre at Seattle Center Armory",
+    "producer": "Theatre Puget Sound",
+    "description": "Scrooge has no honor, nor any courage. Can three ghosts help him to become the true warrior he ought to be in time to save Tiny Tim from a horrible […] \\n",
+    "url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-04/",
+    "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-04/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "b1385508c6d43b76",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-06",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-06/"
+      },
+      {
+        "date": "2026-12-05",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-05/"
+      },
+      {
+        "date": "2026-12-04",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-04/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Dina Martina Christmas Show",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-06",
+    "performance_dates": [
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06"
+    ],
+    "venue": "Union Arts Center",
+    "producer": "Theatre Puget Sound",
+    "description": "This winter, Dina Martina returns with her annual Christmas extravaganza! A beloved tradition for over 25 years, Dina’s cabaret performance offers a hilarious take on traditional and contemporary holiday tunes, […] \\n",
+    "url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-04/",
+    "event_url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-04/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "53e83cab7796f12e",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-06",
+        "event_url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-06/"
+      },
+      {
+        "date": "2026-12-05",
+        "event_url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-05/2/"
+      },
+      {
+        "date": "2026-12-05",
+        "event_url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-05/1/"
+      },
+      {
+        "date": "2026-12-04",
+        "event_url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-04/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "ALL IN: a speakeasy casino…with a supernatural twist!",
+    "start_date": "2026-10-30",
+    "end_date": "2026-12-05",
+    "performance_dates": [
+      "2026-10-30",
+      "2026-10-31",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-12-04",
+      "2026-12-05"
+    ],
+    "venue": "1907 3rd Avenue",
+    "producer": "Theatre Puget Sound",
+    "description": "ALL IN is an immersive, interactive open-world theater experience set inside a secret speakeasy casino run by mysterious supernatural forces. Rather than watching the story from a seat, you’re free […] \\n",
+    "url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2026-10-30/",
+    "event_url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2026-10-30/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "a2787b64437ba2f3",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-05",
+        "event_url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2026-12-05/"
+      },
+      {
+        "date": "2026-12-04",
+        "event_url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2026-12-04/"
+      },
+      {
+        "date": "2026-11-28",
+        "event_url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2026-11-28/"
+      },
+      {
+        "date": "2026-11-27",
+        "event_url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2026-11-27/"
+      },
+      {
+        "date": "2026-11-21",
+        "event_url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2026-11-21/"
+      },
+      {
+        "date": "2026-11-20",
+        "event_url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2026-11-20/"
+      },
+      {
+        "date": "2026-11-14",
+        "event_url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2026-11-14/"
+      },
+      {
+        "date": "2026-11-13",
+        "event_url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2026-11-13/"
+      },
+      {
+        "date": "2026-11-07",
+        "event_url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2026-11-07/"
+      },
+      {
+        "date": "2026-11-06",
+        "event_url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2026-11-06/"
+      },
+      {
+        "date": "2026-10-31",
+        "event_url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2026-10-31/"
+      },
+      {
+        "date": "2026-10-30",
+        "event_url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2026-10-30/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Poe Unexpected: Edgar Allan Poe Improvised",
+    "start_date": "2026-10-30",
+    "end_date": "2026-12-05",
+    "performance_dates": [
+      "2026-10-30",
+      "2026-10-31",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-12-04",
+      "2026-12-05"
+    ],
+    "venue": "Unexpected Productions Improv",
+    "producer": "Theatre Puget Sound",
+    "description": "A hauntingly hilarious Edgar Allan Poe-inspired improv comedy show where gothic mystery, audience suggestions, and Seattle laughs collide. Step into the shadows and uncover the lost tales of Edgar Allan […] \\n",
+    "url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-10-30/",
+    "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-10-30/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "68119a76fddc60e6",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-05",
+        "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-12-05/"
+      },
+      {
+        "date": "2026-12-04",
+        "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-12-04/"
+      },
+      {
+        "date": "2026-11-28",
+        "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-11-28/"
+      },
+      {
+        "date": "2026-11-27",
+        "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-11-27/"
+      },
+      {
+        "date": "2026-11-21",
+        "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-11-21/"
+      },
+      {
+        "date": "2026-11-20",
+        "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-11-20/"
+      },
+      {
+        "date": "2026-11-14",
+        "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-11-14/"
+      },
+      {
+        "date": "2026-11-13",
+        "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-11-13/"
+      },
+      {
+        "date": "2026-11-07",
+        "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-11-07/"
+      },
+      {
+        "date": "2026-11-06",
+        "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-11-06/"
+      },
+      {
+        "date": "2026-10-31",
+        "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-10-31/"
+      },
+      {
+        "date": "2026-10-30",
+        "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-10-30/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Chinese Lady",
+    "start_date": "2026-10-29",
+    "end_date": "2026-12-05",
+    "performance_dates": [
+      "2026-10-29",
+      "2026-10-30",
+      "2026-10-31",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05"
+    ],
+    "venue": "ArtsWest",
+    "producer": "Theatre Puget Sound",
+    "description": "The Chinese Lady is based on the true story of Afong Moy, a Chinese woman displayed as a living exhibit in 1800s America. Told in first person from her point […] \\n",
+    "url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-10-29/",
+    "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-10-29/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "ae9e481d31cf641d",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-05",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-12-05/"
+      },
+      {
+        "date": "2026-12-04",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-12-04/"
+      },
+      {
+        "date": "2026-12-03",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-12-03/"
+      },
+      {
+        "date": "2026-11-28",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-11-28/"
+      },
+      {
+        "date": "2026-11-27",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-11-27/"
+      },
+      {
+        "date": "2026-11-26",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-11-26/"
+      },
+      {
+        "date": "2026-11-21",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-11-21/"
+      },
+      {
+        "date": "2026-11-20",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-11-20/"
+      },
+      {
+        "date": "2026-11-19",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-11-19/"
+      },
+      {
+        "date": "2026-11-14",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-11-14/"
+      },
+      {
+        "date": "2026-11-13",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-11-13/"
+      },
+      {
+        "date": "2026-11-12",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-11-12/"
+      },
+      {
+        "date": "2026-11-07",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-11-07/"
+      },
+      {
+        "date": "2026-11-06",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-11-06/"
+      },
+      {
+        "date": "2026-11-05",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-11-05/"
+      },
+      {
+        "date": "2026-10-31",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-10-31/"
+      },
+      {
+        "date": "2026-10-30",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-10-30/"
+      },
+      {
+        "date": "2026-10-29",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-10-29/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false,
+    "run_end_date": "2026-10-11",
+    "run_end_source": "NWTheatre 2026 Shows directory"
+  },
+  {
+    "title": "Nanay",
+    "start_date": "2026-10-30",
+    "end_date": "2026-12-05",
+    "performance_dates": [
+      "2026-10-30",
+      "2026-10-31",
+      "2026-11-01",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-08",
+      "2026-11-09",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05"
+    ],
+    "venue": "Theatre Off Jackson",
+    "producer": "Theatre Puget Sound",
+    "description": "Pork Filled Productions Presents the World Premiere of a Spooky New play about sisterhood, loss and mothering. Angela arrives to congratulate her twin sister on her new baby, but instead […] \\n",
+    "url": "https://theatrepugetsound.org/event/nanay/2026-10-30/",
+    "event_url": "https://theatrepugetsound.org/event/nanay/2026-10-30/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "b009384b4b01a754",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-05",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-12-05/"
+      },
+      {
+        "date": "2026-12-04",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-12-04/"
+      },
+      {
+        "date": "2026-12-03",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-12-03/"
+      },
+      {
+        "date": "2026-11-28",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-11-28/"
+      },
+      {
+        "date": "2026-11-27",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-11-27/"
+      },
+      {
+        "date": "2026-11-26",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-11-26/"
+      },
+      {
+        "date": "2026-11-21",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-11-21/"
+      },
+      {
+        "date": "2026-11-20",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-11-20/"
+      },
+      {
+        "date": "2026-11-19",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-11-19/"
+      },
+      {
+        "date": "2026-11-14",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-11-14/2/"
+      },
+      {
+        "date": "2026-11-14",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-11-14/1/"
+      },
+      {
+        "date": "2026-11-13",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-11-13/"
+      },
+      {
+        "date": "2026-11-12",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-11-12/"
+      },
+      {
+        "date": "2026-11-11",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-11-11/"
+      },
+      {
+        "date": "2026-11-09",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-11-09/"
+      },
+      {
+        "date": "2026-11-08",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-11-08/"
+      },
+      {
+        "date": "2026-11-07",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-11-07/"
+      },
+      {
+        "date": "2026-11-06",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-11-06/"
+      },
+      {
+        "date": "2026-11-05",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-11-05/"
+      },
+      {
+        "date": "2026-11-01",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-11-01/"
+      },
+      {
+        "date": "2026-10-31",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-10-31/"
+      },
+      {
+        "date": "2026-10-30",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-10-30/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false,
+    "run_end_date": "2026-11-14",
+    "run_end_source": "NWTheatre 2026 Shows directory"
+  },
+  {
+    "title": "THE DUMB WAITER by Harold Pinter",
+    "start_date": "2026-10-29",
+    "end_date": "2026-11-28",
+    "performance_dates": [
+      "2026-10-29",
+      "2026-10-30",
+      "2026-10-31",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28"
+    ],
+    "venue": "Trinity Parish Hall",
+    "producer": "Theatre Puget Sound",
+    "description": "Sneaky Cat Acting Academy presents PROFESSIONAL SERIES PREMIERE THE DUMB WAITER By Harold Pinter Directed by Paul O’Connell Starring Terry Edward Moore* & Anthony Duckett* Thursdays, Fridays and Saturdays at […] \\n",
+    "url": "https://theatrepugetsound.org/event/the-dumb-waiter-by-harold-pinter/2026-10-29/",
+    "event_url": "https://theatrepugetsound.org/event/the-dumb-waiter-by-harold-pinter/2026-10-29/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "a4509238fcc8ce9a",
+    "performance_occurrences": [
+      {
+        "date": "2026-11-28",
+        "event_url": "https://theatrepugetsound.org/event/the-dumb-waiter-by-harold-pinter/2026-11-28/"
+      },
+      {
+        "date": "2026-11-27",
+        "event_url": "https://theatrepugetsound.org/event/the-dumb-waiter-by-harold-pinter/2026-11-27/"
+      },
+      {
+        "date": "2026-11-26",
+        "event_url": "https://theatrepugetsound.org/event/the-dumb-waiter-by-harold-pinter/2026-11-26/"
+      },
+      {
+        "date": "2026-11-14",
+        "event_url": "https://theatrepugetsound.org/event/the-dumb-waiter-by-harold-pinter/2026-11-14/"
+      },
+      {
+        "date": "2026-11-13",
+        "event_url": "https://theatrepugetsound.org/event/the-dumb-waiter-by-harold-pinter/2026-11-13/"
+      },
+      {
+        "date": "2026-11-12",
+        "event_url": "https://theatrepugetsound.org/event/the-dumb-waiter-by-harold-pinter/2026-11-12/"
+      },
+      {
+        "date": "2026-10-31",
+        "event_url": "https://theatrepugetsound.org/event/the-dumb-waiter-by-harold-pinter/2026-10-31/"
+      },
+      {
+        "date": "2026-10-30",
+        "event_url": "https://theatrepugetsound.org/event/the-dumb-waiter-by-harold-pinter/2026-10-30/"
+      },
+      {
+        "date": "2026-10-29",
+        "event_url": "https://theatrepugetsound.org/event/the-dumb-waiter-by-harold-pinter/2026-10-29/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Come On-A My House",
+    "start_date": "2026-11-28",
+    "end_date": "2026-11-28",
+    "performance_dates": [
+      "2026-11-28"
+    ],
+    "venue": "North City Bistro",
+    "producer": "Theatre Puget Sound",
+    "description": "Sugartime Trio Sophia Emanuel, Caitlin Frances, & Meg McLynn backed by their jazz trio The Mighty Few comprised of Phill Demaree, Chris Monroe, and Leeran Raphaely. The will be delivering […] \\n",
+    "url": "https://theatrepugetsound.org/event/come-on-a-my-house/",
+    "event_url": "https://theatrepugetsound.org/event/come-on-a-my-house/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "a80583c89bfbb1f8",
+    "performance_occurrences": [
+      {
+        "date": "2026-11-28",
+        "event_url": "https://theatrepugetsound.org/event/come-on-a-my-house/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Cinema Unexpected: An Improvised Movie Live",
+    "start_date": "2026-11-01",
+    "end_date": "2026-11-22",
+    "performance_dates": [
+      "2026-11-01",
+      "2026-11-08",
+      "2026-11-15",
+      "2026-11-22"
+    ],
+    "venue": "Unexpected Productions Improv",
+    "producer": "Theatre Puget Sound",
+    "description": "Local Improv talent meets local filmmakers in this magical comedy show Cinema Unexpected is a one-of-a-kind movie experience where local improv talent and filmmakers come together to create a film […] \\n",
+    "url": "https://theatrepugetsound.org/event/cinema-unexpected-an-improvised-movie-live/2026-11-01/",
+    "event_url": "https://theatrepugetsound.org/event/cinema-unexpected-an-improvised-movie-live/2026-11-01/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "1c9167def47938b2",
+    "performance_occurrences": [
+      {
+        "date": "2026-11-22",
+        "event_url": "https://theatrepugetsound.org/event/cinema-unexpected-an-improvised-movie-live/2026-11-22/"
+      },
+      {
+        "date": "2026-11-15",
+        "event_url": "https://theatrepugetsound.org/event/cinema-unexpected-an-improvised-movie-live/2026-11-15/"
+      },
+      {
+        "date": "2026-11-08",
+        "event_url": "https://theatrepugetsound.org/event/cinema-unexpected-an-improvised-movie-live/2026-11-08/"
+      },
+      {
+        "date": "2026-11-01",
+        "event_url": "https://theatrepugetsound.org/event/cinema-unexpected-an-improvised-movie-live/2026-11-01/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "St. Luke’s Theatre Company Presents “Working: A Musical”",
+    "start_date": "2026-11-13",
+    "end_date": "2026-11-22",
+    "performance_dates": [
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22"
+    ],
+    "venue": "St. Luke’s Theatre Company",
+    "producer": "Theatre Puget Sound",
+    "description": "Working is a powerful and heartfelt musical that celebrates the hopes, dreams, and daily lives of ordinary Americans. Workers from all walks of life – from waitresses and teachers to […] \\n",
+    "url": "https://theatrepugetsound.org/event/st-lukes-theatre-company-presents-working-a-musical/2026-11-13/",
+    "event_url": "https://theatrepugetsound.org/event/st-lukes-theatre-company-presents-working-a-musical/2026-11-13/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "440290ad3939d509",
+    "performance_occurrences": [
+      {
+        "date": "2026-11-22",
+        "event_url": "https://theatrepugetsound.org/event/st-lukes-theatre-company-presents-working-a-musical/2026-11-22/"
+      },
+      {
+        "date": "2026-11-21",
+        "event_url": "https://theatrepugetsound.org/event/st-lukes-theatre-company-presents-working-a-musical/2026-11-21/2/"
+      },
+      {
+        "date": "2026-11-21",
+        "event_url": "https://theatrepugetsound.org/event/st-lukes-theatre-company-presents-working-a-musical/2026-11-21/1/"
+      },
+      {
+        "date": "2026-11-20",
+        "event_url": "https://theatrepugetsound.org/event/st-lukes-theatre-company-presents-working-a-musical/2026-11-20/"
+      },
+      {
+        "date": "2026-11-15",
+        "event_url": "https://theatrepugetsound.org/event/st-lukes-theatre-company-presents-working-a-musical/2026-11-15/"
+      },
+      {
+        "date": "2026-11-14",
+        "event_url": "https://theatrepugetsound.org/event/st-lukes-theatre-company-presents-working-a-musical/2026-11-14/2/"
+      },
+      {
+        "date": "2026-11-14",
+        "event_url": "https://theatrepugetsound.org/event/st-lukes-theatre-company-presents-working-a-musical/2026-11-14/1/"
+      },
+      {
+        "date": "2026-11-13",
+        "event_url": "https://theatrepugetsound.org/event/st-lukes-theatre-company-presents-working-a-musical/2026-11-13/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Little Mermaid Original Musical Adaptation",
+    "start_date": "2026-11-21",
+    "end_date": "2026-11-22",
+    "performance_dates": [
+      "2026-11-21",
+      "2026-11-22"
+    ],
+    "venue": "STG at Kerry Hall",
+    "producer": "Theatre Puget Sound",
+    "description": "Variety Plus Theater presents an Original Musical Adaptation of the Little Mermaid Written & directed by Bob Gribas and Original Music by Angela Rinaldi-Gribas Fun for the whole family! November […] \\n",
+    "url": "https://theatrepugetsound.org/event/little-mermaid-original-musical-adaptation/2026-11-21/",
+    "event_url": "https://theatrepugetsound.org/event/little-mermaid-original-musical-adaptation/2026-11-21/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "95978641e8bf01b4",
+    "performance_occurrences": [
+      {
+        "date": "2026-11-22",
+        "event_url": "https://theatrepugetsound.org/event/little-mermaid-original-musical-adaptation/2026-11-22/"
+      },
+      {
+        "date": "2026-11-21",
+        "event_url": "https://theatrepugetsound.org/event/little-mermaid-original-musical-adaptation/2026-11-21/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Kit, Cat and Caboodle: An Improvised Musical Retrospective",
+    "start_date": "2026-11-07",
+    "end_date": "2026-11-21",
+    "performance_dates": [
+      "2026-11-07",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-20",
+      "2026-11-21"
+    ],
+    "venue": "Unexpected Productions Improv",
+    "producer": "Theatre Puget Sound",
+    "description": "A completely improvised musical about the rise, drama, and legendary songs of the world’s most iconic trio. Every legendary group has a story. The meteoric rise. The backstage drama. The […] \\n",
+    "url": "https://theatrepugetsound.org/event/kit-cat-and-caboodle-an-improvised-musical-retrospective/2026-11-07/",
+    "event_url": "https://theatrepugetsound.org/event/kit-cat-and-caboodle-an-improvised-musical-retrospective/2026-11-07/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "82fcb919f7080b0e",
+    "performance_occurrences": [
+      {
+        "date": "2026-11-21",
+        "event_url": "https://theatrepugetsound.org/event/kit-cat-and-caboodle-an-improvised-musical-retrospective/2026-11-21/"
+      },
+      {
+        "date": "2026-11-20",
+        "event_url": "https://theatrepugetsound.org/event/kit-cat-and-caboodle-an-improvised-musical-retrospective/2026-11-20/"
+      },
+      {
+        "date": "2026-11-14",
+        "event_url": "https://theatrepugetsound.org/event/kit-cat-and-caboodle-an-improvised-musical-retrospective/2026-11-14/"
+      },
+      {
+        "date": "2026-11-13",
+        "event_url": "https://theatrepugetsound.org/event/kit-cat-and-caboodle-an-improvised-musical-retrospective/2026-11-13/"
+      },
+      {
+        "date": "2026-11-07",
+        "event_url": "https://theatrepugetsound.org/event/kit-cat-and-caboodle-an-improvised-musical-retrospective/2026-11-07/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Table 17",
+    "start_date": "2026-10-28",
+    "end_date": "2026-11-15",
+    "performance_dates": [
+      "2026-10-28",
+      "2026-10-29",
+      "2026-10-30",
+      "2026-10-31",
+      "2026-11-01",
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-08",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15"
+    ],
+    "venue": "Union Arts Center",
+    "producer": "Theatre Puget Sound",
+    "description": "If your ex called, would you answer? Jada and Dallas were once engaged. Now, two years after their breakup, they’re sitting across from each other at their favorite restaurant, trying […] \\n",
+    "url": "https://theatrepugetsound.org/event/table-17/2026-10-28/",
+    "event_url": "https://theatrepugetsound.org/event/table-17/2026-10-28/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "10facaac78b54698",
+    "performance_occurrences": [
+      {
+        "date": "2026-11-15",
+        "event_url": "https://theatrepugetsound.org/event/table-17/2026-11-15/"
+      },
+      {
+        "date": "2026-11-14",
+        "event_url": "https://theatrepugetsound.org/event/table-17/2026-11-14/2/"
+      },
+      {
+        "date": "2026-11-14",
+        "event_url": "https://theatrepugetsound.org/event/table-17/2026-11-14/1/"
+      },
+      {
+        "date": "2026-11-13",
+        "event_url": "https://theatrepugetsound.org/event/table-17/2026-11-13/"
+      },
+      {
+        "date": "2026-11-12",
+        "event_url": "https://theatrepugetsound.org/event/table-17/2026-11-12/2/"
+      },
+      {
+        "date": "2026-11-12",
+        "event_url": "https://theatrepugetsound.org/event/table-17/2026-11-12/1/"
+      },
+      {
+        "date": "2026-11-08",
+        "event_url": "https://theatrepugetsound.org/event/table-17/2026-11-08/2/"
+      },
+      {
+        "date": "2026-11-08",
+        "event_url": "https://theatrepugetsound.org/event/table-17/2026-11-08/1/"
+      },
+      {
+        "date": "2026-11-07",
+        "event_url": "https://theatrepugetsound.org/event/table-17/2026-11-07/2/"
+      },
+      {
+        "date": "2026-11-07",
+        "event_url": "https://theatrepugetsound.org/event/table-17/2026-11-07/1/"
+      },
+      {
+        "date": "2026-11-06",
+        "event_url": "https://theatrepugetsound.org/event/table-17/2026-11-06/"
+      },
+      {
+        "date": "2026-11-05",
+        "event_url": "https://theatrepugetsound.org/event/table-17/2026-11-05/"
+      },
+      {
+        "date": "2026-11-04",
+        "event_url": "https://theatrepugetsound.org/event/table-17/2026-11-04/"
+      },
+      {
+        "date": "2026-11-03",
+        "event_url": "https://theatrepugetsound.org/event/table-17/2026-11-03/"
+      },
+      {
+        "date": "2026-11-01",
+        "event_url": "https://theatrepugetsound.org/event/table-17/2026-11-01/2/"
+      },
+      {
+        "date": "2026-11-01",
+        "event_url": "https://theatrepugetsound.org/event/table-17/2026-11-01/1/"
+      },
+      {
+        "date": "2026-10-31",
+        "event_url": "https://theatrepugetsound.org/event/table-17/2026-10-31/2/"
+      },
+      {
+        "date": "2026-10-31",
+        "event_url": "https://theatrepugetsound.org/event/table-17/2026-10-31/1/"
+      },
+      {
+        "date": "2026-10-30",
+        "event_url": "https://theatrepugetsound.org/event/table-17/2026-10-30/"
+      },
+      {
+        "date": "2026-10-29",
+        "event_url": "https://theatrepugetsound.org/event/table-17/2026-10-29/"
+      },
+      {
+        "date": "2026-10-28",
+        "event_url": "https://theatrepugetsound.org/event/table-17/2026-10-28/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false,
+    "run_end_date": "2026-11-15",
+    "run_end_source": "NWTheatre 2026 Shows directory"
+  },
+  {
+    "title": "Smoke on the Mountain",
+    "start_date": "2026-10-28",
+    "end_date": "2026-11-14",
+    "performance_dates": [
+      "2026-10-28",
+      "2026-10-29",
+      "2026-10-30",
+      "2026-10-31",
+      "2026-11-04",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-11",
+      "2026-11-12",
+      "2026-11-13",
+      "2026-11-14"
+    ],
+    "venue": "Taproot Theatre",
+    "producer": "Theatre Puget Sound",
+    "description": "Smoke on the Mountain Book by Connie Ray Conceived by Alan Bailey Musical arrangements by Mike Craver and Mark Hardwick It’s the summer of 1938 in Appalachia, and the Sanders […] \\n",
+    "url": "https://theatrepugetsound.org/event/smoke-on-the-mountain/2026-10-28/",
+    "event_url": "https://theatrepugetsound.org/event/smoke-on-the-mountain/2026-10-28/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "51d3fc4fdee75d19",
+    "performance_occurrences": [
+      {
+        "date": "2026-11-14",
+        "event_url": "https://theatrepugetsound.org/event/smoke-on-the-mountain/2026-11-14/"
+      },
+      {
+        "date": "2026-11-13",
+        "event_url": "https://theatrepugetsound.org/event/smoke-on-the-mountain/2026-11-13/"
+      },
+      {
+        "date": "2026-11-12",
+        "event_url": "https://theatrepugetsound.org/event/smoke-on-the-mountain/2026-11-12/"
+      },
+      {
+        "date": "2026-11-11",
+        "event_url": "https://theatrepugetsound.org/event/smoke-on-the-mountain/2026-11-11/"
+      },
+      {
+        "date": "2026-11-07",
+        "event_url": "https://theatrepugetsound.org/event/smoke-on-the-mountain/2026-11-07/"
+      },
+      {
+        "date": "2026-11-06",
+        "event_url": "https://theatrepugetsound.org/event/smoke-on-the-mountain/2026-11-06/"
+      },
+      {
+        "date": "2026-11-05",
+        "event_url": "https://theatrepugetsound.org/event/smoke-on-the-mountain/2026-11-05/"
+      },
+      {
+        "date": "2026-11-04",
+        "event_url": "https://theatrepugetsound.org/event/smoke-on-the-mountain/2026-11-04/"
+      },
+      {
+        "date": "2026-10-31",
+        "event_url": "https://theatrepugetsound.org/event/smoke-on-the-mountain/2026-10-31/"
+      },
+      {
+        "date": "2026-10-30",
+        "event_url": "https://theatrepugetsound.org/event/smoke-on-the-mountain/2026-10-30/"
+      },
+      {
+        "date": "2026-10-29",
+        "event_url": "https://theatrepugetsound.org/event/smoke-on-the-mountain/2026-10-29/"
+      },
+      {
+        "date": "2026-10-28",
+        "event_url": "https://theatrepugetsound.org/event/smoke-on-the-mountain/2026-10-28/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Cold Reads/Cold Brews",
+    "start_date": "2026-11-11",
+    "end_date": "2026-11-11",
+    "performance_dates": [
+      "2026-11-11"
+    ],
+    "venue": "The Watershed Pub & Kitchen",
+    "producer": "Theatre Puget Sound",
+    "description": "Cold Reads/Cold Brews is a monthly gathering of people interested in reading plays while quaffing a beverage of choice at a local public house. It is also a way that […] \\n",
+    "url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-11-11/",
+    "event_url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-11-11/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "3ce64c3aba3cd5e3",
+    "performance_occurrences": [
+      {
+        "date": "2026-11-11",
+        "event_url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-11-11/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "नेहा & Neel (Neha and Neel | नेहा और नील)",
+    "start_date": "2026-10-28",
+    "end_date": "2026-11-08",
+    "performance_dates": [
+      "2026-10-28",
+      "2026-10-29",
+      "2026-10-30",
+      "2026-11-01",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-08"
+    ],
+    "venue": "Seattle Public Theater",
+    "producer": "Theatre Puget Sound",
+    "description": "Seattle Public Theater and Pratidhwani present नेहा & Neel. Neha (नेहा) fears she has failed to pass her language and culture down to her seventeen-year-old son, Neel (नील). A summer […] \\n",
+    "url": "https://theatrepugetsound.org/event/%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-neel-neha-and-neel-%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-%e0%a4%94%e0%a4%b0-%e0%a4%a8%e0%a5%80%e0%a4%b2/2026-10-28/",
+    "event_url": "https://theatrepugetsound.org/event/%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-neel-neha-and-neel-%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-%e0%a4%94%e0%a4%b0-%e0%a4%a8%e0%a5%80%e0%a4%b2/2026-10-28/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "cc3983c894827769",
+    "performance_occurrences": [
+      {
+        "date": "2026-11-08",
+        "event_url": "https://theatrepugetsound.org/event/%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-neel-neha-and-neel-%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-%e0%a4%94%e0%a4%b0-%e0%a4%a8%e0%a5%80%e0%a4%b2/2026-11-08/"
+      },
+      {
+        "date": "2026-11-07",
+        "event_url": "https://theatrepugetsound.org/event/%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-neel-neha-and-neel-%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-%e0%a4%94%e0%a4%b0-%e0%a4%a8%e0%a5%80%e0%a4%b2/2026-11-07/"
+      },
+      {
+        "date": "2026-11-06",
+        "event_url": "https://theatrepugetsound.org/event/%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-neel-neha-and-neel-%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-%e0%a4%94%e0%a4%b0-%e0%a4%a8%e0%a5%80%e0%a4%b2/2026-11-06/"
+      },
+      {
+        "date": "2026-11-05",
+        "event_url": "https://theatrepugetsound.org/event/%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-neel-neha-and-neel-%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-%e0%a4%94%e0%a4%b0-%e0%a4%a8%e0%a5%80%e0%a4%b2/2026-11-05/"
+      },
+      {
+        "date": "2026-11-01",
+        "event_url": "https://theatrepugetsound.org/event/%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-neel-neha-and-neel-%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-%e0%a4%94%e0%a4%b0-%e0%a4%a8%e0%a5%80%e0%a4%b2/2026-11-01/"
+      },
+      {
+        "date": "2026-10-30",
+        "event_url": "https://theatrepugetsound.org/event/%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-neel-neha-and-neel-%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-%e0%a4%94%e0%a4%b0-%e0%a4%a8%e0%a5%80%e0%a4%b2/2026-10-30/"
+      },
+      {
+        "date": "2026-10-29",
+        "event_url": "https://theatrepugetsound.org/event/%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-neel-neha-and-neel-%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-%e0%a4%94%e0%a4%b0-%e0%a4%a8%e0%a5%80%e0%a4%b2/2026-10-29/"
+      },
+      {
+        "date": "2026-10-28",
+        "event_url": "https://theatrepugetsound.org/event/%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-neel-neha-and-neel-%e0%a4%a8%e0%a5%87%e0%a4%b9%e0%a4%be-%e0%a4%94%e0%a4%b0-%e0%a4%a8%e0%a5%80%e0%a4%b2/2026-10-28/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Young Frankenstein",
+    "start_date": "2026-10-30",
+    "end_date": "2026-11-08",
+    "performance_dates": [
+      "2026-10-30",
+      "2026-10-31",
+      "2026-11-01",
+      "2026-11-05",
+      "2026-11-06",
+      "2026-11-07",
+      "2026-11-08"
+    ],
+    "venue": "Studio East",
+    "producer": "Theatre Puget Sound",
+    "description": "Studio East’s Pre-Professional Program is back with Young Frankenstein! Our cast, aged 9-20, brings Mel Brooks’ legendary film to life with an electrifying performance. Get tickets today! SHOW SYNOPSIS From […] \\n",
+    "url": "https://theatrepugetsound.org/event/young-frankenstein/2026-10-30/",
+    "event_url": "https://theatrepugetsound.org/event/young-frankenstein/2026-10-30/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "e2d4b8c35bbfef23",
+    "performance_occurrences": [
+      {
+        "date": "2026-11-08",
+        "event_url": "https://theatrepugetsound.org/event/young-frankenstein/2026-11-08/"
+      },
+      {
+        "date": "2026-11-07",
+        "event_url": "https://theatrepugetsound.org/event/young-frankenstein/2026-11-07/2/"
+      },
+      {
+        "date": "2026-11-07",
+        "event_url": "https://theatrepugetsound.org/event/young-frankenstein/2026-11-07/1/"
+      },
+      {
+        "date": "2026-11-06",
+        "event_url": "https://theatrepugetsound.org/event/young-frankenstein/2026-11-06/"
+      },
+      {
+        "date": "2026-11-05",
+        "event_url": "https://theatrepugetsound.org/event/young-frankenstein/2026-11-05/"
+      },
+      {
+        "date": "2026-11-01",
+        "event_url": "https://theatrepugetsound.org/event/young-frankenstein/2026-11-01/"
+      },
+      {
+        "date": "2026-10-31",
+        "event_url": "https://theatrepugetsound.org/event/young-frankenstein/2026-10-31/"
+      },
+      {
+        "date": "2026-10-30",
+        "event_url": "https://theatrepugetsound.org/event/young-frankenstein/2026-10-30/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Trouble Feature at Jules Maes Saloon",
+    "start_date": "2026-10-28",
+    "end_date": "2026-11-01",
+    "performance_dates": [
+      "2026-10-28",
+      "2026-10-29",
+      "2026-11-01"
+    ],
+    "venue": "Jules Maes Saloon",
+    "producer": "Theatre Puget Sound",
+    "description": "In this improvised role-playing game show, a rotating cast of performers compete to survive a horror movie by pulling blocks from an increasingly shaky tower. In an innovative format inspired […] \\n",
+    "url": "https://theatrepugetsound.org/event/trouble-feature-at-jules-maes-saloon/2026-10-28/",
+    "event_url": "https://theatrepugetsound.org/event/trouble-feature-at-jules-maes-saloon/2026-10-28/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "648f7ad4a23da81b",
+    "performance_occurrences": [
+      {
+        "date": "2026-11-01",
+        "event_url": "https://theatrepugetsound.org/event/trouble-feature-at-jules-maes-saloon/2026-11-01/"
+      },
+      {
+        "date": "2026-10-29",
+        "event_url": "https://theatrepugetsound.org/event/trouble-feature-at-jules-maes-saloon/2026-10-29/"
+      },
+      {
+        "date": "2026-10-28",
+        "event_url": "https://theatrepugetsound.org/event/trouble-feature-at-jules-maes-saloon/2026-10-28/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Guy Who Didn’t Like Musicals",
+    "start_date": "2026-10-30",
+    "end_date": "2026-11-01",
+    "performance_dates": [
+      "2026-10-30",
+      "2026-10-31",
+      "2026-11-01"
+    ],
+    "venue": "Youngstown Cultural Arts Center",
+    "producer": "Theatre Puget Sound",
+    "description": "In this campy horror-comedy, everything in Hatchetfield seemed normal until people began singing... Then, they began dancing... And now, a musical pandemic is sweeping the entire city. It’s up to […] \\n",
+    "url": "https://theatrepugetsound.org/event/the-guy-who-didnt-like-musicals/2026-10-30/",
+    "event_url": "https://theatrepugetsound.org/event/the-guy-who-didnt-like-musicals/2026-10-30/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "4eaaf527d4098775",
+    "performance_occurrences": [
+      {
+        "date": "2026-11-01",
+        "event_url": "https://theatrepugetsound.org/event/the-guy-who-didnt-like-musicals/2026-11-01/"
+      },
+      {
+        "date": "2026-10-31",
+        "event_url": "https://theatrepugetsound.org/event/the-guy-who-didnt-like-musicals/2026-10-31/"
+      },
+      {
+        "date": "2026-10-30",
+        "event_url": "https://theatrepugetsound.org/event/the-guy-who-didnt-like-musicals/2026-10-30/"
       }
     ],
     "sources": [
