@@ -7908,5 +7908,97 @@
       "Theatre Puget Sound Community Events Calendar"
     ],
     "featured": false
+  },
+  {
+    "title": "Prance & Be Merry",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Seattle Men's Chorus",
+    "producer": "Seattle Men's Chorus",
+    "description": "Seattle Men's Chorus rings in the holidays with its signature seasonal performance, featuring a full herd of reindeer numbers and festive favorites, Christmas comedy, dancing, prancing and a sing-along. This year's run adds a new stop in Olympia at the Kenneth J. Minnaert Center for the Arts, alongside returning performances in Seattle, Tacoma, and Everett. A special holiday kids' show is included, with children 12 and under admitted free.",
+    "url": "https://www.broadwayworld.com/seattle/regional/Prance-Be-Merry",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/Prance-Be-Merry",
+    "run_start_date": "2026-12-04",
+    "run_end_date": "2026-12-22",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "b668d4fc3cb9f4aa",
+    "performance_occurrences": [],
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Where Blooming Flowers Meet The Sky",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Lakewood Playhouse",
+    "producer": "Lakewood Playhouse",
+    "description": "What does it mean to find your voice - and to use it with courage? Where Blooming Flowers Meet The Sky follows Zhuli, a young artist searching for her place in the world as she writes a new book of poetry. Along her journey, she is visited by three ancestors whose lives were shaped by the struggles and triumphs of the 1960s civil rights era. Through their stories, Zhuli is guided toward a deeper understanding of her own power, purpose, and responsibility. In alignment with Lakewood Playhouse’s...",
+    "url": "https://www.broadwayworld.com/seattle/regional/Where-Blooming-Flowers-Meet-The-Sky-4383569",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/Where-Blooming-Flowers-Meet-The-Sky-4383569",
+    "run_start_date": "2026-12-04",
+    "run_end_date": "2026-12-20",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "dc0c15e8eaecb960",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Village Theatre Presents Dragapella: Oy Vey in a Manger",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Village Theatre",
+    "producer": "Village Theatre",
+    "description": "It’s the most fabulous show in town! America’s Favorite Beautyshop Quartet,Dragapella! make their long-awaited Everett debut with this irreverent holiday smash. Four performers in glorious drag — and even more glorious four-part harmony — skewer the season with three decades’ worth of bawdy, brilliant wit. Naughty, never nice, and not-to-be-missed. (Recommended for adults.) Audience Note: Dragapella shows contain very adult language and themes, political commentary, and plenty of...",
+    "url": "https://www.broadwayworld.com/seattle/regional/Village-Theatre-Presents-DragapellaOy-Vey-in-a-Manger-4401708",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/Village-Theatre-Presents-DragapellaOy-Vey-in-a-Manger-4401708",
+    "run_start_date": "2026-12-16",
+    "run_end_date": "2026-12-20",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "f765634c93710039",
+    "performance_occurrences": [],
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Best Christmas Pageant Ever",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "The Leo Kreielsheimer Theater",
+    "producer": "The Leo Kreielsheimer Theater",
+    "description": "By Barbara Robinson.",
+    "url": "https://www.broadwayworld.com/seattle/regional/The-Best-Christmas-Pageant-Ever-4417465",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/The-Best-Christmas-Pageant-Ever-4417465",
+    "run_start_date": "2026-12-10",
+    "run_end_date": "2026-12-20",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "5ab810e0f37808c0",
+    "performance_occurrences": [],
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
   }
 ]
