@@ -3,6 +3,17 @@
   "timezone": "America/Los_Angeles",
   "sources": [
     {
+      "name": "Village Theatre See a Show",
+      "url": "https://villagetheatre.org/see-a-show/",
+      "type": "html",
+      "enabled": true,
+      "priority": 1,
+      "producer": "Village Theatre",
+      "producer_type": "producer",
+      "discovery_only": true,
+      "parser": "village_theatre"
+    },
+    {
       "name": "Theatre Puget Sound Community Events Calendar",
       "url": "https://theatrepugetsound.org/community-events-calendar/",
       "type": "html",
