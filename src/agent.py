@@ -1350,7 +1350,7 @@ def main():
             prior["producer"] = ""
             prior["producer_type"] = "aggregator"
     productions = merge(productions, found)
-    # Unverified BroadwayWorld-only records must not retain dates previously
+    # Unverified discovery-only records must not retain dates previously
     # harvested from generic listing cards or stale saved inventory.
     for production in productions:
         sources = set(production.get("sources") or [])
