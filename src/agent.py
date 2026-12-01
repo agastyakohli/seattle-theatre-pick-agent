@@ -759,9 +759,8 @@ def verify_discovery_schedule(item):
     if not event_url:
         return []
     event_host = urlparse(event_url).netloc.casefold()
-    if ("villagetheatre.org" in event_host
-            or clean(item.get("producer")).casefold() == "village theatre"):
-        return verify_village_theatre_schedule(item, event_url if "villagetheatre.org" in event_host else "")
+    if "villagetheatre.org" in event_host:
+        return verify_village_theatre_schedule(item, event_url)
     today = datetime.now(TZ).date()
     session = requests.Session()
     session.headers.update(HEADERS)
