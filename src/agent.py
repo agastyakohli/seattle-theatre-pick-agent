@@ -557,6 +557,7 @@ def village_title_key(value):
     """Normalize Village Theatre calendar labels without conflating special events."""
     text = clean(value).casefold().replace("™", "").replace("®", "")
     text = re.sub(r"^(?:village\s+theatre\s+presents|vt\s+presents)\s*[-:–]?\s*", "", text)
+    text = re.sub(r"^dragapella\s*:\s*", "", text)
     text = re.sub(r"\s*-\s*kidstage\s+(?:issaquah|everett)\s*$", "", text)
     text = re.sub(r"\s*-\s*(?:issaquah|everett)\s*$", "", text)
     text = re.sub(r"\s*:\s*the\s+musical\s*$", "", text)
@@ -567,7 +568,7 @@ def village_title_key(value):
 def parse_village_run_dates(value):
     """Read a dated run range from Village Theatre's show-listing cards."""
     text = clean(value).upper().replace("–", "-").replace("—", "-")
-    months = r"(JAN(?:UARY)?|FEB(?:RUARY)?|MAR(?:CH)?|APR(?:IL)?|MAY|JUN(?:E)?|JUL(?:Y)?|AUG(?:UST)?|SEP(?:TEMBER)?|OCT(?:OBER)?|NOV(?:EMBER)?|DEC(?:EMBER)?)"
+    months = r"(?:JAN(?:UARY)?|FEB(?:RUARY)?|MAR(?:CH)?|APR(?:IL)?|MAY|JUN(?:E)?|JUL(?:Y)?|AUG(?:UST)?|SEP(?:TEMBER)?|OCT(?:OBER)?|NOV(?:EMBER)?|DEC(?:EMBER)?)"
     pattern = re.compile(
         rf"\b(?P<m1>{months})\s+(?P<d1>\d{{1,2}})"
         rf"(?:,\s*(?P<y1>20\d{{2}}))?"
