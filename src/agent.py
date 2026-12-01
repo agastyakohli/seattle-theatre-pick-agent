@@ -602,16 +602,16 @@ def parse_village_run_dates(value):
 
 def village_official_show_url(title, soup, card, source_url):
     """Find a production-specific Village Theatre page, never a generic index."""
-    host = urlparse(source_url).netloc.casefold()
+    host = urlparse(source_url).netloc.casefold().removeprefix("www.")
     target = village_title_key(title)
     for anchor in card.select("a[href]") if card else []:
         label = clean(anchor.get_text(" ", strip=True)).casefold()
         href = urljoin(source_url, anchor.get("href", ""))
-        if ("learn more" in label or "show details" in label) and urlparse(href).netloc.casefold() == host:
+        if ("learn more" in label or "show details" in label) and urlparse(href).netloc.casefold().removeprefix("www.") == host:
             return href
     for anchor in soup.select("a[href]"):
         href = urljoin(source_url, anchor.get("href", ""))
-        if urlparse(href).netloc.casefold() != host:
+        if urlparse(href).netloc.casefold().removeprefix("www.") != host:
             continue
         path = urlparse(href).path.rstrip("/").casefold()
         if not path or path in ("/see-a-show", "/shows", "/mainstage", "/vtpresents"):
