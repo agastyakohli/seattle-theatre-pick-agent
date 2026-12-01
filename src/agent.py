@@ -426,6 +426,10 @@ def extract(source):
         ][:8],
     }
     results = []
+    if source.get("parser") == "village_theatre":
+        results = parse_village_theatre_discovery_page(soup, source)
+        diagnostic["village_discoveries"] = len(results)
+        return {"productions": results, "diagnostic": diagnostic}
     if source["name"] == "NWTheatre Calendar":
         feed_url = "https://www.nwtheatre.org/"
         feed_response = requests.get(
@@ -548,11 +552,215 @@ def extract(source):
 
 
 
+
+def village_title_key(value):
+    """Normalize Village Theatre calendar labels without conflating special events."""
+    text = clean(value).casefold().replace("™", "").replace("®", "")
+    text = re.sub(r"^(?:village\s+theatre\s+presents|vt\s+presents)\s*[-:–]?\s*", "", text)
+    text = re.sub(r"\s*-\s*kidstage\s+(?:issaquah|everett)\s*$", "", text)
+    text = re.sub(r"\s*-\s*(?:issaquah|everett)\s*$", "", text)
+    text = re.sub(r"\s*:\s*the\s+musical\s*$", "", text)
+    text = re.sub(r"\s+the\s+musical\s*$", "", text)
+    return frozenset(title_tokens(text))
+
+
+def parse_village_run_dates(value):
+    """Read a dated run range from Village Theatre's show-listing cards."""
+    text = clean(value).upper().replace("–", "-").replace("—", "-")
+    months = r"(JAN(?:UARY)?|FEB(?:RUARY)?|MAR(?:CH)?|APR(?:IL)?|MAY|JUN(?:E)?|JUL(?:Y)?|AUG(?:UST)?|SEP(?:TEMBER)?|OCT(?:OBER)?|NOV(?:EMBER)?|DEC(?:EMBER)?)"
+    pattern = re.compile(
+        rf"\b(?P<m1>{months})\s+(?P<d1>\d{{1,2}})"
+        rf"(?:,\s*(?P<y1>20\d{{2}}))?"
+        rf"(?:\s*-\s*(?:(?P<m2>{months})\s+)?(?P<d2>\d{{1,2}})"
+        rf"(?:,\s*(?P<y2>20\d{{2}}))?)?\b",
+        re.IGNORECASE)
+    match = pattern.search(text)
+    if not match:
+        return None, None
+    month_names = {
+        "JAN": 1, "FEB": 2, "MAR": 3, "APR": 4, "MAY": 5, "JUN": 6,
+        "JUL": 7, "AUG": 8, "SEP": 9, "OCT": 10, "NOV": 11, "DEC": 12}
+    m1 = month_names[match.group("m1")[:3].upper()]
+    d1 = int(match.group("d1"))
+    m2 = month_names[(match.group("m2") or match.group("m1"))[:3].upper()]
+    d2 = int(match.group("d2") or d1)
+    y2 = int(match.group("y2")) if match.group("y2") else None
+    y1 = int(match.group("y1")) if match.group("y1") else (y2 or datetime.now(TZ).year)
+    if not match.group("y1") and y2 and m1 > m2:
+        y1 -= 1
+    end_year = y2 or y1
+    try:
+        start = date(y1, m1, d1)
+        end = date(end_year, m2, d2)
+    except ValueError:
+        return None, None
+    if end < start:
+        return None, None
+    return start.isoformat(), end.isoformat()
+
+
+def village_official_show_url(title, soup, card, source_url):
+    """Find a production-specific Village Theatre page, never a generic index."""
+    host = urlparse(source_url).netloc.casefold()
+    target = village_title_key(title)
+    for anchor in card.select("a[href]") if card else []:
+        label = clean(anchor.get_text(" ", strip=True)).casefold()
+        href = urljoin(source_url, anchor.get("href", ""))
+        if ("learn more" in label or "show details" in label) and urlparse(href).netloc.casefold() == host:
+            return href
+    for anchor in soup.select("a[href]"):
+        href = urljoin(source_url, anchor.get("href", ""))
+        if urlparse(href).netloc.casefold() != host:
+            continue
+        path = urlparse(href).path.rstrip("/").casefold()
+        if not path or path in ("/see-a-show", "/shows", "/mainstage", "/vtpresents"):
+            continue
+        if village_title_key(anchor.get_text(" ", strip=True)) == target and target:
+            return href
+    return ""
+
+
+def parse_village_theatre_discovery_page(soup, source):
+    """Discover current Village Theatre productions; run ranges are not performance dates."""
+    allowed_sections = {
+        "mainstage theater", "village theatre presents", "student-performed productions"}
+    section = ""
+    results = []
+    today = datetime.now(TZ).date()
+    for heading in soup.select("h1, h2, h3, h4, h5, h6"):
+        title = clean(heading.get_text(" ", strip=True))
+        folded = title.casefold()
+        if folded in ("mainstage theater", "village theatre presents",
+                      "student-performed productions", "community events"):
+            section = folded
+            continue
+        if section not in allowed_sections or not title:
+            continue
+        card = None
+        card_text = ""
+        for ancestor in heading.parents:
+            if getattr(ancestor, "name", "") in ("body", "html"):
+                break
+            candidate_text = clean(ancestor.get_text(" ", strip=True))
+            if len(candidate_text) > 1200:
+                continue
+            start, end = parse_village_run_dates(candidate_text)
+            if start and end:
+                card, card_text = ancestor, candidate_text
+                break
+        if not card:
+            continue
+        start, end = parse_village_run_dates(card_text)
+        if not start or not end or date.fromisoformat(end) < today:
+            continue
+        official_url = village_official_show_url(title, soup, card, source["url"])
+        if not official_url:
+            print("VILLAGE DISCOVERY SKIP: no production-specific official page for", title)
+            continue
+        results.append({
+            "title": title, "start_date": None, "end_date": None,
+            "performance_dates": [], "run_start_date": start, "run_end_date": end,
+            "venue": "", "producer": "Village Theatre", "description": "",
+            "url": official_url, "event_url": official_url, "producer_url": official_url,
+            "source": source["name"], "source_priority": source.get("priority", 1),
+            "producer_type": "producer"})
+        print("VILLAGE DISCOVERY:", title, "| run:", start, "to", end, "| page:", official_url)
+    return results
+
+
+def verify_village_theatre_schedule(item, producer_page=""):
+    """Verify individual show dates against Village Theatre's Spektrix month calendar."""
+    today = datetime.now(TZ).date()
+    try:
+        run_start = date.fromisoformat(item.get("run_start_date") or today.isoformat())
+    except ValueError:
+        run_start = today
+    try:
+        run_end = date.fromisoformat(item.get("run_end_date") or (today + timedelta(days=180)).isoformat())
+    except ValueError:
+        run_end = today + timedelta(days=180)
+    if run_end < today:
+        return []
+    search_start = max(today, run_start)
+    month_cursor = date(search_start.year, search_start.month, 1)
+    final_month = date(run_end.year, run_end.month, 1)
+    target = village_title_key(item.get("title", ""))
+    verified = {}
+    checked = 0
+    while month_cursor <= final_month and checked < 13:
+        month_url = (
+            "https://ticketing.villagetheatre.org/villagetheatre/website/"
+            f"EventList.aspx?MonthSelect={month_cursor.year}{month_cursor.month:02d}&SortBy=Name")
+        checked += 1
+        try:
+            response = requests.get(month_url, headers=HEADERS, timeout=12)
+            response.raise_for_status()
+            soup = BeautifulSoup(response.text, "html.parser")
+            visible = clean(soup.get_text(" ", strip=True))
+            month_match = re.search(
+                r"Displaying events between\s+([A-Za-z]+)\s+\d{1,2},\s+(20\d{2})",
+                visible, re.IGNORECASE)
+            if month_match:
+                calendar_month = datetime.strptime(month_match.group(1)[:3].title(), "%b").month
+                calendar_year = int(month_match.group(2))
+            else:
+                calendar_month, calendar_year = month_cursor.month, month_cursor.year
+            for anchor in soup.select("a[href]"):
+                if village_title_key(anchor.get_text(" ", strip=True)) != target or not target:
+                    continue
+                card = None
+                card_text = ""
+                for ancestor in [anchor, *list(anchor.parents)[:8]]:
+                    text_value = clean(ancestor.get_text(" ", strip=True))
+                    if re.search(r"\bDates\s*:", text_value, re.IGNORECASE):
+                        card, card_text = ancestor, text_value
+                        break
+                if not card:
+                    continue
+                date_match = re.search(
+                    r"\bDates\s*:\s*(.*?)(?:Booking and More Information|$)",
+                    card_text, re.IGNORECASE)
+                if not date_match:
+                    continue
+                for weekday, day_number in re.findall(
+                        r"\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun)\w*\s+(\d{1,2})\b",
+                        date_match.group(1), re.IGNORECASE):
+                    try:
+                        occurrence = date(calendar_year, calendar_month, int(day_number))
+                    except ValueError:
+                        continue
+                    if occurrence.strftime("%a").casefold() != weekday[:3].casefold():
+                        continue
+                    if search_start <= occurrence <= run_end:
+                        verified[occurrence.isoformat()] = month_url
+        except Exception as exc:
+            print("VILLAGE CALENDAR FETCH WARNING:", month_url, str(exc)[:180])
+        month_cursor = date(
+            month_cursor.year + (1 if month_cursor.month == 12 else 0),
+            1 if month_cursor.month == 12 else month_cursor.month + 1, 1)
+    if not verified:
+        print("VILLAGE SCHEDULE VERIFY: no matching individual dates for",
+              clean(item.get("title")), "| calendar months checked:", checked)
+        return []
+    official_url = producer_page or item.get("producer_url") or item.get("event_url") or item.get("url")
+    item["producer_url"] = official_url
+    item["ticket_url"] = ""
+    item["verified_schedule_url"] = next(iter(verified.values()))
+    print("VILLAGE SCHEDULE VERIFY: VERIFIED", clean(item.get("title")),
+          "| dates:", ", ".join(sorted(verified)),
+          "| producer:", official_url, "| calendar:", item["verified_schedule_url"])
+    return [{"date": day, "event_url": official_url} for day in sorted(verified)]
+
+
 def verify_discovery_schedule(item):
     """Follow an aggregator lead only through genuine producer/ticketing links."""
     event_url = item.get("event_url") or item.get("url")
     if not event_url:
         return []
+    event_host = urlparse(event_url).netloc.casefold()
+    if ("villagetheatre.org" in event_host
+            or clean(item.get("producer")).casefold() == "village theatre"):
+        return verify_village_theatre_schedule(item, event_url if "villagetheatre.org" in event_host else "")
     today = datetime.now(TZ).date()
     session = requests.Session()
     session.headers.update(HEADERS)
@@ -648,6 +856,8 @@ def verify_discovery_schedule(item):
         print("SCHEDULE VERIFY: no valid producer/ticket destination for", clean(item.get("title")))
         return []
     official_url = producer_response.url if producer_response else ""
+    if producer_response and "villagetheatre.org" in urlparse(producer_response.url).netloc.casefold():
+        return verify_village_theatre_schedule(item, producer_response.url)
     primary_soup = BeautifulSoup(primary_response.text, "html.parser")
     schedule_terms = ("performance dates", "full list", "calendar", "view dates", "select a date", "get tickets", "buy tickets")
     schedule_links = [(label, href) for label, href in links_from(primary_soup, primary_response.url)
