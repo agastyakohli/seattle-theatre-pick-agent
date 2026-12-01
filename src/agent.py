@@ -1316,11 +1316,15 @@ def main():
         except Exception as exc:
             print("SOURCE ERROR", source["name"], str(exc), file=sys.stderr)
     # Resolve aggregator leads against official show/ticket calendars before selection.
-    discovery_leads = [item for item in found if item.get("source") == "BroadwayWorld Seattle Regional Shows"]
+    discovery_sources = {"BroadwayWorld Seattle Regional Shows", "Village Theatre See a Show"}
+    discovery_leads = [item for item in found if item.get("source") in discovery_sources]
     verified_leads = 0
-    discovery_leads.sort(key=lambda item: (item.get("run_end_date") or "9999-12-31", item.get("run_start_date") or "9999-12-31"))
+    discovery_leads.sort(key=lambda item: (
+        0 if item.get("source") == "Village Theatre See a Show" else 1,
+        item.get("run_end_date") or "9999-12-31",
+        item.get("run_start_date") or "9999-12-31"))
     verified_discovery_ids = set()
-    for lead in discovery_leads[:20]:
+    for lead in discovery_leads[:40]:
         occurrences = verify_discovery_schedule(lead)
         if occurrences:
             lead["performance_dates"] = sorted({x["date"] for x in occurrences})
@@ -1337,7 +1341,7 @@ def main():
             lead["start_date"] = None
             lead["end_date"] = None
             lead["performance_occurrences"] = []
-    print("DISCOVERY SCHEDULE SUMMARY:", min(20, len(discovery_leads)), "of", len(discovery_leads), "leads checked;",
+    print("DISCOVERY SCHEDULE SUMMARY:", min(40, len(discovery_leads)), "of", len(discovery_leads), "leads checked;",
           verified_leads, "productions with explicit dates verified")
     # Repair legacy records where TPS was incorrectly treated as the producer.
     for prior in productions:
@@ -1350,8 +1354,7 @@ def main():
     # harvested from generic listing cards or stale saved inventory.
     for production in productions:
         sources = set(production.get("sources") or [])
-        if ("BroadwayWorld Seattle Regional Shows" in sources
-                and not (sources - {"BroadwayWorld Seattle Regional Shows"})
+        if (sources and sources.issubset(discovery_sources)
                 and production.get("id") not in verified_discovery_ids):
             production["performance_dates"] = []
             production["start_date"] = None
