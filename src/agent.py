@@ -763,7 +763,7 @@ def verify_village_theatre_schedule(item, producer_page=""):
                 "JUL": 7, "AUG": 8, "SEP": 9, "OCT": 10, "NOV": 11, "DEC": 12}
             explicit_date = re.compile(
                 r"\b(?P<month>JAN(?:UARY)?|FEB(?:RUARY)?|MAR(?:CH)?|APR(?:IL)?|MAY|JUN(?:E)?|JUL(?:Y)?|AUG(?:UST)?|SEP(?:TEMBER)?|OCT(?:OBER)?|NOV(?:EMBER)?|DEC(?:EMBER)?)"
-                r"\s+(?P<day>\\d{1,2}),?\\s+(?P<year>20\\d{2})\\s*:",
+                r"\s+(?P<day>\d{1,2}),?\s+(?P<year>20\d{2})\s*:",
                 re.IGNORECASE)
             for match in explicit_date.finditer(page_text):
                 month = month_names[match.group("month")[:3].upper()]
