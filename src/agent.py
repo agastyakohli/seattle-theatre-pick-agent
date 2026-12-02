@@ -512,7 +512,7 @@ def parse_taproot_theatre_page(soup, source):
                 api.raise_for_status()
                 for result in api.json():
                     candidate = result.get("url", "")
-                    candidate_words = set(re.findall(r"[a-z0-9]+", clean(result.get("title", {}).get("rendered", "")).casefold()))
+                    candidate_words = set(re.findall(r"[a-z0-9]+", clean(result.get("title", "")).casefold()))
                     if (candidate.startswith("https://taproottheatre.org/")
                             and words and len(words & candidate_words) >= min(2, len(words))):
                         page_url = candidate
