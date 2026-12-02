@@ -502,12 +502,23 @@ def parse_taproot_theatre_page(soup, source):
                 page_url = href
                 break
         if not page_url:
-            for anchor in soup.select("a[href]"):
-                href = urljoin(source["url"], anchor.get("href", ""))
-                path = urlparse(href).path.casefold()
-                if "/2026/" in path and words and any(w in path for w in words if len(w) > 3):
-                    page_url = href
-                    break
+            # Taproot's performance index lists titles without linking the show cards.
+            # Resolve each title through its own WordPress search endpoint.
+            try:
+                api = requests.get(
+                    urljoin(source["url"], "/wp-json/wp/v2/search"),
+                    params={"search": title, "per_page": 10},
+                    headers=HEADERS, timeout=12)
+                api.raise_for_status()
+                for result in api.json():
+                    candidate = result.get("url", "")
+                    candidate_words = set(re.findall(r"[a-z0-9]+", clean(result.get("title", {}).get("rendered", "")).casefold()))
+                    if (candidate.startswith("https://taproottheatre.org/")
+                            and words and len(words & candidate_words) >= min(2, len(words))):
+                        page_url = candidate
+                        break
+            except Exception as exc:
+                print("TAPROOT WORDPRESS SEARCH WARNING:", title, str(exc)[:140])
         if not page_url or (title.casefold(), page_url.rstrip("/")) in seen:
             continue
         seen.add((title.casefold(), page_url.rstrip("/")))
