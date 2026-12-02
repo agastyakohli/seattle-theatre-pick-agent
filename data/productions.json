@@ -7997,28 +7997,6 @@
     "featured": false
   },
   {
-    "title": "_",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "run_start_date": "2026-12-04",
-    "run_end_date": "2026-12-20",
-    "venue": "",
-    "producer": "Village Theatre",
-    "description": "",
-    "url": "https://villagetheatre.org/production-programs/kidstage-footloose/",
-    "event_url": "https://villagetheatre.org/production-programs/kidstage-footloose/",
-    "producer_url": "https://villagetheatre.org/production-programs/kidstage-footloose/",
-    "source_priority": 1,
-    "producer_type": "producer",
-    "performance_occurrences": [],
-    "id": "35573c6c9599c4fd",
-    "sources": [
-      "Village Theatre See a Show"
-    ],
-    "featured": false
-  },
-  {
     "title": "Seussical™ in Concert",
     "start_date": "2026-12-11",
     "end_date": "2026-12-20",
