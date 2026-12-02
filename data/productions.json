@@ -134,7 +134,23 @@
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-26",
+      "2026-12-27"
     ],
     "venue": "Union Arts Center",
     "producer": "",
@@ -189,6 +205,102 @@
       {
         "date": "2026-11-27",
         "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-11-27/"
+      },
+      {
+        "date": "2026-12-27",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-27/"
+      },
+      {
+        "date": "2026-12-26",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-26/2/"
+      },
+      {
+        "date": "2026-12-26",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-26/1/"
+      },
+      {
+        "date": "2026-12-24",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-24/2/"
+      },
+      {
+        "date": "2026-12-24",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-24/1/"
+      },
+      {
+        "date": "2026-12-23",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-23/2/"
+      },
+      {
+        "date": "2026-12-23",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-23/1/"
+      },
+      {
+        "date": "2026-12-22",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-22/2/"
+      },
+      {
+        "date": "2026-12-22",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-22/1/"
+      },
+      {
+        "date": "2026-12-20",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-20/2/"
+      },
+      {
+        "date": "2026-12-20",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-20/1/"
+      },
+      {
+        "date": "2026-12-19",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-19/2/"
+      },
+      {
+        "date": "2026-12-19",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-19/1/"
+      },
+      {
+        "date": "2026-12-18",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-18/"
+      },
+      {
+        "date": "2026-12-17",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-17/"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-16/"
+      },
+      {
+        "date": "2026-12-15",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-15/"
+      },
+      {
+        "date": "2026-12-13",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-13/2/"
+      },
+      {
+        "date": "2026-12-13",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-13/1/"
+      },
+      {
+        "date": "2026-12-12",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-12/2/"
+      },
+      {
+        "date": "2026-12-12",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-12/1/"
+      },
+      {
+        "date": "2026-12-11",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-11/"
+      },
+      {
+        "date": "2026-12-10",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-10/"
+      },
+      {
+        "date": "2026-12-09",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-09/"
       }
     ],
     "sources": [
@@ -202,14 +314,28 @@
   {
     "title": "Snowed In",
     "start_date": "2026-11-28",
-    "end_date": "2026-12-06",
+    "end_date": "2027-01-02",
     "performance_dates": [
       "2026-11-28",
       "2026-11-29",
       "2026-12-03",
       "2026-12-04",
       "2026-12-05",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02"
     ],
     "venue": "ArtsWest",
     "producer": "ArtsWest",
@@ -252,6 +378,70 @@
       {
         "date": "2026-11-28",
         "event_url": "https://www.broadwayworld.com/seattle/regional/Snowed-In"
+      },
+      {
+        "date": "2027-01-02",
+        "event_url": "https://theatrepugetsound.org/event/snowed-in/2027-01-02/"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://theatrepugetsound.org/event/snowed-in/2027-01-01/"
+      },
+      {
+        "date": "2026-12-31",
+        "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-12-31/"
+      },
+      {
+        "date": "2026-12-26",
+        "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-12-26/"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-12-25/"
+      },
+      {
+        "date": "2026-12-24",
+        "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-12-24/"
+      },
+      {
+        "date": "2026-12-20",
+        "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-12-20/"
+      },
+      {
+        "date": "2026-12-19",
+        "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-12-19/2/"
+      },
+      {
+        "date": "2026-12-19",
+        "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-12-19/1/"
+      },
+      {
+        "date": "2026-12-18",
+        "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-12-18/"
+      },
+      {
+        "date": "2026-12-17",
+        "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-12-17/"
+      },
+      {
+        "date": "2026-12-13",
+        "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-12-13/"
+      },
+      {
+        "date": "2026-12-12",
+        "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-12-12/2/"
+      },
+      {
+        "date": "2026-12-12",
+        "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-12-12/1/"
+      },
+      {
+        "date": "2026-12-11",
+        "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-12-11/"
+      },
+      {
+        "date": "2026-12-10",
+        "event_url": "https://theatrepugetsound.org/event/snowed-in/2026-12-10/"
       }
     ],
     "sources": [
@@ -269,7 +459,23 @@
     "performance_dates": [
       "2026-12-04",
       "2026-12-05",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-31",
+      "2027-01-02"
     ],
     "venue": "Center Theatre at Seattle Center Armory",
     "producer": "",
@@ -292,6 +498,70 @@
       {
         "date": "2026-12-04",
         "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-04/"
+      },
+      {
+        "date": "2027-01-02",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2027-01-02/"
+      },
+      {
+        "date": "2026-12-31",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-31/"
+      },
+      {
+        "date": "2026-12-27",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-27/"
+      },
+      {
+        "date": "2026-12-26",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-26/"
+      },
+      {
+        "date": "2026-12-24",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-24/"
+      },
+      {
+        "date": "2026-12-23",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-23/"
+      },
+      {
+        "date": "2026-12-21",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-21/"
+      },
+      {
+        "date": "2026-12-20",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-20/"
+      },
+      {
+        "date": "2026-12-19",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-19/"
+      },
+      {
+        "date": "2026-12-18",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-18/"
+      },
+      {
+        "date": "2026-12-17",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-17/"
+      },
+      {
+        "date": "2026-12-13",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-13/"
+      },
+      {
+        "date": "2026-12-12",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-12/"
+      },
+      {
+        "date": "2026-12-11",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-11/"
+      },
+      {
+        "date": "2026-12-10",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-10/"
+      },
+      {
+        "date": "2026-12-09",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-09/"
       }
     ],
     "sources": [
@@ -307,7 +577,19 @@
     "performance_dates": [
       "2026-12-04",
       "2026-12-05",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24"
     ],
     "venue": "Union Arts Center",
     "producer": "",
@@ -334,6 +616,70 @@
       {
         "date": "2026-12-04",
         "event_url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-04/"
+      },
+      {
+        "date": "2026-12-24",
+        "event_url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-24/"
+      },
+      {
+        "date": "2026-12-23",
+        "event_url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-23/"
+      },
+      {
+        "date": "2026-12-22",
+        "event_url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-22/"
+      },
+      {
+        "date": "2026-12-20",
+        "event_url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-20/2/"
+      },
+      {
+        "date": "2026-12-20",
+        "event_url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-20/1/"
+      },
+      {
+        "date": "2026-12-19",
+        "event_url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-19/2/"
+      },
+      {
+        "date": "2026-12-19",
+        "event_url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-19/1/"
+      },
+      {
+        "date": "2026-12-18",
+        "event_url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-18/"
+      },
+      {
+        "date": "2026-12-17",
+        "event_url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-17/"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-16/"
+      },
+      {
+        "date": "2026-12-13",
+        "event_url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-13/2/"
+      },
+      {
+        "date": "2026-12-13",
+        "event_url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-13/1/"
+      },
+      {
+        "date": "2026-12-12",
+        "event_url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-12/2/"
+      },
+      {
+        "date": "2026-12-12",
+        "event_url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-12/1/"
+      },
+      {
+        "date": "2026-12-11",
+        "event_url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-11/"
+      },
+      {
+        "date": "2026-12-10",
+        "event_url": "https://theatrepugetsound.org/event/the-dina-martina-christmas-show-2/2026-12-10/"
       }
     ],
     "sources": [
@@ -358,7 +704,15 @@
       "2026-11-27",
       "2026-11-28",
       "2026-12-04",
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-25",
+      "2026-12-26",
+      "2027-01-01",
+      "2027-01-02"
     ],
     "venue": "1907 3rd Avenue",
     "producer": "",
@@ -417,6 +771,38 @@
       {
         "date": "2026-10-30",
         "event_url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2026-10-30/"
+      },
+      {
+        "date": "2027-01-02",
+        "event_url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2027-01-02/"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2027-01-01/"
+      },
+      {
+        "date": "2026-12-26",
+        "event_url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2026-12-26/"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2026-12-25/"
+      },
+      {
+        "date": "2026-12-19",
+        "event_url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2026-12-19/"
+      },
+      {
+        "date": "2026-12-18",
+        "event_url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2026-12-18/"
+      },
+      {
+        "date": "2026-12-12",
+        "event_url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2026-12-12/"
+      },
+      {
+        "date": "2026-12-11",
+        "event_url": "https://theatrepugetsound.org/event/all-in-a-speakeasy-casino-with-a-supernatural-twist/2026-12-11/"
       }
     ],
     "sources": [
@@ -564,7 +950,15 @@
       "2026-11-27",
       "2026-11-28",
       "2026-12-04",
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-25",
+      "2026-12-26",
+      "2027-01-01",
+      "2027-01-02"
     ],
     "venue": "Unexpected Productions Improv",
     "producer": "",
@@ -623,6 +1017,38 @@
       {
         "date": "2026-10-30",
         "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-10-30/"
+      },
+      {
+        "date": "2027-01-02",
+        "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2027-01-02/"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2027-01-01/"
+      },
+      {
+        "date": "2026-12-26",
+        "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-12-26/"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-12-25/"
+      },
+      {
+        "date": "2026-12-19",
+        "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-12-19/"
+      },
+      {
+        "date": "2026-12-18",
+        "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-12-18/"
+      },
+      {
+        "date": "2026-12-12",
+        "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-12-12/"
+      },
+      {
+        "date": "2026-12-11",
+        "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-12-11/"
       }
     ],
     "sources": [
@@ -653,7 +1079,19 @@
       "2026-11-28",
       "2026-12-03",
       "2026-12-04",
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02"
     ],
     "venue": "ArtsWest",
     "producer": "",
@@ -736,6 +1174,54 @@
       {
         "date": "2026-10-29",
         "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-10-29/"
+      },
+      {
+        "date": "2027-01-02",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2027-01-02/"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2027-01-01/"
+      },
+      {
+        "date": "2026-12-31",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-12-31/"
+      },
+      {
+        "date": "2026-12-26",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-12-26/"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-12-25/"
+      },
+      {
+        "date": "2026-12-24",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-12-24/"
+      },
+      {
+        "date": "2026-12-19",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-12-19/"
+      },
+      {
+        "date": "2026-12-18",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-12-18/"
+      },
+      {
+        "date": "2026-12-17",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-12-17/"
+      },
+      {
+        "date": "2026-12-12",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-12-12/"
+      },
+      {
+        "date": "2026-12-11",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-12-11/"
+      },
+      {
+        "date": "2026-12-10",
+        "event_url": "https://theatrepugetsound.org/event/the-chinese-lady/2026-12-10/"
       }
     ],
     "sources": [
@@ -771,7 +1257,19 @@
       "2026-11-28",
       "2026-12-03",
       "2026-12-04",
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02"
     ],
     "venue": "Theatre Off Jackson",
     "producer": "",
@@ -870,6 +1368,54 @@
       {
         "date": "2026-10-30",
         "event_url": "https://theatrepugetsound.org/event/nanay/2026-10-30/"
+      },
+      {
+        "date": "2027-01-02",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2027-01-02/"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2027-01-01/"
+      },
+      {
+        "date": "2026-12-31",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-12-31/"
+      },
+      {
+        "date": "2026-12-26",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-12-26/"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-12-25/"
+      },
+      {
+        "date": "2026-12-24",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-12-24/"
+      },
+      {
+        "date": "2026-12-19",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-12-19/"
+      },
+      {
+        "date": "2026-12-18",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-12-18/"
+      },
+      {
+        "date": "2026-12-17",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-12-17/"
+      },
+      {
+        "date": "2026-12-12",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-12-12/"
+      },
+      {
+        "date": "2026-12-11",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-12-11/"
+      },
+      {
+        "date": "2026-12-10",
+        "event_url": "https://theatrepugetsound.org/event/nanay/2026-12-10/"
       }
     ],
     "sources": [
@@ -893,7 +1439,13 @@
       "2026-11-14",
       "2026-11-26",
       "2026-11-27",
-      "2026-11-28"
+      "2026-11-28",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26"
     ],
     "venue": "Trinity Parish Hall",
     "producer": "",
@@ -940,6 +1492,30 @@
       {
         "date": "2026-10-29",
         "event_url": "https://theatrepugetsound.org/event/the-dumb-waiter-by-harold-pinter/2026-10-29/"
+      },
+      {
+        "date": "2026-12-26",
+        "event_url": "https://theatrepugetsound.org/event/the-dumb-waiter-by-harold-pinter/2026-12-26/"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://theatrepugetsound.org/event/the-dumb-waiter-by-harold-pinter/2026-12-25/"
+      },
+      {
+        "date": "2026-12-24",
+        "event_url": "https://theatrepugetsound.org/event/the-dumb-waiter-by-harold-pinter/2026-12-24/"
+      },
+      {
+        "date": "2026-12-12",
+        "event_url": "https://theatrepugetsound.org/event/the-dumb-waiter-by-harold-pinter/2026-12-12/"
+      },
+      {
+        "date": "2026-12-11",
+        "event_url": "https://theatrepugetsound.org/event/the-dumb-waiter-by-harold-pinter/2026-12-11/"
+      },
+      {
+        "date": "2026-12-10",
+        "event_url": "https://theatrepugetsound.org/event/the-dumb-waiter-by-harold-pinter/2026-12-10/"
       }
     ],
     "sources": [
@@ -1373,7 +1949,8 @@
     "start_date": "2026-11-11",
     "end_date": "2026-11-11",
     "performance_dates": [
-      "2026-11-11"
+      "2026-11-11",
+      "2026-12-09"
     ],
     "venue": "The Watershed Pub & Kitchen",
     "producer": "",
@@ -1388,6 +1965,10 @@
       {
         "date": "2026-11-11",
         "event_url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-11-11/"
+      },
+      {
+        "date": "2026-12-09",
+        "event_url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-12-09/"
       }
     ],
     "sources": [
@@ -7874,11 +8455,15 @@
   },
   {
     "title": "An Improvised Musical!",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
+    "start_date": "2027-02-05",
+    "end_date": "2027-06-26",
+    "performance_dates": [
+      "2027-02-05",
+      "2027-05-21",
+      "2027-06-26"
+    ],
     "run_start_date": "2026-10-09",
-    "run_end_date": "2027-05-21",
+    "run_end_date": "2027-06-26",
     "venue": "",
     "producer": "Village Theatre",
     "description": "",
@@ -7887,7 +8472,20 @@
     "producer_url": "https://villagetheatre.org/villagetheatrepresents/an-improvised-musical/",
     "source_priority": 1,
     "producer_type": "producer",
-    "performance_occurrences": [],
+    "performance_occurrences": [
+      {
+        "date": "2027-02-05",
+        "event_url": "https://villagetheatre.org/villagetheatrepresents/an-improvised-musical/"
+      },
+      {
+        "date": "2027-05-21",
+        "event_url": "https://villagetheatre.org/villagetheatrepresents/an-improvised-musical/"
+      },
+      {
+        "date": "2027-06-26",
+        "event_url": "https://villagetheatre.org/villagetheatrepresents/an-improvised-musical/"
+      }
+    ],
     "id": "27bc8f4e37c44988",
     "sources": [
       "Village Theatre See a Show"
@@ -8049,6 +8647,1295 @@
     "id": "206d2ed341e0cab3",
     "sources": [
       "Village Theatre See a Show"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Madame Kate’s Holiday Treats (Nicely Naughty)",
+    "start_date": "2026-12-10",
+    "end_date": "2027-01-03",
+    "performance_dates": [
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-03"
+    ],
+    "venue": "Skylark Cafe",
+    "producer": "",
+    "description": "Looking for a little holiday heat? Join us for Madame Kate\\'s Holiday Treats, a nicely naughty holiday burlesque cabaret, December 10–12 at 8 PM at Skylark Cafe! Expect a sparkling […] \\n",
+    "url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-10/",
+    "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-10/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "6288994fc21c3dc1",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-03",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-03/"
+      },
+      {
+        "date": "2027-01-02",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-02/"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-01/"
+      },
+      {
+        "date": "2026-12-31",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-31/"
+      },
+      {
+        "date": "2026-12-30",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-30/"
+      },
+      {
+        "date": "2026-12-29",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-29/"
+      },
+      {
+        "date": "2026-12-28",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-28/"
+      },
+      {
+        "date": "2026-12-27",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-27/"
+      },
+      {
+        "date": "2026-12-26",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-26/"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-25/"
+      },
+      {
+        "date": "2026-12-24",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-24/"
+      },
+      {
+        "date": "2026-12-23",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-23/"
+      },
+      {
+        "date": "2026-12-22",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-22/"
+      },
+      {
+        "date": "2026-12-21",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-21/"
+      },
+      {
+        "date": "2026-12-20",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-20/"
+      },
+      {
+        "date": "2026-12-19",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-19/"
+      },
+      {
+        "date": "2026-12-18",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-18/"
+      },
+      {
+        "date": "2026-12-17",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-17/"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-16/"
+      },
+      {
+        "date": "2026-12-15",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-15/"
+      },
+      {
+        "date": "2026-12-14",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-14/"
+      },
+      {
+        "date": "2026-12-13",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-13/"
+      },
+      {
+        "date": "2026-12-12",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-12/"
+      },
+      {
+        "date": "2026-12-11",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-11/"
+      },
+      {
+        "date": "2026-12-10",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-10/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Seattle Black Improv: Kin",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-19",
+    "performance_dates": [
+      "2026-12-19"
+    ],
+    "venue": "STG at Kerry Hall",
+    "producer": "",
+    "description": "Seattle Black Improv presents Kin ​Kin are the people who raised us, the friends who became family, and the community that holds us up when we need it most. In […] \\n",
+    "url": "https://theatrepugetsound.org/event/seattle-black-improv-kin/",
+    "event_url": "https://theatrepugetsound.org/event/seattle-black-improv-kin/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "9d7e2efe866be8ba",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-19",
+        "event_url": "https://theatrepugetsound.org/event/seattle-black-improv-kin/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Haunted Holiday",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-17",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Seattle Public Theater",
+    "producer": "",
+    "description": "Ghostly Christmas stories written by and read aloud by Seattle’s own author/actors Kelleen Conway and Scot Augustson. Add to that “Ebenezer”, a Seussian adaptation of “A Christmas Carol”, read aloud […] \\n",
+    "url": "https://theatrepugetsound.org/event/haunted-holiday/",
+    "event_url": "https://theatrepugetsound.org/event/haunted-holiday/",
+    "run_start_date": "2026-12-16",
+    "run_end_date": "2026-12-17",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "12689384a804529b",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://theatrepugetsound.org/event/haunted-holiday/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "It’s Cold Inside: A Holiday One-Act Play",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-13",
+    "performance_dates": [
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13"
+    ],
+    "venue": "The Cauldron Theatre at Spark & Spell",
+    "producer": "",
+    "description": "It’s Cold Inside: A One-Act Holiday Play Written By: Emily Vajda Starring: Emily Vajda & Macy de Champlain Directed By: Bella Koenig Feeling stifled by her boyfriend, Noah, and caged […] \\n",
+    "url": "https://theatrepugetsound.org/event/its-cold-inside-a-holiday-one-act-play/2026-12-11/",
+    "event_url": "https://theatrepugetsound.org/event/its-cold-inside-a-holiday-one-act-play/2026-12-11/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "1fb24f06e231937b",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-13",
+        "event_url": "https://theatrepugetsound.org/event/its-cold-inside-a-holiday-one-act-play/2026-12-13/"
+      },
+      {
+        "date": "2026-12-12",
+        "event_url": "https://theatrepugetsound.org/event/its-cold-inside-a-holiday-one-act-play/2026-12-12/"
+      },
+      {
+        "date": "2026-12-11",
+        "event_url": "https://theatrepugetsound.org/event/its-cold-inside-a-holiday-one-act-play/2026-12-11/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Illuminating the Dark",
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-09",
+    "performance_dates": [
+      "2026-12-09"
+    ],
+    "venue": "Seattle Public Theater",
+    "producer": "",
+    "description": "Get into the coziness of mid-winter with a special sharing of short stories and poetry that bring the light into the darkness. This year’s tales center on themes of hope, […] \\n",
+    "url": "https://theatrepugetsound.org/event/illuminating-the-dark/",
+    "event_url": "https://theatrepugetsound.org/event/illuminating-the-dark/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "352edab0de4ff0f6",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-09",
+        "event_url": "https://theatrepugetsound.org/event/illuminating-the-dark/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Illuminating the Dark",
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-09",
+    "performance_dates": [
+      "2026-12-09"
+    ],
+    "venue": "",
+    "producer": "",
+    "description": "",
+    "url": "https://theatrepugetsound.org/event/illuminating-the-dark/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "event_url": "https://theatrepugetsound.org/event/illuminating-the-dark/",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "1a71360d19cf9ba3",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-09",
+        "event_url": "https://theatrepugetsound.org/event/illuminating-the-dark/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Madame Kate’s Holiday Treats (Nicely Naughty)",
+    "start_date": "2026-12-10",
+    "end_date": "2027-01-03",
+    "performance_dates": [
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-03"
+    ],
+    "venue": "",
+    "producer": "",
+    "description": "",
+    "url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-03/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-03/",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "712b615c2a098d98",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-10",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-10/"
+      },
+      {
+        "date": "2026-12-11",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-11/"
+      },
+      {
+        "date": "2026-12-14",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-14/"
+      },
+      {
+        "date": "2026-12-15",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-15/"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-16/"
+      },
+      {
+        "date": "2026-12-17",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-17/"
+      },
+      {
+        "date": "2026-12-18",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-18/"
+      },
+      {
+        "date": "2026-12-21",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-21/"
+      },
+      {
+        "date": "2026-12-22",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-22/"
+      },
+      {
+        "date": "2026-12-23",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-23/"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-25/"
+      },
+      {
+        "date": "2026-12-26",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-26/"
+      },
+      {
+        "date": "2026-12-27",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-27/"
+      },
+      {
+        "date": "2026-12-28",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-28/"
+      },
+      {
+        "date": "2026-12-29",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-29/"
+      },
+      {
+        "date": "2026-12-30",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-30/"
+      },
+      {
+        "date": "2026-12-31",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-31/"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-01/"
+      },
+      {
+        "date": "2027-01-02",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-02/"
+      },
+      {
+        "date": "2027-01-03",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-03/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Haunted Holiday",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "",
+    "producer": "",
+    "description": "",
+    "url": "https://theatrepugetsound.org/event/haunted-holiday/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "event_url": "https://theatrepugetsound.org/event/haunted-holiday/",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "e8ba21c78594f3ad",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://theatrepugetsound.org/event/haunted-holiday/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "John Craigie",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-06",
+    "performance_dates": [
+      "2026-12-06"
+    ],
+    "venue": "The Neptune Theatre",
+    "producer": "",
+    "description": "STG Presents and KBCS Welcomes John Craigie Keep It Warm Tour 2026 Special Guest: Marley Hale Sunday, Dec. 6, 2026The Neptune TheatreDoors at 7pmShow at 8pmGeneral admission, all ages Get Tickets For over a decade, John Craigie has made music that brings people in, not with spectacle but with sincerity and songs that feel like conversations.His new album I Swam Here, out February 6, 2026 on Zabriskie Point Records, was written and produced by Craigie and recorded between New Orleans and Astoria. Seven tracks were cut at Deslonde St Studios with musicians handpicked by Sam Doores of The Deslondes, including Howe Pearson, Max Bien Khan, Jonny Campos, and a guest appearance from Desiree Cannon. Longtime collaborator Anna Moss appears across much of the record. The remaining tracks were finished at the Rope Room in Astoria, carrying over the same spirit and palette. The cover art, painted by Brittany Schall, nods to the design of mid century samba and jazz records.The album’s singles trace the path of its making. “Fire Season,” engineered by Bart Budwig, was one of the first songs written and features Cooper Trail, Nevada Sowle, Luke Ydstie, and Jamie Greenan. “Dry Land” was reworked in Astoria after early New Orleans sessions didn’t feel right. “Edna Strange,” inspired by Marty Robbins, is the only track where Craigie plays steel string acoustic, with Max Bien Khan on nylon string leads and a trio vocal arrangement in place of Moss’s harmonies.Following 2024’s Pagan Church with TK & The Holy Know-Nothings, which spent six weeks at #1 on the Americana Albums chart, I Swam Here feels both expansive and intimate, shaped by the musical history of the Gulf Coast and the stillness of the Pacific Northwest.Craigie remains a tireless live performer, touring throughout the U.S., Europe, and Australia, appearing at festivals like Newport Folk, Pickathon, Edmonton Folk Festival, and High Sierra, and sharing the stage with artists such as Langhorne Slim, Sierra Hull, Gregory Alan ",
+    "url": "https://www.stgpresents.org/events/john-craigie/",
+    "event_url": "https://www.stgpresents.org/events/john-craigie/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "ee37abcc2e3ec44c",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-06",
+        "event_url": "https://www.stgpresents.org/events/john-craigie/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "A Drag Queen Christmas",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-07",
+    "performance_dates": [
+      "2026-12-07"
+    ],
+    "venue": "The Moore Theatre",
+    "producer": "",
+    "description": "STG Presents & Murray & Peter Present Welcomes A Drag Queen Christmas Monday, Dec. 7, 2026The Moore TheatreDoors at 6:30pmShow at 7:30pmReserved Seated, General Admission 2nd Balcony Get Tickets Audio Described Performance Audio description equipment works throughout the theatre. Purchase tickets here. For assistance, contact accessibility@stgpresents.org.",
+    "url": "https://www.stgpresents.org/events/a-drag-queen-christmas/",
+    "event_url": "https://www.stgpresents.org/events/a-drag-queen-christmas/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "b73f0e23f4ce8bd5",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-07",
+        "event_url": "https://www.stgpresents.org/events/a-drag-queen-christmas/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Strawberry Guy",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-07",
+    "performance_dates": [
+      "2026-12-07"
+    ],
+    "venue": "The Neptune Theatre",
+    "producer": "",
+    "description": "STG Presents Strawberry Guy Special Guest: Jean-Luc Eldenwood Monday, Dec. 7, 2026 The Neptune Theatre Doors at 7pm Show at 8pm General Admission Get Tickets When Alex Stephens (A.K.A. Strawberry Guy) self-released his debut single in 2018, he was merely doing it out of a love for songwriting. What he wasn’t expecting was millions of streams and an avid worldwide fanbase. A one-man impressionist, painting majestic soundscapes, Strawberry Guy blends truthful lyrics with lush arrangements to conjure new emotive worlds. Inspired by composers of the Romantic period, or Debussy, Ravel, and other classical artists of the 1800s, his wonderland moves like a Monet painting where arpeggios dance between meadows of dazzling dynamics and dramatic key changes. Imitating nature’s effect on emotion, like 70s songwriters, or the fantastical soundtracks accompanying vibrant scenes in the Japanese animated Studio Ghibli films and video games, landscape is brought to the fore. Monet’s picturesque Meadow at Giverny features as the album’s accompanying artwork – perhaps a reminder of the rural Welsh countryside views through his childhood home’s window. Take it slow, be at one with the wilderness and remember, when life gives you lemons, swap them for Strawberries.",
+    "url": "https://www.stgpresents.org/events/strawberry-guy/",
+    "event_url": "https://www.stgpresents.org/events/strawberry-guy/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "7a7fd6d56798d7a5",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-07",
+        "event_url": "https://www.stgpresents.org/events/strawberry-guy/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "UNKLE",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-08",
+    "performance_dates": [
+      "2026-12-08"
+    ],
+    "venue": "The Neptune Theatre",
+    "producer": "",
+    "description": "STG Presents UNKLE Tuesday, Dec. 8, 2026 The Neptune Theatre Doors at 7pm Show at 8pm General admission standing floor, general admission seated balcony, all ages Get Tickets",
+    "url": "https://www.stgpresents.org/events/unkle/",
+    "event_url": "https://www.stgpresents.org/events/unkle/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "c046c97935876a85",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-08",
+        "event_url": "https://www.stgpresents.org/events/unkle/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Storytellers Stories from Beyond: Seraphim Hong",
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-09",
+    "performance_dates": [
+      "2026-12-09"
+    ],
+    "venue": "Kerry Hall",
+    "producer": "",
+    "description": "STG Presents Storytellers Stories from Beyond: Seraphim Hong Wednesday, Dec. 9 2026Kerry Hall6:30pm - 8pmAll ages Register Here Join Densho's 2026 artist-in-residence, Seraphim Hong, with an interactive discussion and exhibition on December 9th at Kerry Hall. When Bellevue was a town of only 2,000 people, it drew nearly 15,000 visitors to its annual summer Strawberry Festival. The luscious berries were grown by Japanese American families, who shaped the area and made up one-fifth of the population — until they were unjustly removed and incarcerated during WWII. Seraphim Hong’s artwork reflects on their lives and contributions to the Bellevue we see today. The artist’s residency was informed by research on the area’s local history, including conversations with Bellevue community members, and exploration of documents and images in the Densho Digital Repository. Hong’s work contains literal and metaphoric weaving, drawing on themes of possibility, hardship, and hope. The exhibit features a traditional garment, reimagined and transformed with motifs inspired by the geography of Bellevue and the people who grew extraordinary strawberries. During the program, Artist-in-Residence Seraphim Hong will share her work in conversation with Alice Ito, a community historian from a Bellevue farming family. Guests will be invited to view the artwork and reflect on and discuss connections between history and current events.",
+    "url": "https://www.stgpresents.org/events/storytellers-stories-from-beyond-seraphim-hong/",
+    "event_url": "https://www.stgpresents.org/events/storytellers-stories-from-beyond-seraphim-hong/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "672aa3b93ea1b66f",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-09",
+        "event_url": "https://www.stgpresents.org/events/storytellers-stories-from-beyond-seraphim-hong/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Trivium: Crown In The Grave World Tour",
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-09",
+    "performance_dates": [
+      "2026-12-09"
+    ],
+    "venue": "The Paramount Theatre",
+    "producer": "",
+    "description": "STG Presents Trivium Crown In The Grave World Tour Special Guests: In Flames, Orbit Culture, Frozen Soul Wednesday, Dec. 9, 2026 The Paramount Theatre Doors at 5:30pm Show at 6:35pm General admission flat floor, Reserved balcony, all ages Get Tickets North America! We hit the road this fall for The Crown In The Grave Tour 2026 | with special guests In Flames, Orbit Culture, Fit For An Autopsy, and Frozen Soul.",
+    "url": "https://www.stgpresents.org/events/trivium-crown-in-the-grave-world-tour/",
+    "event_url": "https://www.stgpresents.org/events/trivium-crown-in-the-grave-world-tour/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "69a13da79649a80e",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-09",
+        "event_url": "https://www.stgpresents.org/events/trivium-crown-in-the-grave-world-tour/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Tiny Habits",
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-09",
+    "performance_dates": [
+      "2026-12-09"
+    ],
+    "venue": "The Neptune Theatre",
+    "producer": "",
+    "description": "STG Presents Tiny Habits The Keepers Tour Wednesday, Dec. 9, 2026 The Neptune Theatre Doors at 7pm Show at 8pm General Admission Get Tickets",
+    "url": "https://www.stgpresents.org/events/tiny-habits/",
+    "event_url": "https://www.stgpresents.org/events/tiny-habits/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "e8741e97d1d749ca",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-09",
+        "event_url": "https://www.stgpresents.org/events/tiny-habits/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Dean Johnson & Cat Clyde",
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-10",
+    "performance_dates": [
+      "2026-12-10"
+    ],
+    "venue": "The Neptune Theatre",
+    "producer": "",
+    "description": "STG Presents Dean Johnson & Cat Clyde Thursday, Dec. 10, 2026 The Neptune Theatre Doors at 7pm Show at 8pm General admission, all ages Get Tickets",
+    "url": "https://www.stgpresents.org/events/dean-johnson-cat-clyde/",
+    "event_url": "https://www.stgpresents.org/events/dean-johnson-cat-clyde/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "538b8583ddee1f01",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-10",
+        "event_url": "https://www.stgpresents.org/events/dean-johnson-cat-clyde/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Pineapple Thief",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-11",
+    "performance_dates": [
+      "2026-12-11"
+    ],
+    "venue": "The Neptune Theatre",
+    "producer": "",
+    "description": "STG Presents The Pineapple Thief Friday, Dec. 11, 2026 The Neptune Theatre Doors at 7pm Show at 8pm Reserved Seated Get Tickets",
+    "url": "https://www.stgpresents.org/events/the-pineapple-thief/",
+    "event_url": "https://www.stgpresents.org/events/the-pineapple-thief/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "edf1bd2bf083af06",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-11",
+        "event_url": "https://www.stgpresents.org/events/the-pineapple-thief/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Hip Hop Nutcracker",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-12",
+    "performance_dates": [
+      "2026-12-11",
+      "2026-12-12"
+    ],
+    "venue": "The Moore Theatre",
+    "producer": "",
+    "description": "STG Presents Hip Hop Nutcracker with Special Guest MC Kurtis Blow Dec. 11 to 12, 2026 The Moore TheatreFriday 8pm, Saturday 3pmDoors open one hour priorReserved seating, all ages Get Tickets Audio Described Performance Saturday, Dec. 12, 2026. Audio description equipment works throughout the theatre. Purchase tickets here. For assistance, contact accessibility@stgpresents.org. A holiday mash-up for the whole family, The Hip Hop Nutcracker returns for another spectacular tour. Directed and choreographed by Tony and Olivier Award-nominated Jennifer Weber, this contemporary dance spectacle is a re-mixed and re-imagined version of the classic, smashing hip-hop dance and Tchaikovsky’s timeless music together into a heart-stirring and inspirational holiday event. The Hip Hop Nutcracker is brought to life by a powerhouse cast of a dozen all-star dancers, a DJ, a violinist, and MC Kurtis Blow, one of hip hop’s founding fathers, who opens the show with a short set. Just like the original, in The Hip Hop Nutcracker, Maria-Clara and the Nutcracker Prince go on a dream adventure battling a gang of mice, visiting the land of sweets and learning the lessons of the holiday season. Innovative digital graffiti and visuals transform the landscape of E.T.A. Hoffmann’s beloved story from traditional 19th Century Germany to the vibrant, diverse sights and sounds of contemporary New York City. Explore more Performing Arts Series programs",
+    "url": "https://www.stgpresents.org/events/hip-hop-nutcracker-featuring-kurtis-blow/",
+    "event_url": "https://www.stgpresents.org/events/hip-hop-nutcracker-featuring-kurtis-blow/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "fd1066717e40d05c",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-11",
+        "event_url": "https://www.stgpresents.org/events/hip-hop-nutcracker-featuring-kurtis-blow/"
+      },
+      {
+        "date": "2026-12-12",
+        "event_url": "https://www.stgpresents.org/events/hip-hop-nutcracker-featuring-kurtis-blow/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Christopher Titus",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-12",
+    "performance_dates": [
+      "2026-12-12"
+    ],
+    "venue": "The Neptune Theatre",
+    "producer": "",
+    "description": "STG Presents & Rebel Entertainment Welcomes Christopher Titus Doomed To Repeat Saturday, Dec. 12, 2026 The Neptune Theatre Doors at 7pm Show at 8pm Reserved Seated Get Tickets",
+    "url": "https://www.stgpresents.org/events/christopher-titus/",
+    "event_url": "https://www.stgpresents.org/events/christopher-titus/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "ac3f0363e747ebc3",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-12",
+        "event_url": "https://www.stgpresents.org/events/christopher-titus/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Pokey LaFarge",
+    "start_date": "2026-12-13",
+    "end_date": "2026-12-13",
+    "performance_dates": [
+      "2026-12-13"
+    ],
+    "venue": "The Neptune Theatre",
+    "producer": "",
+    "description": "STG Presents and KBCS Welcomes Pokey LaFarge Sunday, Dec. 13, 2026The Neptune TheatreDoors at 7pmShow at 8pmGeneral Admission Get Tickets For two decades, Pokey LaFarge has walked his own effortlessly cool road as an exceptionally iconoclastic troubadour – forthright, genuine, and markedly keen to put it all out there. Rent Money now sees him pushing forward yet again in what can be safely declared his finest collection to date, both as an heartfelt expression of personal experience and as no-nonsense social commentary. With its twanging guitars, plucky rhythms, and undeniably captivating melodies, the album soars and swings, its joyous refrains belying the inescapable undercurrent of constant worry and angst that permeates these troubled times. As always, the Illinois native deftly traverses the genre boundaries, seamlessly integrating the myriad strains of 20th-century American music with a freewheeling command of earnest songcraft, inspired performance, and subversive creativity. Rent Money stands tall as an indisputable high-water mark for Pokey LaFarge – a defining collection from a one-of-a-kind artist of rare ingenuity and uncommon candor, now as ever, determinedly crafting a sure-footed brand of deeply human music all his own.“People are always going to tell you what they think you should play,” says Pokey LaFarge, “what you should sing about, how you should sound, how you should look, how you should act. And I’ve always just been like, nah. Nope. I’ve just completely gone my own way, and hopefully I’ve been honest and authentic in the process.“I’m just trying to make music that AI can’t replicate. Things are so homogenized right now. That’s what I’m really, really, really resistant to, especially when it comes to music. I’m not going to do it. I’m not going to conform.”",
+    "url": "https://www.stgpresents.org/events/pokey-lafarge/",
+    "event_url": "https://www.stgpresents.org/events/pokey-lafarge/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "f674edf99c8b2c94",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-13",
+        "event_url": "https://www.stgpresents.org/events/pokey-lafarge/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Angine de Poitrine",
+    "start_date": "2026-12-13",
+    "end_date": "2026-12-13",
+    "performance_dates": [
+      "2026-12-13"
+    ],
+    "venue": "The Paramount Theatre",
+    "producer": "",
+    "description": "STG Presents & Showbox Welcomes Angine de Poitrine Special Guest: zouz Sunday, Dec. 13, 2026 The Paramount Theatre Doors at 7pm Show at 8pm General Admission Flat Floor, General Admission Seated Balcony Get Tickets Disciples of planet Earth’s rock deities, space-time voyagers Klek and Khn de Poitrine gaze in wonder at hot dogs, pyramids, and rock music in all its glorious excess. Asymmetrical and dissonant, Angine de Poitrine’s music makes hearts race and bodies move with ecstatic abandon. Through tight, pulsing drum grooves and intricate tangles of double-neck microtonal guitar, the band summons swirling vortices of hypnotic sound and vision. Since the release of Vol. 1 in 2024, Angine de Poitrine are in the eye of an ever-growing storm of enthusiasm from audiences, critics, and music industry’s main actors. After delivering electrifying performances at Quebec’s major festivals, including the Festival International de Jazz de Montréal, Angine de Poitrine now sets their sights on the prestigious Trans Musicales in Rennes. All these facts are strictly reserved to the humanoids: Angine de Poitrine are simply thrilled to play rock ’n’ roll.",
+    "url": "https://www.stgpresents.org/events/angine-de-poitrine/",
+    "event_url": "https://www.stgpresents.org/events/angine-de-poitrine/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "07af9baf5992b7b8",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-13",
+        "event_url": "https://www.stgpresents.org/events/angine-de-poitrine/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Resonate #9 – Sound Mind",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-14",
+    "performance_dates": [
+      "2026-12-14"
+    ],
+    "venue": "Kerry Hall",
+    "producer": "",
+    "description": "STG Presents Resonate #9 - Sound Mind Mental Health Tools for A Life in Art Monday, Dec. 14, 2026 Kerry Hall Doors: 5:30pm Event: 6pm - 8:30pm Register Here Artists are wired to feel deeply — and asked to share that vulnerability in public. In this discussion, we'll explore practical tools and honest perspectives on protecting your mental health while living a creative life, from mindset shifts to real resources you can use.",
+    "url": "https://www.stgpresents.org/events/resonate-9-sound-mind/",
+    "event_url": "https://www.stgpresents.org/events/resonate-9-sound-mind/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "0f446d0ae9546b07",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-14",
+        "event_url": "https://www.stgpresents.org/events/resonate-9-sound-mind/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Victoria Monét",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-14",
+    "performance_dates": [
+      "2026-12-14"
+    ],
+    "venue": "The Paramount Theatre",
+    "producer": "",
+    "description": "STG Presents & Live Nation Weclomes Victoria Monét Frequency of Love Tour Monday, Dec. 14, 2026 The Paramount Theatre Doors at 8pm Show at 9pm General admission flat floor, reserved balcony, all ages Get Tickets",
+    "url": "https://www.stgpresents.org/events/victoria-monet/",
+    "event_url": "https://www.stgpresents.org/events/victoria-monet/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "0ea117d8557fba15",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-14",
+        "event_url": "https://www.stgpresents.org/events/victoria-monet/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Criminal Presents: An Evening with Phoebe Judge",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "The Neptune Theatre",
+    "producer": "",
+    "description": "STG Presents Criminal Presents: An Evening with Phoebe Judge Wednesday, Dec. 16, 2026The Neptune TheatreDoors at 7pmShow at 8pmReserved seating, all ages Get Tickets The premise of the podcast Criminal has always been to tell stories about people \"who’ve done wrong, been wronged, or gotten caught somewhere in the middle.\" In this all-new, intimate, and darkly funny show, host Phoebe Judge tells those stories about herself and the people she loves. Growing up in an eccentric, unpredictable family in Chicago, Judge began discovering family secrets. Judge shares how those secrets have shaped her life - including the work she does as a journalist and host of a true crime podcast.Phoebe Judge is the host and co-creator of Criminal, This is Love, and Phoebe Reads a Mystery. Criminal was named the “best true crime podcast of all time” by Entertainment Weekly, while The New York Times has called it a “venerated series” that has “grown only more impressive with time.” This Is Love has been named one of the year’s best podcasts by Time, which wrote that “listening can feel like a contact high,” and has been praised by The Guardian as “beautifully paced, with memorable details.” Previously, Phoebe was a host at WUNC North Carolina Public Radio, a producer for The Story with Dick Gordon, and a reporter based on the Mississippi Gulf Coast. She covered the BP oil spill and the aftermath of Hurricane Katrina for Mississippi Public Broadcasting and National Public Radio. Phoebe’s work has won multiple Edward R. Murrow and Associated Press awards.",
+    "url": "https://www.stgpresents.org/events/criminal-presents-an-evening-with-phoebe-judge/",
+    "event_url": "https://www.stgpresents.org/events/criminal-presents-an-evening-with-phoebe-judge/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "59ff5a3fcdfc78ad",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://www.stgpresents.org/events/criminal-presents-an-evening-with-phoebe-judge/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Kristin Key",
+    "start_date": "2026-12-17",
+    "end_date": "2026-12-17",
+    "performance_dates": [
+      "2026-12-17"
+    ],
+    "venue": "The Moore Theatre",
+    "producer": "",
+    "description": "STG Presents Kristin Key The Chosen Family Christmas Featuring: The Carlile Family Band Thursday, Dec. 17, 2026The Moore TheatreDoors at 7pmShow at 8pmReserved seating, all ages Get Tickets",
+    "url": "https://www.stgpresents.org/events/kristin-key/",
+    "event_url": "https://www.stgpresents.org/events/kristin-key/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "3838b6d85b620c9a",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-17",
+        "event_url": "https://www.stgpresents.org/events/kristin-key/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Dusty Slay",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-18",
+    "performance_dates": [
+      "2026-12-18"
+    ],
+    "venue": "The Moore Theatre",
+    "producer": "",
+    "description": "STG Presents & Outback Welcomes Dusty Slay Friday, Dec. 18, 2026 The Moore Theatre Doors at 6pm Show at 7pm Reserved Seated, General Admission 2nd Balcony Get Tickets",
+    "url": "https://www.stgpresents.org/events/dusty-slay/",
+    "event_url": "https://www.stgpresents.org/events/dusty-slay/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "ff6bd7429c145807",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-18",
+        "event_url": "https://www.stgpresents.org/events/dusty-slay/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Jingle All The Gay",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-20",
+    "performance_dates": [
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20"
+    ],
+    "venue": "The Neptune Theatre",
+    "producer": "",
+    "description": "STG Presents & Kitten N' Lou Welcomes Jingle All The Gay Dec. 18 to 20, 2026The Neptune TheatreFriday 8pm, Saturday 4pm & 8pm, Sunday 5pmDoors one hour priorReserved seating, all ages Get Tickets Seattle, REJOICE! Your beloved holi-gay tradition returns to the Pacific Northwest for THREE NIGHTS ONLY! In 2024, Kitten N’ Lou ushered in a bombastic new chapter of this iconic production at the glorious and historic Neptune Theatre…and are thrilled to return this December! JINGLE ALL THE GAY promises to deliver up a heaping helping of comfort and joy at a time when we need it most…laugh, cry and revel in the power of live theater and community! This deliciously queer and delectably extravagant confection is guaranteed to make even the most stubborn yuletides gay. Each year brings new surprises and this December we are excited to welcome some fabulous new icons to the stage! Described as \"UNAPOLOGETICALLY JOYFUL\" (The Stranger) and \"A HILARIOUS CELEBRATION OF CHOSEN FAMILY\" (EverOUT), Jingle All The Gay often sells out in advance, so we advise reserving your tickets early.Featuring an all-star cast of burlesque, cabaret, dance, drag, and musical luminaries:* KITTEN N' LOU (New Orleans)* CHERDONNA (Seattle) * JEEZ LOUEEZ (New Orleans)* LOLA VAN ELLA (New Orleans)* LAVEAU CONTRAIRE (New Orleans)* CÉSAR PINZON (Seattle)* REDBONE (San Francisco)* TITO BONITO (Los Angeles)* VICTORIA DEVILLE (Minneapolis)* KYLIE MOONCAKES (Seattle)* MARIA TOPCATT (NYC/NJ)Prices start from $40 (not including fees)Select a VIP seat ($105), and in addition to securing the best seats in the house, you’ll enjoy:-Access to a VIP ONLY bar line with a dedicated bartender offering up a fully stocked bar!-VIP ONLY bar line menu includes a Specialty Custom Cocktail for purchase! -Complimentary coat check for your festive frocks!-Complimentary popcorn to snack on!-A special gift from the Jingle All The Gay cast!Praise for Kitten N' Lou Productions:\"Jingle All the Gay's cast F*cking Sleighs!\" (The Stranger)",
+    "url": "https://www.stgpresents.org/events/jingle-all-the-gay/",
+    "event_url": "https://www.stgpresents.org/events/jingle-all-the-gay/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "8f93450197e61835",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-18",
+        "event_url": "https://www.stgpresents.org/events/jingle-all-the-gay/"
+      },
+      {
+        "date": "2026-12-19",
+        "event_url": "https://www.stgpresents.org/events/jingle-all-the-gay/"
+      },
+      {
+        "date": "2026-12-20",
+        "event_url": "https://www.stgpresents.org/events/jingle-all-the-gay/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Gianmarco Soresi",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-19",
+    "performance_dates": [
+      "2026-12-19"
+    ],
+    "venue": "The Moore Theatre",
+    "producer": "",
+    "description": "STG Presents Gianmarco Soresi The Misery Loves Tour Saturday, Dec. 19, 2026The Moore Theatre7pm (doors at 6pm)9:30pm (doors at 9pm)Reserved Seated Get Tickets",
+    "url": "https://www.stgpresents.org/events/gianmarco-soresi/",
+    "event_url": "https://www.stgpresents.org/events/gianmarco-soresi/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "5e3ed66e7ecc6815",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-19",
+        "event_url": "https://www.stgpresents.org/events/gianmarco-soresi/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "An Evening with Peter Billingsley and a Christmas Story",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-20",
+    "performance_dates": [
+      "2026-12-20"
+    ],
+    "venue": "The Moore Theatre",
+    "producer": "",
+    "description": "STG Presents An Evening with Peter Billingsley and a Christmas Story Sunday, Dec. 20, 2026 The Moore Theatre Doors at 6pm Show at 7pm Reserved Floor & 1st Balcony, all ages Get Tickets Celebrate the holiday season with an unforgettable evening featuring a screening of the beloved classic \"A Christmas Story\" followed by a moderated interview and audience Q&A from its iconic star Peter Billingsley, a.k.a. Ralphie! Relive the Christmas classic on the big screen through all the hilarious mishaps and heartwarming moments. Following the film, Peter Billingsley – the actor who immortalized Ralphie – takes center stage for an intimate and nostalgic conversation about his experiences making this holiday classic, his unique behind-the-scenes stories, memorable moments, and how the movie has remained a cultural phenomenon for decades. Audience members will have the opportunity to ask questions during this rare appearance, making it a truly interactive celebration for fans of all ages and generations. A limited number of VIP packages include pre-show meet-and-greet photo opportunity with Peter himself. Don't miss this chance to celebrate \"A Christmas Story\" with the star who brought the magic to life! Peter Billingsley Throughout a career spanning four decades, Peter has achieved success both in front and behind the camera producing such films as the first Iron Man, The Break-Up, Four Christmases, and directing the Vince Vaughn starrer Couples Retreat. In 2022 he co-wrote, produced and starred in a Christmas Story Christmas for Warner Bros. His television producing credits include Bill Burr's F is For Family and Jon Favreau’s Dinner For Five. Billingsley began his acting career at the age of three, in some of the '70s most memorable television commercials and became a pop-culture icon when he played Ralphie in A Christmas Story. Billingsley has been nominated for three Emmys, and a Tony Award.",
+    "url": "https://www.stgpresents.org/events/an-evening-with-peter-billingsley-and-a-christmas-story/",
+    "event_url": "https://www.stgpresents.org/events/an-evening-with-peter-billingsley-and-a-christmas-story/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "c61aa35ed1a6cf36",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-20",
+        "event_url": "https://www.stgpresents.org/events/an-evening-with-peter-billingsley-and-a-christmas-story/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Jinkx & DeLa Holiday Show",
+    "start_date": "2026-12-21",
+    "end_date": "2026-12-24",
+    "performance_dates": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24"
+    ],
+    "venue": "The Moore Theatre",
+    "producer": "",
+    "description": "STG Presents & BenDeLaCreme Welcomes The Jinkx & DeLa Holiday Show Dec. 21-24, 2026The Moore TheatreDec. 21, 22 & 23:Doors at 6pmShow at 7pmDec. 24:Doors at 4pmShow at 5pmReserved Seated Get Tickets Audio Described Performance Wednesday, Dec. 23, 2026. Audio description equipment works throughout the theatre. Purchase tickets here. For assistance, contact accessibility@stgpresents.org. ASL Interpreted Performances Dec, 24, 2026 at 5pm & Dec 21, 2026 at 7pm - Buy ASL Tickets Here The greatest holiday show south of the North Pole is back with another brand spankin’ new wintertide wonder! Award-winning comedy icons, writers, actors, and drag queen powerhouses BenDeLaCreme & Jinkx Monsoon are coming back to town with the wildly successful, internationally acclaimed, \"The Jinkx & DeLa Holiday Show.\" Throughout the show’s 9-year history, Jinkx and DeLa have met sentient Christmas treats, twisted space-time with Dickensian Ghosts, ventured to the Nutcracker's Land of Sweets, as well as survived immaculate conceptions, AI, body swaps, and elf attacks. You never know what wild and unexpected sleigh ride these queens have in store.Whatever the twists and turns, fans can expect another year of over-the-top camp spectacle, side-splitting gags, brand new songs, heartfelt storytelling, thrilling dance numbers, and iconic costumes. Hailed by Entertainment Weekly as \"the reigning queens of Christmas,\" this show is not only a moment of respite, but a celebration of community, at a time when we need it most of all.To purchase VIP add-ons, please visit JinkxAndDeLa.com",
+    "url": "https://www.stgpresents.org/events/the-jinkx-dela-holiday-show/",
+    "event_url": "https://www.stgpresents.org/events/the-jinkx-dela-holiday-show/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "ccaa4991a1a313b9",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-21",
+        "event_url": "https://www.stgpresents.org/events/the-jinkx-dela-holiday-show/"
+      },
+      {
+        "date": "2026-12-22",
+        "event_url": "https://www.stgpresents.org/events/the-jinkx-dela-holiday-show/"
+      },
+      {
+        "date": "2026-12-23",
+        "event_url": "https://www.stgpresents.org/events/the-jinkx-dela-holiday-show/"
+      },
+      {
+        "date": "2026-12-24",
+        "event_url": "https://www.stgpresents.org/events/the-jinkx-dela-holiday-show/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Lucy Darling of the Holidays",
+    "start_date": "2026-12-21",
+    "end_date": "2026-12-30",
+    "performance_dates": [
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30"
+    ],
+    "venue": "The Neptune Theatre",
+    "producer": "",
+    "description": "STG Presents Lucy Darling of the Holidays Dec. 21 to 31, 2026 The Neptune Theatre Doors at 7pm Show at 8pm Reserved seating, all ages Get Tickets This holiday season, Carisa Hendrix stars as award-winning performer, charming socialite, and cocktail enthusiast Lucy Darling in Lucy Darling of the Holidays — a whimsical winter variety show featuring her razor-sharp wit, unquestionable advice, and yuletide wonders. Lucy is braving the chilly air to bring her signature charm and mischief from screen to stage. She’s trading her classic cocktail for a glass of eggnog and even the naughty-listers are welcome. Come together, celebrate the magic of togetherness, and finish the year on a high note with Lucy Darling and her very special companion. Give the gift of glitzy glamour to you and your loved ones this year with Lucy Darling of the Holidays.",
+    "url": "https://www.stgpresents.org/events/lucy-darling-of-the-holidays/",
+    "event_url": "https://www.stgpresents.org/events/lucy-darling-of-the-holidays/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "0b260d531659e19e",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-21",
+        "event_url": "https://www.stgpresents.org/events/lucy-darling-of-the-holidays/"
+      },
+      {
+        "date": "2026-12-22",
+        "event_url": "https://www.stgpresents.org/events/lucy-darling-of-the-holidays/"
+      },
+      {
+        "date": "2026-12-23",
+        "event_url": "https://www.stgpresents.org/events/lucy-darling-of-the-holidays/"
+      },
+      {
+        "date": "2026-12-26",
+        "event_url": "https://www.stgpresents.org/events/lucy-darling-of-the-holidays/"
+      },
+      {
+        "date": "2026-12-27",
+        "event_url": "https://www.stgpresents.org/events/lucy-darling-of-the-holidays/"
+      },
+      {
+        "date": "2026-12-28",
+        "event_url": "https://www.stgpresents.org/events/lucy-darling-of-the-holidays/"
+      },
+      {
+        "date": "2026-12-29",
+        "event_url": "https://www.stgpresents.org/events/lucy-darling-of-the-holidays/"
+      },
+      {
+        "date": "2026-12-30",
+        "event_url": "https://www.stgpresents.org/events/lucy-darling-of-the-holidays/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Beauty and The Beast",
+    "start_date": "2026-12-22",
+    "end_date": "2027-01-02",
+    "performance_dates": [
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-02"
+    ],
+    "venue": "The Paramount Theatre",
+    "producer": "",
+    "description": "STG & Broadway at The Paramount present Beauty and The Beast Dec. 22, 2026 to Jan. 3, 2027 The Paramount Theatre Various showtimes Doors open one hour prior Individual show tickets go on sale at a later date. Sign up for eClub to be notified. Reserved seating Groups of 10+ receive discounted rates and reduced service fees. Get Tickets Closed Captioning Closed Captioning provided for all performances by GalaPro. To view captions on your mobile device, download the app from Apple or Google Play. ASL Interpreted Performances Jan. 2, 2027 7:30pm & Jan. 3, 2027 1pm Buy ASL offer tickets in MF1 Open Caption Performances Dec. 27, 2026 6:30pm & Dec. 30, 2026 7:30pm Buy Open Caption offer tickets in MF1 Audio Described Performance Sunday, Jan. 3, 2027 1pm Audio description equipment works throughout the theatre. Purchase tickets here. For assistance, contact accessibility@stgpresents.org. Sensory Friendly Performance Saturday, Jan. 2, 2027 2pm Sensory-Friendly Performance Info and Tickets Sensory Guide Coming Soon Be Our Guest at BEAUTY AND THE BEAST, Disney’s first North American touring production of the beloved musical in over 25 years. This enchanting and timeless tale, filled with the romance and grandeur audiences know and love, has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our Guest” and “Beauty and the Beast.” Reuniting to create this new production are members of the original Tony Award®-winning artistic team, including composer Alan Menken, lyricist Tim Rice, book writer Linda Woolverton, with direction and choreography by Matt West, scenic design by Stanley A. Meyer, costume design by Ann Hould-Ward and lighting design by Natasha Katz. BEAUTY AND THE BEAST is the beloved musical that will fill your heart with joy and Disney magic.",
+    "url": "https://www.stgpresents.org/events/beauty-and-the-beast/",
+    "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "4202b3952cef5519",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-22",
+        "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast/"
+      },
+      {
+        "date": "2026-12-23",
+        "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast/"
+      },
+      {
+        "date": "2026-12-24",
+        "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast/"
+      },
+      {
+        "date": "2026-12-26",
+        "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast/"
+      },
+      {
+        "date": "2026-12-27",
+        "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast/"
+      },
+      {
+        "date": "2026-12-28",
+        "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast/"
+      },
+      {
+        "date": "2026-12-29",
+        "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast/"
+      },
+      {
+        "date": "2026-12-30",
+        "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast/"
+      },
+      {
+        "date": "2026-12-31",
+        "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast/"
+      },
+      {
+        "date": "2027-01-02",
+        "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Lucy Darling’s New Year’s Extravaganza",
+    "start_date": "2026-12-31",
+    "end_date": "2026-12-31",
+    "performance_dates": [
+      "2026-12-31"
+    ],
+    "venue": "The Neptune Theatre",
+    "producer": "",
+    "description": "STG Presents Lucy Darling's New Year's Extravaganza Thursday, Dec. 31, 2026The Neptune Theatre7:30pm (all ages) & 10:30pm (21+)Doors one hour priorReserved seating Get Tickets This New Year's Eve, Carisa Hendrix stars as award-winning performer, charming socialite, and cocktail enthusiast Lucy Darling in Lucy Darling’s New Year’s Extravaganza. Every good New Year’s party is sure to include a toast, so find the nearest cocktail or five and prepare for an evening of unforgettable wonder, wit, and whimsy.Lucy is braving the chilly air to bring her signature charm, magic, and mischief from screen to stage for one fantastic final night of the year. After all, New Year’s Eve is the perfect opportunity to reflect on all the naughty decisions of our past, and look forward to even worse ones yet to come. Ring in the New Year a little extra fabulous with Lucy Darling’s New Year’s Extravaganza.",
+    "url": "https://www.stgpresents.org/events/lucy-darlings-new-years-extravaganza/",
+    "event_url": "https://www.stgpresents.org/events/lucy-darlings-new-years-extravaganza/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "948559397bb539b9",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-31",
+        "event_url": "https://www.stgpresents.org/events/lucy-darlings-new-years-extravaganza/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Beauty and The Beast Sensory Friendly Performance",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-02",
+    "performance_dates": [
+      "2027-01-02"
+    ],
+    "venue": "The Paramount Theatre",
+    "producer": "",
+    "description": "STG & Broadway at The Paramount present Beauty and The Beast Sensory-Friendly Performance Saturday, Jan. 2, 2027 The Paramount Theatre 2pm Doors open one hour prior Reserved seating Standard Tickets ASL Interpreted Tickets Open Caption Tickets Closed Captioning Closed Captioning provided for all performances by GalaPro. To view captions on your mobile device, download the app from Apple or Google Play. ASL Interpreted Performance Sunday, Aug. 25, 2026 at 1pm Buy ASL offer tickets in MF1 Open Caption Performance Sunday, Aug. 25, 2026 at 6:30pm Buy Open Caption offer tickets in MF1 Audio Described Performance Sunday, Aug. 25, 2026 at 1pm Audio description equipment works throughout the theatre. Purchase tickets here. For assistance, contact accessibility@stgpresents.org. Sensory Guide Coming Soon A Sensory-Friendly performance is a welcoming space for all patrons with or without neurodivergent needs. No patron will be asked to leave the performance due to sound, movement or behaviors related to differing cognitive/developmental abilities. This will be a judgement-free environment. Designated quiet and activity area within the theatre Guidance and sensory supports (fidgets, earplugs, noise cancelling ear-muffs) available in the lobby before the show Audience members are welcome to bring their own manipulatives, seat cushions, comfort objects, and extra support items to the show STG staff trained to be inviting and accommodating to families’ needs Be Our Guest at BEAUTY AND THE BEAST, Disney’s first North American touring production of the beloved musical in over 25 years. This enchanting and timeless tale, filled with the romance and grandeur audiences know and love, has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our Guest” and “Beauty and the Beast.” Reuniting to create this new production are members of the original Tony Aw",
+    "url": "https://www.stgpresents.org/events/beauty-and-the-beast-sensory-friendly-performance/",
+    "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast-sensory-friendly-performance/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "fff384fdebd38d4a",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-02",
+        "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast-sensory-friendly-performance/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
     ],
     "featured": false
   },
@@ -9279,1023 +11166,6 @@
     ],
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Illuminating the Dark",
-    "start_date": "2026-12-09",
-    "end_date": "2026-12-09",
-    "performance_dates": [
-      "2026-12-09"
-    ],
-    "venue": "",
-    "producer": "",
-    "description": "",
-    "url": "https://theatrepugetsound.org/event/illuminating-the-dark/",
-    "source_priority": 1,
-    "producer_type": "aggregator",
-    "event_url": "https://theatrepugetsound.org/event/illuminating-the-dark/",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "1a71360d19cf9ba3",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-09",
-        "event_url": "https://theatrepugetsound.org/event/illuminating-the-dark/"
-      }
-    ],
-    "sources": [
-      "Theatre Puget Sound Community Events Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Madame Kate’s Holiday Treats (Nicely Naughty)",
-    "start_date": "2026-12-10",
-    "end_date": "2027-01-03",
-    "performance_dates": [
-      "2026-12-10",
-      "2026-12-11",
-      "2026-12-14",
-      "2026-12-15",
-      "2026-12-16",
-      "2026-12-17",
-      "2026-12-18",
-      "2026-12-21",
-      "2026-12-22",
-      "2026-12-23",
-      "2026-12-25",
-      "2026-12-26",
-      "2026-12-27",
-      "2026-12-28",
-      "2026-12-29",
-      "2026-12-30",
-      "2026-12-31",
-      "2027-01-01",
-      "2027-01-02",
-      "2027-01-03"
-    ],
-    "venue": "",
-    "producer": "",
-    "description": "",
-    "url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-03/",
-    "source_priority": 1,
-    "producer_type": "aggregator",
-    "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-03/",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "712b615c2a098d98",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-10",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-10/"
-      },
-      {
-        "date": "2026-12-11",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-11/"
-      },
-      {
-        "date": "2026-12-14",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-14/"
-      },
-      {
-        "date": "2026-12-15",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-15/"
-      },
-      {
-        "date": "2026-12-16",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-16/"
-      },
-      {
-        "date": "2026-12-17",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-17/"
-      },
-      {
-        "date": "2026-12-18",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-18/"
-      },
-      {
-        "date": "2026-12-21",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-21/"
-      },
-      {
-        "date": "2026-12-22",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-22/"
-      },
-      {
-        "date": "2026-12-23",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-23/"
-      },
-      {
-        "date": "2026-12-25",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-25/"
-      },
-      {
-        "date": "2026-12-26",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-26/"
-      },
-      {
-        "date": "2026-12-27",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-27/"
-      },
-      {
-        "date": "2026-12-28",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-28/"
-      },
-      {
-        "date": "2026-12-29",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-29/"
-      },
-      {
-        "date": "2026-12-30",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-30/"
-      },
-      {
-        "date": "2026-12-31",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-31/"
-      },
-      {
-        "date": "2027-01-01",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-01/"
-      },
-      {
-        "date": "2027-01-02",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-02/"
-      },
-      {
-        "date": "2027-01-03",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-03/"
-      }
-    ],
-    "sources": [
-      "Theatre Puget Sound Community Events Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Haunted Holiday",
-    "start_date": "2026-12-16",
-    "end_date": "2026-12-16",
-    "performance_dates": [
-      "2026-12-16"
-    ],
-    "venue": "",
-    "producer": "",
-    "description": "",
-    "url": "https://theatrepugetsound.org/event/haunted-holiday/",
-    "source_priority": 1,
-    "producer_type": "aggregator",
-    "event_url": "https://theatrepugetsound.org/event/haunted-holiday/",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "e8ba21c78594f3ad",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-16",
-        "event_url": "https://theatrepugetsound.org/event/haunted-holiday/"
-      }
-    ],
-    "sources": [
-      "Theatre Puget Sound Community Events Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "John Craigie",
-    "start_date": "2026-12-06",
-    "end_date": "2026-12-06",
-    "performance_dates": [
-      "2026-12-06"
-    ],
-    "venue": "The Neptune Theatre",
-    "producer": "",
-    "description": "STG Presents and KBCS Welcomes John Craigie Keep It Warm Tour 2026 Special Guest: Marley Hale Sunday, Dec. 6, 2026The Neptune TheatreDoors at 7pmShow at 8pmGeneral admission, all ages Get Tickets For over a decade, John Craigie has made music that brings people in, not with spectacle but with sincerity and songs that feel like conversations.His new album I Swam Here, out February 6, 2026 on Zabriskie Point Records, was written and produced by Craigie and recorded between New Orleans and Astoria. Seven tracks were cut at Deslonde St Studios with musicians handpicked by Sam Doores of The Deslondes, including Howe Pearson, Max Bien Khan, Jonny Campos, and a guest appearance from Desiree Cannon. Longtime collaborator Anna Moss appears across much of the record. The remaining tracks were finished at the Rope Room in Astoria, carrying over the same spirit and palette. The cover art, painted by Brittany Schall, nods to the design of mid century samba and jazz records.The album’s singles trace the path of its making. “Fire Season,” engineered by Bart Budwig, was one of the first songs written and features Cooper Trail, Nevada Sowle, Luke Ydstie, and Jamie Greenan. “Dry Land” was reworked in Astoria after early New Orleans sessions didn’t feel right. “Edna Strange,” inspired by Marty Robbins, is the only track where Craigie plays steel string acoustic, with Max Bien Khan on nylon string leads and a trio vocal arrangement in place of Moss’s harmonies.Following 2024’s Pagan Church with TK & The Holy Know-Nothings, which spent six weeks at #1 on the Americana Albums chart, I Swam Here feels both expansive and intimate, shaped by the musical history of the Gulf Coast and the stillness of the Pacific Northwest.Craigie remains a tireless live performer, touring throughout the U.S., Europe, and Australia, appearing at festivals like Newport Folk, Pickathon, Edmonton Folk Festival, and High Sierra, and sharing the stage with artists such as Langhorne Slim, Sierra Hull, Gregory Alan ",
-    "url": "https://www.stgpresents.org/events/john-craigie/",
-    "event_url": "https://www.stgpresents.org/events/john-craigie/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "ee37abcc2e3ec44c",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-06",
-        "event_url": "https://www.stgpresents.org/events/john-craigie/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "A Drag Queen Christmas",
-    "start_date": "2026-12-07",
-    "end_date": "2026-12-07",
-    "performance_dates": [
-      "2026-12-07"
-    ],
-    "venue": "The Moore Theatre",
-    "producer": "",
-    "description": "STG Presents & Murray & Peter Present Welcomes A Drag Queen Christmas Monday, Dec. 7, 2026The Moore TheatreDoors at 6:30pmShow at 7:30pmReserved Seated, General Admission 2nd Balcony Get Tickets Audio Described Performance Audio description equipment works throughout the theatre. Purchase tickets here. For assistance, contact accessibility@stgpresents.org.",
-    "url": "https://www.stgpresents.org/events/a-drag-queen-christmas/",
-    "event_url": "https://www.stgpresents.org/events/a-drag-queen-christmas/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "b73f0e23f4ce8bd5",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-07",
-        "event_url": "https://www.stgpresents.org/events/a-drag-queen-christmas/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Strawberry Guy",
-    "start_date": "2026-12-07",
-    "end_date": "2026-12-07",
-    "performance_dates": [
-      "2026-12-07"
-    ],
-    "venue": "The Neptune Theatre",
-    "producer": "",
-    "description": "STG Presents Strawberry Guy Special Guest: Jean-Luc Eldenwood Monday, Dec. 7, 2026 The Neptune Theatre Doors at 7pm Show at 8pm General Admission Get Tickets When Alex Stephens (A.K.A. Strawberry Guy) self-released his debut single in 2018, he was merely doing it out of a love for songwriting. What he wasn’t expecting was millions of streams and an avid worldwide fanbase. A one-man impressionist, painting majestic soundscapes, Strawberry Guy blends truthful lyrics with lush arrangements to conjure new emotive worlds. Inspired by composers of the Romantic period, or Debussy, Ravel, and other classical artists of the 1800s, his wonderland moves like a Monet painting where arpeggios dance between meadows of dazzling dynamics and dramatic key changes. Imitating nature’s effect on emotion, like 70s songwriters, or the fantastical soundtracks accompanying vibrant scenes in the Japanese animated Studio Ghibli films and video games, landscape is brought to the fore. Monet’s picturesque Meadow at Giverny features as the album’s accompanying artwork – perhaps a reminder of the rural Welsh countryside views through his childhood home’s window. Take it slow, be at one with the wilderness and remember, when life gives you lemons, swap them for Strawberries.",
-    "url": "https://www.stgpresents.org/events/strawberry-guy/",
-    "event_url": "https://www.stgpresents.org/events/strawberry-guy/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "7a7fd6d56798d7a5",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-07",
-        "event_url": "https://www.stgpresents.org/events/strawberry-guy/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "UNKLE",
-    "start_date": "2026-12-08",
-    "end_date": "2026-12-08",
-    "performance_dates": [
-      "2026-12-08"
-    ],
-    "venue": "The Neptune Theatre",
-    "producer": "",
-    "description": "STG Presents UNKLE Tuesday, Dec. 8, 2026 The Neptune Theatre Doors at 7pm Show at 8pm General admission standing floor, general admission seated balcony, all ages Get Tickets",
-    "url": "https://www.stgpresents.org/events/unkle/",
-    "event_url": "https://www.stgpresents.org/events/unkle/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "c046c97935876a85",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-08",
-        "event_url": "https://www.stgpresents.org/events/unkle/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Storytellers Stories from Beyond: Seraphim Hong",
-    "start_date": "2026-12-09",
-    "end_date": "2026-12-09",
-    "performance_dates": [
-      "2026-12-09"
-    ],
-    "venue": "Kerry Hall",
-    "producer": "",
-    "description": "STG Presents Storytellers Stories from Beyond: Seraphim Hong Wednesday, Dec. 9 2026Kerry Hall6:30pm - 8pmAll ages Register Here Join Densho's 2026 artist-in-residence, Seraphim Hong, with an interactive discussion and exhibition on December 9th at Kerry Hall. When Bellevue was a town of only 2,000 people, it drew nearly 15,000 visitors to its annual summer Strawberry Festival. The luscious berries were grown by Japanese American families, who shaped the area and made up one-fifth of the population — until they were unjustly removed and incarcerated during WWII. Seraphim Hong’s artwork reflects on their lives and contributions to the Bellevue we see today. The artist’s residency was informed by research on the area’s local history, including conversations with Bellevue community members, and exploration of documents and images in the Densho Digital Repository. Hong’s work contains literal and metaphoric weaving, drawing on themes of possibility, hardship, and hope. The exhibit features a traditional garment, reimagined and transformed with motifs inspired by the geography of Bellevue and the people who grew extraordinary strawberries. During the program, Artist-in-Residence Seraphim Hong will share her work in conversation with Alice Ito, a community historian from a Bellevue farming family. Guests will be invited to view the artwork and reflect on and discuss connections between history and current events.",
-    "url": "https://www.stgpresents.org/events/storytellers-stories-from-beyond-seraphim-hong/",
-    "event_url": "https://www.stgpresents.org/events/storytellers-stories-from-beyond-seraphim-hong/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "672aa3b93ea1b66f",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-09",
-        "event_url": "https://www.stgpresents.org/events/storytellers-stories-from-beyond-seraphim-hong/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Trivium: Crown In The Grave World Tour",
-    "start_date": "2026-12-09",
-    "end_date": "2026-12-09",
-    "performance_dates": [
-      "2026-12-09"
-    ],
-    "venue": "The Paramount Theatre",
-    "producer": "",
-    "description": "STG Presents Trivium Crown In The Grave World Tour Special Guests: In Flames, Orbit Culture, Frozen Soul Wednesday, Dec. 9, 2026 The Paramount Theatre Doors at 5:30pm Show at 6:35pm General admission flat floor, Reserved balcony, all ages Get Tickets North America! We hit the road this fall for The Crown In The Grave Tour 2026 | with special guests In Flames, Orbit Culture, Fit For An Autopsy, and Frozen Soul.",
-    "url": "https://www.stgpresents.org/events/trivium-crown-in-the-grave-world-tour/",
-    "event_url": "https://www.stgpresents.org/events/trivium-crown-in-the-grave-world-tour/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "69a13da79649a80e",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-09",
-        "event_url": "https://www.stgpresents.org/events/trivium-crown-in-the-grave-world-tour/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Tiny Habits",
-    "start_date": "2026-12-09",
-    "end_date": "2026-12-09",
-    "performance_dates": [
-      "2026-12-09"
-    ],
-    "venue": "The Neptune Theatre",
-    "producer": "",
-    "description": "STG Presents Tiny Habits The Keepers Tour Wednesday, Dec. 9, 2026 The Neptune Theatre Doors at 7pm Show at 8pm General Admission Get Tickets",
-    "url": "https://www.stgpresents.org/events/tiny-habits/",
-    "event_url": "https://www.stgpresents.org/events/tiny-habits/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "e8741e97d1d749ca",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-09",
-        "event_url": "https://www.stgpresents.org/events/tiny-habits/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Dean Johnson & Cat Clyde",
-    "start_date": "2026-12-10",
-    "end_date": "2026-12-10",
-    "performance_dates": [
-      "2026-12-10"
-    ],
-    "venue": "The Neptune Theatre",
-    "producer": "",
-    "description": "STG Presents Dean Johnson & Cat Clyde Thursday, Dec. 10, 2026 The Neptune Theatre Doors at 7pm Show at 8pm General admission, all ages Get Tickets",
-    "url": "https://www.stgpresents.org/events/dean-johnson-cat-clyde/",
-    "event_url": "https://www.stgpresents.org/events/dean-johnson-cat-clyde/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "538b8583ddee1f01",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-10",
-        "event_url": "https://www.stgpresents.org/events/dean-johnson-cat-clyde/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "The Pineapple Thief",
-    "start_date": "2026-12-11",
-    "end_date": "2026-12-11",
-    "performance_dates": [
-      "2026-12-11"
-    ],
-    "venue": "The Neptune Theatre",
-    "producer": "",
-    "description": "STG Presents The Pineapple Thief Friday, Dec. 11, 2026 The Neptune Theatre Doors at 7pm Show at 8pm Reserved Seated Get Tickets",
-    "url": "https://www.stgpresents.org/events/the-pineapple-thief/",
-    "event_url": "https://www.stgpresents.org/events/the-pineapple-thief/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "edf1bd2bf083af06",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-11",
-        "event_url": "https://www.stgpresents.org/events/the-pineapple-thief/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Hip Hop Nutcracker",
-    "start_date": "2026-12-11",
-    "end_date": "2026-12-12",
-    "performance_dates": [
-      "2026-12-11",
-      "2026-12-12"
-    ],
-    "venue": "The Moore Theatre",
-    "producer": "",
-    "description": "STG Presents Hip Hop Nutcracker with Special Guest MC Kurtis Blow Dec. 11 to 12, 2026 The Moore TheatreFriday 8pm, Saturday 3pmDoors open one hour priorReserved seating, all ages Get Tickets Audio Described Performance Saturday, Dec. 12, 2026. Audio description equipment works throughout the theatre. Purchase tickets here. For assistance, contact accessibility@stgpresents.org. A holiday mash-up for the whole family, The Hip Hop Nutcracker returns for another spectacular tour. Directed and choreographed by Tony and Olivier Award-nominated Jennifer Weber, this contemporary dance spectacle is a re-mixed and re-imagined version of the classic, smashing hip-hop dance and Tchaikovsky’s timeless music together into a heart-stirring and inspirational holiday event. The Hip Hop Nutcracker is brought to life by a powerhouse cast of a dozen all-star dancers, a DJ, a violinist, and MC Kurtis Blow, one of hip hop’s founding fathers, who opens the show with a short set. Just like the original, in The Hip Hop Nutcracker, Maria-Clara and the Nutcracker Prince go on a dream adventure battling a gang of mice, visiting the land of sweets and learning the lessons of the holiday season. Innovative digital graffiti and visuals transform the landscape of E.T.A. Hoffmann’s beloved story from traditional 19th Century Germany to the vibrant, diverse sights and sounds of contemporary New York City. Explore more Performing Arts Series programs",
-    "url": "https://www.stgpresents.org/events/hip-hop-nutcracker-featuring-kurtis-blow/",
-    "event_url": "https://www.stgpresents.org/events/hip-hop-nutcracker-featuring-kurtis-blow/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "fd1066717e40d05c",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-11",
-        "event_url": "https://www.stgpresents.org/events/hip-hop-nutcracker-featuring-kurtis-blow/"
-      },
-      {
-        "date": "2026-12-12",
-        "event_url": "https://www.stgpresents.org/events/hip-hop-nutcracker-featuring-kurtis-blow/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Christopher Titus",
-    "start_date": "2026-12-12",
-    "end_date": "2026-12-12",
-    "performance_dates": [
-      "2026-12-12"
-    ],
-    "venue": "The Neptune Theatre",
-    "producer": "",
-    "description": "STG Presents & Rebel Entertainment Welcomes Christopher Titus Doomed To Repeat Saturday, Dec. 12, 2026 The Neptune Theatre Doors at 7pm Show at 8pm Reserved Seated Get Tickets",
-    "url": "https://www.stgpresents.org/events/christopher-titus/",
-    "event_url": "https://www.stgpresents.org/events/christopher-titus/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "ac3f0363e747ebc3",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-12",
-        "event_url": "https://www.stgpresents.org/events/christopher-titus/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Pokey LaFarge",
-    "start_date": "2026-12-13",
-    "end_date": "2026-12-13",
-    "performance_dates": [
-      "2026-12-13"
-    ],
-    "venue": "The Neptune Theatre",
-    "producer": "",
-    "description": "STG Presents and KBCS Welcomes Pokey LaFarge Sunday, Dec. 13, 2026The Neptune TheatreDoors at 7pmShow at 8pmGeneral Admission Get Tickets For two decades, Pokey LaFarge has walked his own effortlessly cool road as an exceptionally iconoclastic troubadour – forthright, genuine, and markedly keen to put it all out there. Rent Money now sees him pushing forward yet again in what can be safely declared his finest collection to date, both as an heartfelt expression of personal experience and as no-nonsense social commentary. With its twanging guitars, plucky rhythms, and undeniably captivating melodies, the album soars and swings, its joyous refrains belying the inescapable undercurrent of constant worry and angst that permeates these troubled times. As always, the Illinois native deftly traverses the genre boundaries, seamlessly integrating the myriad strains of 20th-century American music with a freewheeling command of earnest songcraft, inspired performance, and subversive creativity. Rent Money stands tall as an indisputable high-water mark for Pokey LaFarge – a defining collection from a one-of-a-kind artist of rare ingenuity and uncommon candor, now as ever, determinedly crafting a sure-footed brand of deeply human music all his own.“People are always going to tell you what they think you should play,” says Pokey LaFarge, “what you should sing about, how you should sound, how you should look, how you should act. And I’ve always just been like, nah. Nope. I’ve just completely gone my own way, and hopefully I’ve been honest and authentic in the process.“I’m just trying to make music that AI can’t replicate. Things are so homogenized right now. That’s what I’m really, really, really resistant to, especially when it comes to music. I’m not going to do it. I’m not going to conform.”",
-    "url": "https://www.stgpresents.org/events/pokey-lafarge/",
-    "event_url": "https://www.stgpresents.org/events/pokey-lafarge/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "f674edf99c8b2c94",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-13",
-        "event_url": "https://www.stgpresents.org/events/pokey-lafarge/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Angine de Poitrine",
-    "start_date": "2026-12-13",
-    "end_date": "2026-12-13",
-    "performance_dates": [
-      "2026-12-13"
-    ],
-    "venue": "The Paramount Theatre",
-    "producer": "",
-    "description": "STG Presents & Showbox Welcomes Angine de Poitrine Special Guest: zouz Sunday, Dec. 13, 2026 The Paramount Theatre Doors at 7pm Show at 8pm General Admission Flat Floor, General Admission Seated Balcony Get Tickets Disciples of planet Earth’s rock deities, space-time voyagers Klek and Khn de Poitrine gaze in wonder at hot dogs, pyramids, and rock music in all its glorious excess. Asymmetrical and dissonant, Angine de Poitrine’s music makes hearts race and bodies move with ecstatic abandon. Through tight, pulsing drum grooves and intricate tangles of double-neck microtonal guitar, the band summons swirling vortices of hypnotic sound and vision. Since the release of Vol. 1 in 2024, Angine de Poitrine are in the eye of an ever-growing storm of enthusiasm from audiences, critics, and music industry’s main actors. After delivering electrifying performances at Quebec’s major festivals, including the Festival International de Jazz de Montréal, Angine de Poitrine now sets their sights on the prestigious Trans Musicales in Rennes. All these facts are strictly reserved to the humanoids: Angine de Poitrine are simply thrilled to play rock ’n’ roll.",
-    "url": "https://www.stgpresents.org/events/angine-de-poitrine/",
-    "event_url": "https://www.stgpresents.org/events/angine-de-poitrine/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "07af9baf5992b7b8",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-13",
-        "event_url": "https://www.stgpresents.org/events/angine-de-poitrine/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Resonate #9 – Sound Mind",
-    "start_date": "2026-12-14",
-    "end_date": "2026-12-14",
-    "performance_dates": [
-      "2026-12-14"
-    ],
-    "venue": "Kerry Hall",
-    "producer": "",
-    "description": "STG Presents Resonate #9 - Sound Mind Mental Health Tools for A Life in Art Monday, Dec. 14, 2026 Kerry Hall Doors: 5:30pm Event: 6pm - 8:30pm Register Here Artists are wired to feel deeply — and asked to share that vulnerability in public. In this discussion, we'll explore practical tools and honest perspectives on protecting your mental health while living a creative life, from mindset shifts to real resources you can use.",
-    "url": "https://www.stgpresents.org/events/resonate-9-sound-mind/",
-    "event_url": "https://www.stgpresents.org/events/resonate-9-sound-mind/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "0f446d0ae9546b07",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-14",
-        "event_url": "https://www.stgpresents.org/events/resonate-9-sound-mind/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Victoria Monét",
-    "start_date": "2026-12-14",
-    "end_date": "2026-12-14",
-    "performance_dates": [
-      "2026-12-14"
-    ],
-    "venue": "The Paramount Theatre",
-    "producer": "",
-    "description": "STG Presents & Live Nation Weclomes Victoria Monét Frequency of Love Tour Monday, Dec. 14, 2026 The Paramount Theatre Doors at 8pm Show at 9pm General admission flat floor, reserved balcony, all ages Get Tickets",
-    "url": "https://www.stgpresents.org/events/victoria-monet/",
-    "event_url": "https://www.stgpresents.org/events/victoria-monet/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "0ea117d8557fba15",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-14",
-        "event_url": "https://www.stgpresents.org/events/victoria-monet/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Criminal Presents: An Evening with Phoebe Judge",
-    "start_date": "2026-12-16",
-    "end_date": "2026-12-16",
-    "performance_dates": [
-      "2026-12-16"
-    ],
-    "venue": "The Neptune Theatre",
-    "producer": "",
-    "description": "STG Presents Criminal Presents: An Evening with Phoebe Judge Wednesday, Dec. 16, 2026The Neptune TheatreDoors at 7pmShow at 8pmReserved seating, all ages Get Tickets The premise of the podcast Criminal has always been to tell stories about people \"who’ve done wrong, been wronged, or gotten caught somewhere in the middle.\" In this all-new, intimate, and darkly funny show, host Phoebe Judge tells those stories about herself and the people she loves. Growing up in an eccentric, unpredictable family in Chicago, Judge began discovering family secrets. Judge shares how those secrets have shaped her life - including the work she does as a journalist and host of a true crime podcast.Phoebe Judge is the host and co-creator of Criminal, This is Love, and Phoebe Reads a Mystery. Criminal was named the “best true crime podcast of all time” by Entertainment Weekly, while The New York Times has called it a “venerated series” that has “grown only more impressive with time.” This Is Love has been named one of the year’s best podcasts by Time, which wrote that “listening can feel like a contact high,” and has been praised by The Guardian as “beautifully paced, with memorable details.” Previously, Phoebe was a host at WUNC North Carolina Public Radio, a producer for The Story with Dick Gordon, and a reporter based on the Mississippi Gulf Coast. She covered the BP oil spill and the aftermath of Hurricane Katrina for Mississippi Public Broadcasting and National Public Radio. Phoebe’s work has won multiple Edward R. Murrow and Associated Press awards.",
-    "url": "https://www.stgpresents.org/events/criminal-presents-an-evening-with-phoebe-judge/",
-    "event_url": "https://www.stgpresents.org/events/criminal-presents-an-evening-with-phoebe-judge/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "59ff5a3fcdfc78ad",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-16",
-        "event_url": "https://www.stgpresents.org/events/criminal-presents-an-evening-with-phoebe-judge/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Kristin Key",
-    "start_date": "2026-12-17",
-    "end_date": "2026-12-17",
-    "performance_dates": [
-      "2026-12-17"
-    ],
-    "venue": "The Moore Theatre",
-    "producer": "",
-    "description": "STG Presents Kristin Key The Chosen Family Christmas Featuring: The Carlile Family Band Thursday, Dec. 17, 2026The Moore TheatreDoors at 7pmShow at 8pmReserved seating, all ages Get Tickets",
-    "url": "https://www.stgpresents.org/events/kristin-key/",
-    "event_url": "https://www.stgpresents.org/events/kristin-key/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "3838b6d85b620c9a",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-17",
-        "event_url": "https://www.stgpresents.org/events/kristin-key/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Dusty Slay",
-    "start_date": "2026-12-18",
-    "end_date": "2026-12-18",
-    "performance_dates": [
-      "2026-12-18"
-    ],
-    "venue": "The Moore Theatre",
-    "producer": "",
-    "description": "STG Presents & Outback Welcomes Dusty Slay Friday, Dec. 18, 2026 The Moore Theatre Doors at 6pm Show at 7pm Reserved Seated, General Admission 2nd Balcony Get Tickets",
-    "url": "https://www.stgpresents.org/events/dusty-slay/",
-    "event_url": "https://www.stgpresents.org/events/dusty-slay/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "ff6bd7429c145807",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-18",
-        "event_url": "https://www.stgpresents.org/events/dusty-slay/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Jingle All The Gay",
-    "start_date": "2026-12-18",
-    "end_date": "2026-12-20",
-    "performance_dates": [
-      "2026-12-18",
-      "2026-12-19",
-      "2026-12-20"
-    ],
-    "venue": "The Neptune Theatre",
-    "producer": "",
-    "description": "STG Presents & Kitten N' Lou Welcomes Jingle All The Gay Dec. 18 to 20, 2026The Neptune TheatreFriday 8pm, Saturday 4pm & 8pm, Sunday 5pmDoors one hour priorReserved seating, all ages Get Tickets Seattle, REJOICE! Your beloved holi-gay tradition returns to the Pacific Northwest for THREE NIGHTS ONLY! In 2024, Kitten N’ Lou ushered in a bombastic new chapter of this iconic production at the glorious and historic Neptune Theatre…and are thrilled to return this December! JINGLE ALL THE GAY promises to deliver up a heaping helping of comfort and joy at a time when we need it most…laugh, cry and revel in the power of live theater and community! This deliciously queer and delectably extravagant confection is guaranteed to make even the most stubborn yuletides gay. Each year brings new surprises and this December we are excited to welcome some fabulous new icons to the stage! Described as \"UNAPOLOGETICALLY JOYFUL\" (The Stranger) and \"A HILARIOUS CELEBRATION OF CHOSEN FAMILY\" (EverOUT), Jingle All The Gay often sells out in advance, so we advise reserving your tickets early.Featuring an all-star cast of burlesque, cabaret, dance, drag, and musical luminaries:* KITTEN N' LOU (New Orleans)* CHERDONNA (Seattle) * JEEZ LOUEEZ (New Orleans)* LOLA VAN ELLA (New Orleans)* LAVEAU CONTRAIRE (New Orleans)* CÉSAR PINZON (Seattle)* REDBONE (San Francisco)* TITO BONITO (Los Angeles)* VICTORIA DEVILLE (Minneapolis)* KYLIE MOONCAKES (Seattle)* MARIA TOPCATT (NYC/NJ)Prices start from $40 (not including fees)Select a VIP seat ($105), and in addition to securing the best seats in the house, you’ll enjoy:-Access to a VIP ONLY bar line with a dedicated bartender offering up a fully stocked bar!-VIP ONLY bar line menu includes a Specialty Custom Cocktail for purchase! -Complimentary coat check for your festive frocks!-Complimentary popcorn to snack on!-A special gift from the Jingle All The Gay cast!Praise for Kitten N' Lou Productions:\"Jingle All the Gay's cast F*cking Sleighs!\" (The Stranger)",
-    "url": "https://www.stgpresents.org/events/jingle-all-the-gay/",
-    "event_url": "https://www.stgpresents.org/events/jingle-all-the-gay/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "8f93450197e61835",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-18",
-        "event_url": "https://www.stgpresents.org/events/jingle-all-the-gay/"
-      },
-      {
-        "date": "2026-12-19",
-        "event_url": "https://www.stgpresents.org/events/jingle-all-the-gay/"
-      },
-      {
-        "date": "2026-12-20",
-        "event_url": "https://www.stgpresents.org/events/jingle-all-the-gay/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Gianmarco Soresi",
-    "start_date": "2026-12-19",
-    "end_date": "2026-12-19",
-    "performance_dates": [
-      "2026-12-19"
-    ],
-    "venue": "The Moore Theatre",
-    "producer": "",
-    "description": "STG Presents Gianmarco Soresi The Misery Loves Tour Saturday, Dec. 19, 2026The Moore Theatre7pm (doors at 6pm)9:30pm (doors at 9pm)Reserved Seated Get Tickets",
-    "url": "https://www.stgpresents.org/events/gianmarco-soresi/",
-    "event_url": "https://www.stgpresents.org/events/gianmarco-soresi/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "5e3ed66e7ecc6815",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-19",
-        "event_url": "https://www.stgpresents.org/events/gianmarco-soresi/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "An Evening with Peter Billingsley and a Christmas Story",
-    "start_date": "2026-12-20",
-    "end_date": "2026-12-20",
-    "performance_dates": [
-      "2026-12-20"
-    ],
-    "venue": "The Moore Theatre",
-    "producer": "",
-    "description": "STG Presents An Evening with Peter Billingsley and a Christmas Story Sunday, Dec. 20, 2026 The Moore Theatre Doors at 6pm Show at 7pm Reserved Floor & 1st Balcony, all ages Get Tickets Celebrate the holiday season with an unforgettable evening featuring a screening of the beloved classic \"A Christmas Story\" followed by a moderated interview and audience Q&A from its iconic star Peter Billingsley, a.k.a. Ralphie! Relive the Christmas classic on the big screen through all the hilarious mishaps and heartwarming moments. Following the film, Peter Billingsley – the actor who immortalized Ralphie – takes center stage for an intimate and nostalgic conversation about his experiences making this holiday classic, his unique behind-the-scenes stories, memorable moments, and how the movie has remained a cultural phenomenon for decades. Audience members will have the opportunity to ask questions during this rare appearance, making it a truly interactive celebration for fans of all ages and generations. A limited number of VIP packages include pre-show meet-and-greet photo opportunity with Peter himself. Don't miss this chance to celebrate \"A Christmas Story\" with the star who brought the magic to life! Peter Billingsley Throughout a career spanning four decades, Peter has achieved success both in front and behind the camera producing such films as the first Iron Man, The Break-Up, Four Christmases, and directing the Vince Vaughn starrer Couples Retreat. In 2022 he co-wrote, produced and starred in a Christmas Story Christmas for Warner Bros. His television producing credits include Bill Burr's F is For Family and Jon Favreau’s Dinner For Five. Billingsley began his acting career at the age of three, in some of the '70s most memorable television commercials and became a pop-culture icon when he played Ralphie in A Christmas Story. Billingsley has been nominated for three Emmys, and a Tony Award.",
-    "url": "https://www.stgpresents.org/events/an-evening-with-peter-billingsley-and-a-christmas-story/",
-    "event_url": "https://www.stgpresents.org/events/an-evening-with-peter-billingsley-and-a-christmas-story/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "c61aa35ed1a6cf36",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-20",
-        "event_url": "https://www.stgpresents.org/events/an-evening-with-peter-billingsley-and-a-christmas-story/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "The Jinkx & DeLa Holiday Show",
-    "start_date": "2026-12-21",
-    "end_date": "2026-12-24",
-    "performance_dates": [
-      "2026-12-21",
-      "2026-12-22",
-      "2026-12-23",
-      "2026-12-24"
-    ],
-    "venue": "The Moore Theatre",
-    "producer": "",
-    "description": "STG Presents & BenDeLaCreme Welcomes The Jinkx & DeLa Holiday Show Dec. 21-24, 2026The Moore TheatreDec. 21, 22 & 23:Doors at 6pmShow at 7pmDec. 24:Doors at 4pmShow at 5pmReserved Seated Get Tickets Audio Described Performance Wednesday, Dec. 23, 2026. Audio description equipment works throughout the theatre. Purchase tickets here. For assistance, contact accessibility@stgpresents.org. ASL Interpreted Performances Dec, 24, 2026 at 5pm & Dec 21, 2026 at 7pm - Buy ASL Tickets Here The greatest holiday show south of the North Pole is back with another brand spankin’ new wintertide wonder! Award-winning comedy icons, writers, actors, and drag queen powerhouses BenDeLaCreme & Jinkx Monsoon are coming back to town with the wildly successful, internationally acclaimed, \"The Jinkx & DeLa Holiday Show.\" Throughout the show’s 9-year history, Jinkx and DeLa have met sentient Christmas treats, twisted space-time with Dickensian Ghosts, ventured to the Nutcracker's Land of Sweets, as well as survived immaculate conceptions, AI, body swaps, and elf attacks. You never know what wild and unexpected sleigh ride these queens have in store.Whatever the twists and turns, fans can expect another year of over-the-top camp spectacle, side-splitting gags, brand new songs, heartfelt storytelling, thrilling dance numbers, and iconic costumes. Hailed by Entertainment Weekly as \"the reigning queens of Christmas,\" this show is not only a moment of respite, but a celebration of community, at a time when we need it most of all.To purchase VIP add-ons, please visit JinkxAndDeLa.com",
-    "url": "https://www.stgpresents.org/events/the-jinkx-dela-holiday-show/",
-    "event_url": "https://www.stgpresents.org/events/the-jinkx-dela-holiday-show/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "ccaa4991a1a313b9",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-21",
-        "event_url": "https://www.stgpresents.org/events/the-jinkx-dela-holiday-show/"
-      },
-      {
-        "date": "2026-12-22",
-        "event_url": "https://www.stgpresents.org/events/the-jinkx-dela-holiday-show/"
-      },
-      {
-        "date": "2026-12-23",
-        "event_url": "https://www.stgpresents.org/events/the-jinkx-dela-holiday-show/"
-      },
-      {
-        "date": "2026-12-24",
-        "event_url": "https://www.stgpresents.org/events/the-jinkx-dela-holiday-show/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Lucy Darling of the Holidays",
-    "start_date": "2026-12-21",
-    "end_date": "2026-12-30",
-    "performance_dates": [
-      "2026-12-21",
-      "2026-12-22",
-      "2026-12-23",
-      "2026-12-26",
-      "2026-12-27",
-      "2026-12-28",
-      "2026-12-29",
-      "2026-12-30"
-    ],
-    "venue": "The Neptune Theatre",
-    "producer": "",
-    "description": "STG Presents Lucy Darling of the Holidays Dec. 21 to 31, 2026 The Neptune Theatre Doors at 7pm Show at 8pm Reserved seating, all ages Get Tickets This holiday season, Carisa Hendrix stars as award-winning performer, charming socialite, and cocktail enthusiast Lucy Darling in Lucy Darling of the Holidays — a whimsical winter variety show featuring her razor-sharp wit, unquestionable advice, and yuletide wonders. Lucy is braving the chilly air to bring her signature charm and mischief from screen to stage. She’s trading her classic cocktail for a glass of eggnog and even the naughty-listers are welcome. Come together, celebrate the magic of togetherness, and finish the year on a high note with Lucy Darling and her very special companion. Give the gift of glitzy glamour to you and your loved ones this year with Lucy Darling of the Holidays.",
-    "url": "https://www.stgpresents.org/events/lucy-darling-of-the-holidays/",
-    "event_url": "https://www.stgpresents.org/events/lucy-darling-of-the-holidays/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "0b260d531659e19e",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-21",
-        "event_url": "https://www.stgpresents.org/events/lucy-darling-of-the-holidays/"
-      },
-      {
-        "date": "2026-12-22",
-        "event_url": "https://www.stgpresents.org/events/lucy-darling-of-the-holidays/"
-      },
-      {
-        "date": "2026-12-23",
-        "event_url": "https://www.stgpresents.org/events/lucy-darling-of-the-holidays/"
-      },
-      {
-        "date": "2026-12-26",
-        "event_url": "https://www.stgpresents.org/events/lucy-darling-of-the-holidays/"
-      },
-      {
-        "date": "2026-12-27",
-        "event_url": "https://www.stgpresents.org/events/lucy-darling-of-the-holidays/"
-      },
-      {
-        "date": "2026-12-28",
-        "event_url": "https://www.stgpresents.org/events/lucy-darling-of-the-holidays/"
-      },
-      {
-        "date": "2026-12-29",
-        "event_url": "https://www.stgpresents.org/events/lucy-darling-of-the-holidays/"
-      },
-      {
-        "date": "2026-12-30",
-        "event_url": "https://www.stgpresents.org/events/lucy-darling-of-the-holidays/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Beauty and The Beast",
-    "start_date": "2026-12-22",
-    "end_date": "2027-01-02",
-    "performance_dates": [
-      "2026-12-22",
-      "2026-12-23",
-      "2026-12-24",
-      "2026-12-26",
-      "2026-12-27",
-      "2026-12-28",
-      "2026-12-29",
-      "2026-12-30",
-      "2026-12-31",
-      "2027-01-02"
-    ],
-    "venue": "The Paramount Theatre",
-    "producer": "",
-    "description": "STG & Broadway at The Paramount present Beauty and The Beast Dec. 22, 2026 to Jan. 3, 2027 The Paramount Theatre Various showtimes Doors open one hour prior Individual show tickets go on sale at a later date. Sign up for eClub to be notified. Reserved seating Groups of 10+ receive discounted rates and reduced service fees. Get Tickets Closed Captioning Closed Captioning provided for all performances by GalaPro. To view captions on your mobile device, download the app from Apple or Google Play. ASL Interpreted Performances Jan. 2, 2027 7:30pm & Jan. 3, 2027 1pm Buy ASL offer tickets in MF1 Open Caption Performances Dec. 27, 2026 6:30pm & Dec. 30, 2026 7:30pm Buy Open Caption offer tickets in MF1 Audio Described Performance Sunday, Jan. 3, 2027 1pm Audio description equipment works throughout the theatre. Purchase tickets here. For assistance, contact accessibility@stgpresents.org. Sensory Friendly Performance Saturday, Jan. 2, 2027 2pm Sensory-Friendly Performance Info and Tickets Sensory Guide Coming Soon Be Our Guest at BEAUTY AND THE BEAST, Disney’s first North American touring production of the beloved musical in over 25 years. This enchanting and timeless tale, filled with the romance and grandeur audiences know and love, has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our Guest” and “Beauty and the Beast.” Reuniting to create this new production are members of the original Tony Award®-winning artistic team, including composer Alan Menken, lyricist Tim Rice, book writer Linda Woolverton, with direction and choreography by Matt West, scenic design by Stanley A. Meyer, costume design by Ann Hould-Ward and lighting design by Natasha Katz. BEAUTY AND THE BEAST is the beloved musical that will fill your heart with joy and Disney magic.",
-    "url": "https://www.stgpresents.org/events/beauty-and-the-beast/",
-    "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "4202b3952cef5519",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-22",
-        "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast/"
-      },
-      {
-        "date": "2026-12-23",
-        "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast/"
-      },
-      {
-        "date": "2026-12-24",
-        "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast/"
-      },
-      {
-        "date": "2026-12-26",
-        "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast/"
-      },
-      {
-        "date": "2026-12-27",
-        "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast/"
-      },
-      {
-        "date": "2026-12-28",
-        "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast/"
-      },
-      {
-        "date": "2026-12-29",
-        "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast/"
-      },
-      {
-        "date": "2026-12-30",
-        "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast/"
-      },
-      {
-        "date": "2026-12-31",
-        "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast/"
-      },
-      {
-        "date": "2027-01-02",
-        "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Lucy Darling’s New Year’s Extravaganza",
-    "start_date": "2026-12-31",
-    "end_date": "2026-12-31",
-    "performance_dates": [
-      "2026-12-31"
-    ],
-    "venue": "The Neptune Theatre",
-    "producer": "",
-    "description": "STG Presents Lucy Darling's New Year's Extravaganza Thursday, Dec. 31, 2026The Neptune Theatre7:30pm (all ages) & 10:30pm (21+)Doors one hour priorReserved seating Get Tickets This New Year's Eve, Carisa Hendrix stars as award-winning performer, charming socialite, and cocktail enthusiast Lucy Darling in Lucy Darling’s New Year’s Extravaganza. Every good New Year’s party is sure to include a toast, so find the nearest cocktail or five and prepare for an evening of unforgettable wonder, wit, and whimsy.Lucy is braving the chilly air to bring her signature charm, magic, and mischief from screen to stage for one fantastic final night of the year. After all, New Year’s Eve is the perfect opportunity to reflect on all the naughty decisions of our past, and look forward to even worse ones yet to come. Ring in the New Year a little extra fabulous with Lucy Darling’s New Year’s Extravaganza.",
-    "url": "https://www.stgpresents.org/events/lucy-darlings-new-years-extravaganza/",
-    "event_url": "https://www.stgpresents.org/events/lucy-darlings-new-years-extravaganza/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "948559397bb539b9",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-31",
-        "event_url": "https://www.stgpresents.org/events/lucy-darlings-new-years-extravaganza/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Beauty and The Beast Sensory Friendly Performance",
-    "start_date": "2027-01-02",
-    "end_date": "2027-01-02",
-    "performance_dates": [
-      "2027-01-02"
-    ],
-    "venue": "The Paramount Theatre",
-    "producer": "",
-    "description": "STG & Broadway at The Paramount present Beauty and The Beast Sensory-Friendly Performance Saturday, Jan. 2, 2027 The Paramount Theatre 2pm Doors open one hour prior Reserved seating Standard Tickets ASL Interpreted Tickets Open Caption Tickets Closed Captioning Closed Captioning provided for all performances by GalaPro. To view captions on your mobile device, download the app from Apple or Google Play. ASL Interpreted Performance Sunday, Aug. 25, 2026 at 1pm Buy ASL offer tickets in MF1 Open Caption Performance Sunday, Aug. 25, 2026 at 6:30pm Buy Open Caption offer tickets in MF1 Audio Described Performance Sunday, Aug. 25, 2026 at 1pm Audio description equipment works throughout the theatre. Purchase tickets here. For assistance, contact accessibility@stgpresents.org. Sensory Guide Coming Soon A Sensory-Friendly performance is a welcoming space for all patrons with or without neurodivergent needs. No patron will be asked to leave the performance due to sound, movement or behaviors related to differing cognitive/developmental abilities. This will be a judgement-free environment. Designated quiet and activity area within the theatre Guidance and sensory supports (fidgets, earplugs, noise cancelling ear-muffs) available in the lobby before the show Audience members are welcome to bring their own manipulatives, seat cushions, comfort objects, and extra support items to the show STG staff trained to be inviting and accommodating to families’ needs Be Our Guest at BEAUTY AND THE BEAST, Disney’s first North American touring production of the beloved musical in over 25 years. This enchanting and timeless tale, filled with the romance and grandeur audiences know and love, has been brought to life like never before, with spectacular new sets and dazzling costumes. The show boasts the Oscar®-winning and Tony Award®-nominated score, including the classic songs “Be Our Guest” and “Beauty and the Beast.” Reuniting to create this new production are members of the original Tony Aw",
-    "url": "https://www.stgpresents.org/events/beauty-and-the-beast-sensory-friendly-performance/",
-    "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast-sensory-friendly-performance/",
-    "source_priority": 5,
-    "producer_type": "presenter",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "fff384fdebd38d4a",
-    "performance_occurrences": [
-      {
-        "date": "2027-01-02",
-        "event_url": "https://www.stgpresents.org/events/beauty-and-the-beast-sensory-friendly-performance/"
-      }
-    ],
-    "sources": [
-      "Seattle Theatre Group Calendar"
     ],
     "featured": false
   }
