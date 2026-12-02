@@ -379,6 +379,139 @@ def event_links(event_url, fallback=None, item=None):
             print("OFFICIAL SHOW ENRICHMENT WARNING:", str(exc))
     return producer_url or ticket_url or event_url or fallback, producer_url, ticket_url
 
+
+def parse_first_party_performance_dates(ticket_url, title):
+    """Extract individually dated future performances from a linked ticket page."""
+    if not ticket_url:
+        return []
+    try:
+        response = requests.get(ticket_url, headers=HEADERS, timeout=15)
+        response.raise_for_status()
+        visible = BeautifulSoup(response.text, "html.parser").get_text("\n", strip=True)
+        pattern = re.compile(
+            r"\b(?P<weekday>Mon|Tue|Wed|Thu|Fri|Sat|Sun)(?:day)?[,]?\s+"
+            r"(?P<month>Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)"
+            r"\s+(?P<day>\d{1,2})(?:st|nd|rd|th)?[,]?\s+(?P<year>20\d{2})\s+at\s+\d{1,2}:\d{2}\s*(?:am|pm)\b",
+            re.IGNORECASE)
+        dates = set()
+        for match in pattern.finditer(visible):
+            try:
+                occurrence = datetime.strptime(
+                    match.group("month")[:3] + " " + match.group("day") + " " + match.group("year"),
+                    "%b %d %Y").date()
+            except ValueError:
+                continue
+            if occurrence.strftime("%a").casefold() != match.group("weekday")[:3].casefold():
+                continue
+            if occurrence >= datetime.now(TZ).date():
+                dates.add(occurrence.isoformat())
+        return sorted(dates)
+    except Exception as exc:
+        print("FIRST-PARTY TICKETING FETCH WARNING:", clean(title), ticket_url, str(exc)[:160])
+        return []
+
+
+def parse_seattle_public_theater_page(soup, source):
+    """Discover SPT productions and dates from its linked Arts People ticket pages."""
+    results, seen = [], set()
+    for heading in soup.select("h1, h2, h3"):
+        title = clean(heading.get_text(" ", strip=True))
+        if not title or title.casefold() in {"the flight", "current season", "looking for tickets"}:
+            continue
+        card = None
+        for parent in heading.parents:
+            if getattr(parent, "name", "") in ("body", "html"):
+                break
+            text_value = clean(parent.get_text(" ", strip=True))
+            if len(text_value) <= 1800 and re.search(r"\b20\d{2}\b", text_value):
+                card = parent
+                break
+        if not card:
+            continue
+        ticket_url = next((urljoin(source["url"], a.get("href", "")) for a in card.select("a[href]")
+                           if "app.arts-people.com" in urlparse(urljoin(source["url"], a.get("href", ""))).netloc.casefold()
+                           and "show=" in a.get("href", "")), "")
+        if not ticket_url or (title.casefold(), ticket_url) in seen:
+            continue
+        seen.add((title.casefold(), ticket_url))
+        dates = parse_first_party_performance_dates(ticket_url, title)
+        run_start, run_end = parse_village_run_dates(clean(card.get_text(" ", strip=True)))
+        results.append({
+            "title": title, "start_date": dates[0] if dates else None,
+            "end_date": dates[-1] if dates else None, "performance_dates": dates,
+            "run_start_date": run_start, "run_end_date": run_end,
+            "venue": "Seattle Public Theater", "producer": "Seattle Public Theater",
+            "description": clean(card.get_text(" ", strip=True))[:MAX_DESCRIPTION_CHARS],
+            "url": source["url"], "event_url": source["url"], "producer_url": source["url"],
+            "ticket_url": ticket_url, "source": source["name"],
+            "producer_type": "producer", "source_priority": source.get("priority", 1)})
+        print("SPT FIRST-PARTY:", title, "| ticket dates:", ", ".join(dates) or "(not parsed)")
+    return results
+
+
+def parse_taproot_theatre_page(soup, source):
+    """Discover Taproot productions from its official performances index."""
+    results, seen = [], set()
+    for heading in soup.select("h2, h3, h4"):
+        title = clean(heading.get_text(" ", strip=True))
+        if not title or title.casefold() in {"performances", "explore our theatres", "ways to attend"}:
+            continue
+        card = None
+        for parent in heading.parents:
+            if getattr(parent, "name", "") in ("body", "html"):
+                break
+            text_value = clean(parent.get_text(" ", strip=True))
+            if len(text_value) <= 1400 and re.search(r"\b20\d{2}\b", text_value) and re.search(r"\b(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)", text_value, re.I):
+                card = parent
+                break
+        if not card:
+            continue
+        words = set(re.findall(r"[a-z0-9]+", title.casefold())) - {"the", "a", "of", "and"}
+        page_url = ""
+        for anchor in card.select("a[href]"):
+            href = urljoin(source["url"], anchor.get("href", ""))
+            label_words = set(re.findall(r"[a-z0-9]+", clean(anchor.get_text(" ", strip=True)).casefold()))
+            if urlparse(href).netloc.casefold().endswith("taproottheatre.org") and words and len(words & label_words) >= min(2, len(words)):
+                page_url = href
+                break
+        if not page_url:
+            for anchor in soup.select("a[href]"):
+                href = urljoin(source["url"], anchor.get("href", ""))
+                path = urlparse(href).path.casefold()
+                if "/2026/" in path and words and any(w in path for w in words if len(w) > 3):
+                    page_url = href
+                    break
+        if not page_url or (title.casefold(), page_url.rstrip("/")) in seen:
+            continue
+        seen.add((title.casefold(), page_url.rstrip("/")))
+        ticket_url = ""
+        show_description = ""
+        try:
+            response = requests.get(page_url, headers=HEADERS, timeout=15)
+            response.raise_for_status()
+            show_soup = BeautifulSoup(response.text, "html.parser")
+            show_description = clean(show_soup.get_text(" ", strip=True))[:MAX_DESCRIPTION_CHARS]
+            for anchor in show_soup.select("a[href]"):
+                href = urljoin(response.url, anchor.get("href", ""))
+                if "ci.ovationtix.com" in urlparse(href).netloc.casefold() and "/production/" in href:
+                    ticket_url = href
+                    break
+        except Exception as exc:
+            print("TAPROOT SHOW PAGE WARNING:", title, page_url, str(exc)[:160])
+        dates = parse_first_party_performance_dates(ticket_url, title)
+        run_start, run_end = parse_village_run_dates(clean(card.get_text(" ", strip=True)))
+        results.append({
+            "title": title, "start_date": dates[0] if dates else None,
+            "end_date": dates[-1] if dates else None, "performance_dates": dates,
+            "run_start_date": run_start, "run_end_date": run_end,
+            "venue": "Taproot Theatre", "producer": "Taproot Theatre",
+            "description": show_description or clean(card.get_text(" ", strip=True))[:MAX_DESCRIPTION_CHARS],
+            "url": page_url, "event_url": page_url, "producer_url": page_url,
+            "ticket_url": ticket_url, "source": source["name"],
+            "producer_type": "producer", "source_priority": source.get("priority", 1)})
+        print("TAPROOT FIRST-PARTY:", title, "| ticket dates:", ", ".join(dates) or "(not parsed)")
+    return results
+
 def extract(source):
     response = requests.get(source["url"], headers=HEADERS, timeout=15)
     response.raise_for_status()
@@ -429,6 +562,14 @@ def extract(source):
     if source.get("parser") == "village_theatre":
         results = parse_village_theatre_discovery_page(soup, source)
         diagnostic["village_discoveries"] = len(results)
+        return {"productions": results, "diagnostic": diagnostic}
+    if source.get("parser") == "seattle_public_theater":
+        results = parse_seattle_public_theater_page(soup, source)
+        diagnostic["spt_discoveries"] = len(results)
+        return {"productions": results, "diagnostic": diagnostic}
+    if source.get("parser") == "taproot_theatre":
+        results = parse_taproot_theatre_page(soup, source)
+        diagnostic["taproot_discoveries"] = len(results)
         return {"productions": results, "diagnostic": diagnostic}
     if source["name"] == "NWTheatre Calendar":
         feed_url = "https://www.nwtheatre.org/"
