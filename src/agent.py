@@ -420,7 +420,7 @@ def extract(source):
             if isinstance(obj, dict)
         ][:10],
         "calendar_inline_scripts": [
-            re.sub(r"\\s+", " ", node.get_text() or "")[:900]
+            re.sub(r"\s+", " ", node.get_text() or "")[:900]
             for node in soup.select("script:not([src])")
             if re.search(r"ai1ec|calendar|ajax|event|wp-json", node.get_text() or "", re.I)
         ][:8],
@@ -757,13 +757,13 @@ def verify_village_theatre_schedule(item, producer_page=""):
             page_response = requests.get(official_url, headers=HEADERS, timeout=12)
             page_response.raise_for_status()
             page_soup = BeautifulSoup(page_response.text, "html.parser")
-            page_text = page_soup.get_text("\\n", strip=True)
+            page_text = page_soup.get_text("\n", strip=True)
             month_names = {
                 "JAN": 1, "FEB": 2, "MAR": 3, "APR": 4, "MAY": 5, "JUN": 6,
                 "JUL": 7, "AUG": 8, "SEP": 9, "OCT": 10, "NOV": 11, "DEC": 12}
             explicit_date = re.compile(
-                r"\\b(?P<month>JAN(?:UARY)?|FEB(?:RUARY)?|MAR(?:CH)?|APR(?:IL)?|MAY|JUN(?:E)?|JUL(?:Y)?|AUG(?:UST)?|SEP(?:TEMBER)?|OCT(?:OBER)?|NOV(?:EMBER)?|DEC(?:EMBER)?)"
-                r"\\s+(?P<day>\\d{1,2}),?\\s+(?P<year>20\\d{2})\\s*:",
+                r"\b(?P<month>JAN(?:UARY)?|FEB(?:RUARY)?|MAR(?:CH)?|APR(?:IL)?|MAY|JUN(?:E)?|JUL(?:Y)?|AUG(?:UST)?|SEP(?:TEMBER)?|OCT(?:OBER)?|NOV(?:EMBER)?|DEC(?:EMBER)?)"
+                r"\s+(?P<day>\\d{1,2}),?\\s+(?P<year>20\\d{2})\\s*:",
                 re.IGNORECASE)
             for match in explicit_date.finditer(page_text):
                 month = month_names[match.group("month")[:3].upper()]
