@@ -80,5 +80,13 @@
     "venue": "ArtsWest",
     "published_at": "2026-11-29T07:55:23.787735-08:00",
     "url": "https://www.artswest.org/events/snowed-in/"
+  },
+  {
+    "production_id": "22d854a1b1ff6e72",
+    "title": "A Christmas Carol",
+    "producer": "Theatre Puget Sound",
+    "venue": "Union Arts Center",
+    "published_at": "2026-12-02T09:10:22.979317-08:00",
+    "url": "https://www.unionartscenter.org/a-christmas-carol-2026/"
   }
 ]

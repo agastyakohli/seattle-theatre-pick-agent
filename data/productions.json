@@ -2982,14 +2982,14 @@
       "2026-12-26",
       "2026-12-27"
     ],
-    "venue": "",
-    "producer": "",
-    "description": "",
-    "url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-27/",
+    "venue": "Union Arts Center",
+    "producer": "Theatre Puget Sound",
+    "description": "Seattle’s favorite holiday tradition turns 51 with a season of celebration! Gather with your family and friends for a haunting Christmas Eve tale. Watch Ebenezer Scrooge get spirited away by three ghosts for a",
+    "url": "https://www.unionartscenter.org/a-christmas-carol-2026/",
     "source_priority": 1,
     "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-27/",
-    "producer_url": "",
-    "ticket_url": "",
+    "producer_url": "https://www.unionartscenter.org/a-christmas-carol-2026/",
+    "ticket_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-02/",
     "id": "22d854a1b1ff6e72",
     "performance_occurrences": [
       {
@@ -3096,7 +3096,7 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false,
+    "featured": true,
     "run_end_date": "2026-12-27",
     "run_end_source": "NWTheatre 2026 Shows directory",
     "producer_type": "aggregator"
@@ -8829,30 +8829,35 @@
   {
     "title": "Haunted Holiday",
     "start_date": "2026-12-16",
-    "end_date": "2026-12-17",
+    "end_date": "2026-12-16",
     "performance_dates": [
       "2026-12-16"
     ],
     "venue": "Seattle Public Theater",
-    "producer": "",
+    "producer": "Seattle Public Theater",
     "description": "Ghostly Christmas stories written by and read aloud by Seattle’s own author/actors Kelleen Conway and Scot Augustson. Add to that “Ebenezer”, a Seussian adaptation of “A Christmas Carol”, read aloud […] \\n",
-    "url": "https://theatrepugetsound.org/event/haunted-holiday/",
-    "event_url": "https://theatrepugetsound.org/event/haunted-holiday/",
+    "url": "https://www.seattlepublictheater.org/current-season",
+    "event_url": "https://www.seattlepublictheater.org/current-season",
     "run_start_date": "2026-12-16",
     "run_end_date": "2026-12-17",
     "source_priority": 1,
-    "producer_type": "aggregator",
-    "producer_url": "",
-    "ticket_url": "",
+    "producer_type": "producer",
+    "producer_url": "https://www.seattlepublictheater.org/current-season",
+    "ticket_url": "https://app.arts-people.com/?show=326700",
     "id": "12689384a804529b",
     "performance_occurrences": [
       {
         "date": "2026-12-16",
         "event_url": "https://theatrepugetsound.org/event/haunted-holiday/"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
       }
     ],
     "sources": [
-      "Theatre Puget Sound Community Events Calendar"
+      "Theatre Puget Sound Community Events Calendar",
+      "Seattle Public Theater Current Season"
     ],
     "featured": false
   },
@@ -8902,23 +8907,28 @@
       "2026-12-09"
     ],
     "venue": "Seattle Public Theater",
-    "producer": "",
+    "producer": "Seattle Public Theater",
     "description": "Get into the coziness of mid-winter with a special sharing of short stories and poetry that bring the light into the darkness. This year’s tales center on themes of hope, […] \\n",
-    "url": "https://theatrepugetsound.org/event/illuminating-the-dark/",
-    "event_url": "https://theatrepugetsound.org/event/illuminating-the-dark/",
+    "url": "https://www.seattlepublictheater.org/current-season",
+    "event_url": "https://www.seattlepublictheater.org/current-season",
     "source_priority": 1,
-    "producer_type": "aggregator",
-    "producer_url": "",
-    "ticket_url": "",
+    "producer_type": "producer",
+    "producer_url": "https://www.seattlepublictheater.org/current-season",
+    "ticket_url": "https://app.arts-people.com/?show=326699",
     "id": "352edab0de4ff0f6",
     "performance_occurrences": [
       {
         "date": "2026-12-09",
         "event_url": "https://theatrepugetsound.org/event/illuminating-the-dark/"
+      },
+      {
+        "date": "2026-12-09",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
       }
     ],
     "sources": [
-      "Theatre Puget Sound Community Events Calendar"
+      "Theatre Puget Sound Community Events Calendar",
+      "Seattle Public Theater Current Season"
     ],
     "featured": false
   },
@@ -9938,6 +9948,774 @@
       "Seattle Theatre Group Calendar"
     ],
     "featured": false
+  },
+  {
+    "title": "The Flight Before Xmas",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-26",
+    "performance_dates": [
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-26"
+    ],
+    "run_start_date": null,
+    "run_end_date": null,
+    "venue": "Seattle Public Theater",
+    "producer": "Seattle Public Theater",
+    "description": "",
+    "url": "https://www.seattlepublictheater.org/current-season",
+    "event_url": "https://www.seattlepublictheater.org/current-season",
+    "producer_url": "https://www.seattlepublictheater.org/current-season",
+    "ticket_url": "https://app.arts-people.com/?show=326698",
+    "producer_type": "producer",
+    "source_priority": 1,
+    "id": "635d6c9b9726d4d5",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-23",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2026-12-24",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2026-12-26",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      }
+    ],
+    "sources": [
+      "Seattle Public Theater Current Season"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Cinema Paradiso",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "run_start_date": null,
+    "run_end_date": null,
+    "venue": "Seattle Public Theater",
+    "producer": "Seattle Public Theater",
+    "description": "",
+    "url": "https://www.seattlepublictheater.org/current-season",
+    "event_url": "https://www.seattlepublictheater.org/current-season",
+    "producer_url": "https://www.seattlepublictheater.org/current-season",
+    "ticket_url": "https://app.arts-people.com/index.php?show=365459",
+    "producer_type": "producer",
+    "source_priority": 1,
+    "id": "c7cb7fd887e859fb",
+    "performance_occurrences": [],
+    "sources": [
+      "Seattle Public Theater Current Season"
+    ],
+    "featured": false
+  },
+  {
+    "title": "A Very Die Hard Christmas",
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-20",
+    "performance_dates": [
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20"
+    ],
+    "run_start_date": null,
+    "run_end_date": null,
+    "venue": "Seattle Public Theater",
+    "producer": "Seattle Public Theater",
+    "description": "",
+    "url": "https://www.seattlepublictheater.org/current-season",
+    "event_url": "https://www.seattlepublictheater.org/current-season",
+    "producer_url": "https://www.seattlepublictheater.org/current-season",
+    "ticket_url": "https://app.arts-people.com/?show=326702",
+    "producer_type": "producer",
+    "source_priority": 1,
+    "id": "f368c97a45795a5d",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-03",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2026-12-04",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2026-12-05",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2026-12-06",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2026-12-07",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2026-12-10",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2026-12-11",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2026-12-12",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2026-12-13",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2026-12-14",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2026-12-17",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2026-12-18",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2026-12-19",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2026-12-20",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      }
+    ],
+    "sources": [
+      "Seattle Public Theater Current Season"
+    ],
+    "featured": false
+  },
+  {
+    "title": "It's a Wonderful Life",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "performance_dates": [
+      "2026-12-23"
+    ],
+    "run_start_date": null,
+    "run_end_date": null,
+    "venue": "Seattle Public Theater",
+    "producer": "Seattle Public Theater",
+    "description": "",
+    "url": "https://www.seattlepublictheater.org/current-season",
+    "event_url": "https://www.seattlepublictheater.org/current-season",
+    "producer_url": "https://www.seattlepublictheater.org/current-season",
+    "ticket_url": "https://app.arts-people.com/index.php?show=365460",
+    "producer_type": "producer",
+    "source_priority": 1,
+    "id": "d0d43e1885c71db4",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-23",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      }
+    ],
+    "sources": [
+      "Seattle Public Theater Current Season"
+    ],
+    "featured": false
+  },
+  {
+    "title": "i never asked for a gofundme",
+    "start_date": "2027-01-13",
+    "end_date": "2027-02-07",
+    "performance_dates": [
+      "2027-01-13",
+      "2027-01-15",
+      "2027-01-16",
+      "2027-01-17",
+      "2027-01-21",
+      "2027-01-22",
+      "2027-01-23",
+      "2027-01-24",
+      "2027-01-28",
+      "2027-01-29",
+      "2027-01-30",
+      "2027-01-31",
+      "2027-02-04",
+      "2027-02-05",
+      "2027-02-06",
+      "2027-02-07"
+    ],
+    "run_start_date": null,
+    "run_end_date": "2026-02-07",
+    "venue": "Seattle Public Theater",
+    "producer": "Seattle Public Theater",
+    "description": "",
+    "url": "https://www.seattlepublictheater.org/current-season",
+    "event_url": "https://www.seattlepublictheater.org/current-season",
+    "producer_url": "https://www.seattlepublictheater.org/current-season",
+    "ticket_url": "https://app.arts-people.com/?show=326703",
+    "producer_type": "producer",
+    "source_priority": 1,
+    "id": "796480b2778dc383",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-13",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-01-15",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-01-16",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-01-17",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-01-21",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-01-22",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-01-23",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-01-24",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-01-28",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-01-29",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-01-30",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-01-31",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-02-04",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-02-05",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-02-06",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-02-07",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      }
+    ],
+    "sources": [
+      "Seattle Public Theater Current Season"
+    ],
+    "featured": false,
+    "run_end_source": "NWTheatre 2026 Shows directory"
+  },
+  {
+    "title": "Magnolia",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "performance_dates": [
+      "2026-12-23"
+    ],
+    "run_start_date": null,
+    "run_end_date": null,
+    "venue": "Seattle Public Theater",
+    "producer": "Seattle Public Theater",
+    "description": "",
+    "url": "https://www.seattlepublictheater.org/current-season",
+    "event_url": "https://www.seattlepublictheater.org/current-season",
+    "producer_url": "https://www.seattlepublictheater.org/current-season",
+    "ticket_url": "https://app.arts-people.com/index.php?show=365460",
+    "producer_type": "producer",
+    "source_priority": 1,
+    "id": "172421c91d9bd358",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-23",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      }
+    ],
+    "sources": [
+      "Seattle Public Theater Current Season"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Cracks: A One-Trans-Woman Dark Comedy Memoir",
+    "start_date": "2027-01-25",
+    "end_date": "2027-02-03",
+    "performance_dates": [
+      "2027-01-25",
+      "2027-01-26",
+      "2027-01-27",
+      "2027-01-30",
+      "2027-01-31",
+      "2027-02-01",
+      "2027-02-02",
+      "2027-02-03"
+    ],
+    "run_start_date": null,
+    "run_end_date": "2026-02-03",
+    "venue": "Seattle Public Theater",
+    "producer": "Seattle Public Theater",
+    "description": "",
+    "url": "https://www.seattlepublictheater.org/current-season",
+    "event_url": "https://www.seattlepublictheater.org/current-season",
+    "producer_url": "https://www.seattlepublictheater.org/current-season",
+    "ticket_url": "https://app.arts-people.com/?show=339431",
+    "producer_type": "producer",
+    "source_priority": 1,
+    "id": "2dca39384faf432a",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-25",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-01-26",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-01-27",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-01-30",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-01-31",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-02-01",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-02-02",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-02-03",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      }
+    ],
+    "sources": [
+      "Seattle Public Theater Current Season"
+    ],
+    "featured": false,
+    "run_end_source": "NWTheatre 2026 Shows directory"
+  },
+  {
+    "title": "Alice in Shadowland",
+    "start_date": "2027-02-12",
+    "end_date": "2027-02-21",
+    "performance_dates": [
+      "2027-02-12",
+      "2027-02-13",
+      "2027-02-14",
+      "2027-02-17",
+      "2027-02-18",
+      "2027-02-19",
+      "2027-02-20",
+      "2027-02-21"
+    ],
+    "run_start_date": null,
+    "run_end_date": "2026-03-21",
+    "venue": "Seattle Public Theater",
+    "producer": "Seattle Public Theater",
+    "description": "",
+    "url": "https://www.seattlepublictheater.org/current-season",
+    "event_url": "https://www.seattlepublictheater.org/current-season",
+    "producer_url": "https://www.seattlepublictheater.org/current-season",
+    "ticket_url": "https://app.arts-people.com/?show=339432",
+    "producer_type": "producer",
+    "source_priority": 1,
+    "id": "efcceaf27635d860",
+    "performance_occurrences": [
+      {
+        "date": "2027-02-12",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-02-13",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-02-14",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-02-17",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-02-18",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-02-19",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-02-20",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-02-21",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      }
+    ],
+    "sources": [
+      "Seattle Public Theater Current Season"
+    ],
+    "featured": false,
+    "run_end_source": "NWTheatre 2026 Shows directory"
+  },
+  {
+    "title": "FUSELAGE",
+    "start_date": "2027-03-10",
+    "end_date": "2027-04-04",
+    "performance_dates": [
+      "2027-03-10",
+      "2027-03-12",
+      "2027-03-13",
+      "2027-03-14",
+      "2027-03-17",
+      "2027-03-18",
+      "2027-03-19",
+      "2027-03-20",
+      "2027-03-21",
+      "2027-03-24",
+      "2027-03-25",
+      "2027-03-26",
+      "2027-03-27",
+      "2027-03-28",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02",
+      "2027-04-03",
+      "2027-04-04"
+    ],
+    "run_start_date": null,
+    "run_end_date": "2026-04-04",
+    "venue": "Seattle Public Theater",
+    "producer": "Seattle Public Theater",
+    "description": "",
+    "url": "https://www.seattlepublictheater.org/current-season",
+    "event_url": "https://www.seattlepublictheater.org/current-season",
+    "producer_url": "https://www.seattlepublictheater.org/current-season",
+    "ticket_url": "https://app.arts-people.com/?show=326759",
+    "producer_type": "producer",
+    "source_priority": 1,
+    "id": "f6e0b130749de70a",
+    "performance_occurrences": [
+      {
+        "date": "2027-03-10",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-03-12",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-03-13",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-03-14",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-03-17",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-03-18",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-03-19",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-03-20",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-03-21",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-03-24",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-03-25",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-03-26",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-03-27",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-03-28",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-03-31",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-04-01",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-04-02",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-04-03",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-04-04",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      }
+    ],
+    "sources": [
+      "Seattle Public Theater Current Season"
+    ],
+    "featured": false,
+    "run_end_source": "NWTheatre 2026 Shows directory"
+  },
+  {
+    "title": "Youth Voices",
+    "start_date": "2027-03-29",
+    "end_date": "2027-03-29",
+    "performance_dates": [
+      "2027-03-29"
+    ],
+    "run_start_date": null,
+    "run_end_date": null,
+    "venue": "Seattle Public Theater",
+    "producer": "Seattle Public Theater",
+    "description": "",
+    "url": "https://www.seattlepublictheater.org/current-season",
+    "event_url": "https://www.seattlepublictheater.org/current-season",
+    "producer_url": "https://www.seattlepublictheater.org/current-season",
+    "ticket_url": "https://app.arts-people.com/?show=339433",
+    "producer_type": "producer",
+    "source_priority": 1,
+    "id": "cf1549a8034af50f",
+    "performance_occurrences": [
+      {
+        "date": "2027-03-29",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      }
+    ],
+    "sources": [
+      "Seattle Public Theater Current Season"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Kevin Kling: Unraveled",
+    "start_date": "2027-04-09",
+    "end_date": "2027-04-11",
+    "performance_dates": [
+      "2027-04-09",
+      "2027-04-10",
+      "2027-04-11"
+    ],
+    "run_start_date": null,
+    "run_end_date": null,
+    "venue": "Seattle Public Theater",
+    "producer": "Seattle Public Theater",
+    "description": "",
+    "url": "https://www.seattlepublictheater.org/current-season",
+    "event_url": "https://www.seattlepublictheater.org/current-season",
+    "producer_url": "https://www.seattlepublictheater.org/current-season",
+    "ticket_url": "https://app.arts-people.com/?show=339471",
+    "producer_type": "producer",
+    "source_priority": 1,
+    "id": "0832d7d80aec680e",
+    "performance_occurrences": [
+      {
+        "date": "2027-04-09",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-04-10",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-04-11",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      }
+    ],
+    "sources": [
+      "Seattle Public Theater Current Season"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Ballad of the Unfallen",
+    "start_date": "2027-05-12",
+    "end_date": "2027-06-06",
+    "performance_dates": [
+      "2027-05-12",
+      "2027-05-14",
+      "2027-05-15",
+      "2027-05-16",
+      "2027-05-19",
+      "2027-05-20",
+      "2027-05-21",
+      "2027-05-22",
+      "2027-05-23",
+      "2027-05-26",
+      "2027-05-27",
+      "2027-05-28",
+      "2027-05-29",
+      "2027-05-30",
+      "2027-06-02",
+      "2027-06-03",
+      "2027-06-04",
+      "2027-06-05",
+      "2027-06-06"
+    ],
+    "run_start_date": null,
+    "run_end_date": "2026-06-06",
+    "venue": "Seattle Public Theater",
+    "producer": "Seattle Public Theater",
+    "description": "",
+    "url": "https://www.seattlepublictheater.org/current-season",
+    "event_url": "https://www.seattlepublictheater.org/current-season",
+    "producer_url": "https://www.seattlepublictheater.org/current-season",
+    "ticket_url": "https://app.arts-people.com/?show=326760",
+    "producer_type": "producer",
+    "source_priority": 1,
+    "id": "bd0e3b1988b02f2a",
+    "performance_occurrences": [
+      {
+        "date": "2027-05-12",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-05-14",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-05-15",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-05-16",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-05-19",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-05-20",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-05-21",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-05-22",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-05-23",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-05-26",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-05-27",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-05-28",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-05-29",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-05-30",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-06-02",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-06-03",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-06-04",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-06-05",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2027-06-06",
+        "event_url": "https://www.seattlepublictheater.org/current-season"
+      }
+    ],
+    "sources": [
+      "Seattle Public Theater Current Season"
+    ],
+    "featured": false,
+    "run_end_source": "NWTheatre 2026 Shows directory"
   },
   {
     "title": "Madame Kate’s Holiday Treats (Nicely Naughty)",
