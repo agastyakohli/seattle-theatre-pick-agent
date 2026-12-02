@@ -627,9 +627,14 @@ def parse_village_theatre_discovery_page(soup, source):
         "mainstage theater", "village theatre presents", "student-performed productions"}
     section = ""
     results = []
+    seen = set()
     today = datetime.now(TZ).date()
     for heading in soup.select("h1, h2, h3, h4, h5, h6"):
         title = clean(heading.get_text(" ", strip=True))
+        # Village's page includes decorative headings whose text is just "_".
+        # They are not production names and must never become discovery leads.
+        if (not title or title.strip("_-–—| ") == "" or not title_tokens(title)):
+            continue
         folded = title.casefold()
         if folded in ("mainstage theater", "village theatre presents",
                       "student-performed productions", "community events"):
@@ -658,6 +663,10 @@ def parse_village_theatre_discovery_page(soup, source):
         if not official_url:
             print("VILLAGE DISCOVERY SKIP: no production-specific official page for", title)
             continue
+        dedupe_key = (village_title_key(title), start, end, official_url.rstrip("/").casefold())
+        if dedupe_key in seen:
+            continue
+        seen.add(dedupe_key)
         results.append({
             "title": title, "start_date": None, "end_date": None,
             "performance_dates": [], "run_start_date": start, "run_end_date": end,
@@ -739,11 +748,43 @@ def verify_village_theatre_schedule(item, producer_page=""):
         month_cursor = date(
             month_cursor.year + (1 if month_cursor.month == 12 else 0),
             1 if month_cursor.month == 12 else month_cursor.month + 1, 1)
+    official_url = producer_page or item.get("producer_url") or item.get("event_url") or item.get("url")
+    # Some VT Presents shows publish exact dates on their official show page,
+    # while not appearing in the Spektrix month calendar. Accept only explicit
+    # month/day/year date labels (never a season/run range) from that page.
+    if not verified and official_url and "villagetheatre.org" in urlparse(official_url).netloc.casefold():
+        try:
+            page_response = requests.get(official_url, headers=HEADERS, timeout=12)
+            page_response.raise_for_status()
+            page_soup = BeautifulSoup(page_response.text, "html.parser")
+            page_text = page_soup.get_text("\\n", strip=True)
+            month_names = {
+                "JAN": 1, "FEB": 2, "MAR": 3, "APR": 4, "MAY": 5, "JUN": 6,
+                "JUL": 7, "AUG": 8, "SEP": 9, "OCT": 10, "NOV": 11, "DEC": 12}
+            explicit_date = re.compile(
+                r"\\b(?P<month>JAN(?:UARY)?|FEB(?:RUARY)?|MAR(?:CH)?|APR(?:IL)?|MAY|JUN(?:E)?|JUL(?:Y)?|AUG(?:UST)?|SEP(?:TEMBER)?|OCT(?:OBER)?|NOV(?:EMBER)?|DEC(?:EMBER)?)"
+                r"\\s+(?P<day>\\d{1,2}),?\\s+(?P<year>20\\d{2})\\s*:",
+                re.IGNORECASE)
+            for match in explicit_date.finditer(page_text):
+                month = month_names[match.group("month")[:3].upper()]
+                try:
+                    occurrence = date(int(match.group("year")), month, int(match.group("day")))
+                except ValueError:
+                    continue
+                if occurrence >= search_start:
+                    verified[occurrence.isoformat()] = official_url
+            if verified:
+                item["run_end_date"] = max(
+                    item.get("run_end_date") or "", max(verified))
+                print("VILLAGE OFFICIAL PAGE SCHEDULE VERIFY: VERIFIED",
+                      clean(item.get("title")), "| dates:", ", ".join(sorted(verified)),
+                      "| page:", official_url)
+        except Exception as exc:
+            print("VILLAGE OFFICIAL PAGE SCHEDULE WARNING:", official_url, str(exc)[:180])
     if not verified:
         print("VILLAGE SCHEDULE VERIFY: no matching individual dates for",
               clean(item.get("title")), "| calendar months checked:", checked)
         return []
-    official_url = producer_page or item.get("producer_url") or item.get("event_url") or item.get("url")
     item["producer_url"] = official_url
     item["ticket_url"] = ""
     item["verified_schedule_url"] = next(iter(verified.values()))
