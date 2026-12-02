@@ -460,7 +460,7 @@ def parse_seattle_public_theater_page(soup, source):
                     section_text.append(value)
         card_text = clean(" ".join(section_text))
         # Movie-night screenings and unrelated SPT presentations are not theatre productions.
-        if re.search(r"\bmovie night\b|\bfilm screening\b", card_text, re.I):
+        if re.search(r"\bmovie night\b|\bfilm screening\b|\bfilmmaker\b|\bfilm\b", card_text, re.I):
             continue
         ticket_url = ticket_urls[0] if ticket_urls else ""
         if not ticket_url:
