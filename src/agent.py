@@ -565,7 +565,6 @@ def parse_taproot_theatre_page(soup, source):
             "venue": "Taproot Theatre", "producer": "Taproot Theatre",
             "description": item["description"][:MAX_DESCRIPTION_CHARS],
             "url": page_url, "event_url": page_url, "producer_url": page_url,
-            "ticket_url": f"https://ci.ovationtix.com/{client_id}/",
             "source": source["name"], "producer_type": "producer",
             "source_priority": source.get("priority", 1)})
         print("TAPROOT FIRST-PARTY:", title, "| dates:", ", ".join(dates))
