@@ -14,6 +14,26 @@
       "parser": "village_theatre"
     },
     {
+      "name": "Seattle Public Theater Current Season",
+      "url": "https://www.seattlepublictheater.org/current-season",
+      "type": "html",
+      "enabled": true,
+      "priority": 1,
+      "producer": "Seattle Public Theater",
+      "producer_type": "producer",
+      "parser": "seattle_public_theater"
+    },
+    {
+      "name": "Taproot Theatre Performances",
+      "url": "https://taproottheatre.org/performances/",
+      "type": "html",
+      "enabled": true,
+      "priority": 1,
+      "producer": "Taproot Theatre",
+      "producer_type": "producer",
+      "parser": "taproot_theatre"
+    },
+    {
       "name": "Theatre Puget Sound Community Events Calendar",
       "url": "https://theatrepugetsound.org/community-events-calendar/",
       "type": "html",
