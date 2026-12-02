@@ -435,119 +435,140 @@ def latest_explicit_run_end(value):
     return max(values).isoformat() if values else None
 
 def parse_seattle_public_theater_page(soup, source):
-    """Discover SPT productions and dates from its linked Arts People ticket pages."""
+    """Discover SPT productions by heading sections and Arts People performance calendars."""
     results, seen = [], set()
-    for heading in soup.select("h1, h2, h3"):
+    title_headings = soup.select("h1, h2, h3")
+    for heading in title_headings:
         title = clean(heading.get_text(" ", strip=True))
-        if not title or title.casefold() in {"the flight", "current season", "looking for tickets"}:
+        if not title or title.casefold() in {
+            "the flight", "current season", "looking for tickets",
+            "support seattle public theater"
+        }:
             continue
-        card = None
-        for parent in heading.parents:
-            if getattr(parent, "name", "") in ("body", "html"):
+        section_text, ticket_urls = [], []
+        for node in heading.find_all_next():
+            if getattr(node, "name", None) in ("h1", "h2", "h3"):
                 break
-            text_value = clean(parent.get_text(" ", strip=True))
-            if len(text_value) <= 1800 and re.search(r"\b20\d{2}\b", text_value):
-                card = parent
-                break
-        if not card:
+            if getattr(node, "name", None) == "a":
+                href = urljoin(source["url"], node.get("href", ""))
+                parsed = urlparse(href)
+                if parsed.netloc.casefold() == "app.arts-people.com" and "show=" in parsed.query:
+                    ticket_urls.append(href)
+            if not getattr(node, "name", None):
+                value = clean(str(node))
+                if value:
+                    section_text.append(value)
+        card_text = clean(" ".join(section_text))
+        # Movie-night screenings and unrelated SPT presentations are not theatre productions.
+        if re.search(r"\bmovie night\b|\bfilm screening\b", card_text, re.I):
             continue
-        ticket_url = next((urljoin(source["url"], a.get("href", "")) for a in card.select("a[href]")
-                           if "app.arts-people.com" in urlparse(urljoin(source["url"], a.get("href", ""))).netloc.casefold()
-                           and "show=" in a.get("href", "")), "")
-        if not ticket_url or (title.casefold(), ticket_url) in seen:
+        ticket_url = ticket_urls[0] if ticket_urls else ""
+        if not ticket_url:
+            print("SPT DISCOVERY WITHOUT TICKET LINK:", title, "|", card_text[:180])
             continue
-        seen.add((title.casefold(), ticket_url))
+        key = (title.casefold(), ticket_url)
+        if key in seen:
+            continue
+        seen.add(key)
         dates = parse_first_party_performance_dates(ticket_url, title)
-        card_text = clean(card.get_text(" ", strip=True))
         run_start, run_end = parse_village_run_dates(card_text)
         run_end = latest_explicit_run_end(card_text) or run_end
-        if title.casefold() == "before xmas":
-            title = "The Flight Before Xmas"
+        canonical_title = "The Flight Before Xmas" if title.casefold() == "before xmas" else title
         results.append({
-            "title": title, "start_date": dates[0] if dates else None,
+            "title": canonical_title, "start_date": dates[0] if dates else None,
             "end_date": dates[-1] if dates else None, "performance_dates": dates,
             "run_start_date": run_start, "run_end_date": run_end,
             "venue": "Seattle Public Theater", "producer": "Seattle Public Theater",
-            "description": clean(card.get_text(" ", strip=True))[:MAX_DESCRIPTION_CHARS],
+            "description": card_text[:MAX_DESCRIPTION_CHARS],
             "url": source["url"], "event_url": source["url"], "producer_url": source["url"],
             "ticket_url": ticket_url, "source": source["name"],
             "producer_type": "producer", "source_priority": source.get("priority", 1)})
-        print("SPT FIRST-PARTY:", title, "| ticket dates:", ", ".join(dates) or "(not parsed)")
+        print("SPT FIRST-PARTY:", canonical_title, "| ticket dates:", ", ".join(dates) or "(not parsed)")
     return results
 
 
 def parse_taproot_theatre_page(soup, source):
-    """Discover Taproot productions from its official performances index."""
-    results, seen = [], set()
-    for heading in soup.select("h2, h3, h4"):
-        title = clean(heading.get_text(" ", strip=True))
-        if not title or title.casefold() in {"performances", "explore our theatres", "ways to attend"}:
+    """Use Taproot's official page for show metadata and OvationTix public API for exact dates."""
+    client_id = "37019"
+    api_url = f"https://api.ovationtix.com/public/events/client({client_id})"
+    try:
+        api_response = requests.get(
+            api_url, headers={**HEADERS, "clientId": client_id}, timeout=20)
+        api_response.raise_for_status()
+        payload = api_response.json()
+    except Exception as exc:
+        print("TAPROOT OVATION API WARNING:", str(exc)[:200])
+        return []
+
+    performances = payload.get("performances", []) if isinstance(payload, dict) else []
+    api_errors = payload.get("errors", []) if isinstance(payload, dict) else []
+    print("TAPROOT OVATION API:", api_response.status_code,
+          "| client:", payload.get("clientName", ""),
+          "| performances:", len(performances),
+          "| errors:", clean(api_errors)[:180] if api_errors else "none")
+
+    grouped = {}
+    today = datetime.now(TZ).date()
+    for performance in performances:
+        if not isinstance(performance, dict):
             continue
-        card = None
-        for parent in heading.parents:
-            if getattr(parent, "name", "") in ("body", "html"):
-                break
-            text_value = clean(parent.get_text(" ", strip=True))
-            if len(text_value) <= 1400 and re.search(r"\b20\d{2}\b", text_value) and re.search(r"\b(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)", text_value, re.I):
-                card = parent
-                break
-        if not card:
+        if str(performance.get("displayCode", "T")).upper() in {"I", "C"}:
             continue
-        words = set(re.findall(r"[a-z0-9]+", title.casefold())) - {"the", "a", "of", "and"}
-        page_url = ""
-        for anchor in card.select("a[href]"):
-            href = urljoin(source["url"], anchor.get("href", ""))
-            label_words = set(re.findall(r"[a-z0-9]+", clean(anchor.get_text(" ", strip=True)).casefold()))
-            if urlparse(href).netloc.casefold().endswith("taproottheatre.org") and words and len(words & label_words) >= min(2, len(words)):
-                page_url = href
-                break
-        if not page_url:
-            # Taproot's performance index lists titles without linking the show cards.
-            # Resolve each title through its own WordPress search endpoint.
-            try:
-                api = requests.get(
-                    urljoin(source["url"], "/wp-json/wp/v2/search"),
-                    params={"search": title, "per_page": 10},
-                    headers=HEADERS, timeout=12)
-                api.raise_for_status()
-                for result in api.json():
-                    candidate = result.get("url", "")
-                    candidate_words = set(re.findall(r"[a-z0-9]+", clean(result.get("title", "")).casefold()))
-                    if (candidate.startswith("https://taproottheatre.org/")
-                            and words and len(words & candidate_words) >= min(2, len(words))):
-                        page_url = candidate
-                        break
-            except Exception as exc:
-                print("TAPROOT WORDPRESS SEARCH WARNING:", title, str(exc)[:140])
-        if not page_url or (title.casefold(), page_url.rstrip("/")) in seen:
-            continue
-        seen.add((title.casefold(), page_url.rstrip("/")))
-        ticket_url = ""
-        show_description = ""
+        raw_date = performance.get("performanceDate") or ""
         try:
-            response = requests.get(page_url, headers=HEADERS, timeout=15)
-            response.raise_for_status()
-            show_soup = BeautifulSoup(response.text, "html.parser")
-            show_description = clean(show_soup.get_text(" ", strip=True))[:MAX_DESCRIPTION_CHARS]
-            for anchor in show_soup.select("a[href]"):
-                href = urljoin(response.url, anchor.get("href", ""))
-                if "ci.ovationtix.com" in urlparse(href).netloc.casefold() and "/production/" in href:
-                    ticket_url = href
+            show_date = datetime.strptime(raw_date, "%m/%d/%Y").date()
+        except (TypeError, ValueError):
+            try:
+                show_date = datetime.fromtimestamp(
+                    int(performance.get("performanceStart")) / 1000, TZ).date()
+            except (TypeError, ValueError, OSError):
+                continue
+        if show_date < today:
+            continue
+        title = clean(performance.get("productionName", ""))
+        if not title:
+            continue
+        item = grouped.setdefault(title, {
+            "dates": set(), "times": [], "description": clean(performance.get("productionDescription", "")),
+            "production_id": performance.get("productionId")})
+        item["dates"].add(show_date.isoformat())
+        show_time = clean(performance.get("performanceTime", ""))
+        if show_time:
+            item["times"].append(f"{show_date.isoformat()} {show_time}")
+
+    results = []
+    for title, item in sorted(grouped.items()):
+        dates = sorted(item["dates"])
+        # Resolve the production's official Taproot page; fall back to the official performances index.
+        page_url = source["url"]
+        try:
+            api = requests.get(
+                urljoin(source["url"], "/wp-json/wp/v2/search"),
+                params={"search": title, "per_page": 10},
+                headers=HEADERS, timeout=12)
+            api.raise_for_status()
+            title_words = set(re.findall(r"[a-z0-9]+", title.casefold())) - {"the", "a", "of", "and"}
+            for result in api.json():
+                candidate = result.get("url", "")
+                candidate_title = clean(result.get("title", ""))
+                candidate_words = set(re.findall(r"[a-z0-9]+", candidate_title.casefold()))
+                if (candidate.startswith("https://taproottheatre.org/")
+                        and title_words
+                        and len(title_words & candidate_words) >= min(2, len(title_words))):
+                    page_url = candidate
                     break
         except Exception as exc:
-            print("TAPROOT SHOW PAGE WARNING:", title, page_url, str(exc)[:160])
-        dates = parse_first_party_performance_dates(ticket_url, title)
-        run_start, run_end = parse_village_run_dates(clean(card.get_text(" ", strip=True)))
+            print("TAPROOT WORDPRESS SEARCH WARNING:", title, str(exc)[:140])
         results.append({
-            "title": title, "start_date": dates[0] if dates else None,
-            "end_date": dates[-1] if dates else None, "performance_dates": dates,
-            "run_start_date": run_start, "run_end_date": run_end,
+            "title": title, "start_date": dates[0], "end_date": dates[-1],
+            "performance_dates": dates, "run_start_date": dates[0], "run_end_date": dates[-1],
             "venue": "Taproot Theatre", "producer": "Taproot Theatre",
-            "description": show_description or clean(card.get_text(" ", strip=True))[:MAX_DESCRIPTION_CHARS],
+            "description": item["description"][:MAX_DESCRIPTION_CHARS],
             "url": page_url, "event_url": page_url, "producer_url": page_url,
-            "ticket_url": ticket_url, "source": source["name"],
-            "producer_type": "producer", "source_priority": source.get("priority", 1)})
-        print("TAPROOT FIRST-PARTY:", title, "| ticket dates:", ", ".join(dates) or "(not parsed)")
+            "ticket_url": f"https://ci.ovationtix.com/{client_id}/",
+            "source": source["name"], "producer_type": "producer",
+            "source_priority": source.get("priority", 1)})
+        print("TAPROOT FIRST-PARTY:", title, "| dates:", ", ".join(dates))
     return results
 
 def extract(source):
