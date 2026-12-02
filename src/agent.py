@@ -411,6 +411,29 @@ def parse_first_party_performance_dates(ticket_url, title):
         return []
 
 
+
+def latest_explicit_run_end(value):
+    """Return the latest end date from explicit month/day run labels on a listing."""
+    text_value = clean(value).replace("–", "-").replace("—", "-")
+    months = r"(?:JAN(?:UARY)?|FEB(?:RUARY)?|MAR(?:CH)?|APR(?:IL)?|MAY|JUN(?:E)?|JUL(?:Y)?|AUG(?:UST)?|SEP(?:TEMBER)?|OCT(?:OBER)?|NOV(?:EMBER)?|DEC(?:EMBER)?)"
+    pattern = re.compile(
+        rf"\b(?P<month>{months})\s+(?P<day>\d{{1,2}})\s*-\s*"
+        rf"(?:(?P<month2>{months})\s+)?(?P<day2>\d{{1,2}})(?:,\s*(?P<year>20\d{{2}}))?",
+        re.IGNORECASE)
+    values = []
+    current_year = datetime.now(TZ).year
+    for match in pattern.finditer(text_value):
+        month = match.group("month2") or match.group("month")
+        year = int(match.group("year")) if match.group("year") else current_year
+        try:
+            values.append(date(year, {
+                "JAN":1,"FEB":2,"MAR":3,"APR":4,"MAY":5,"JUN":6,
+                "JUL":7,"AUG":8,"SEP":9,"OCT":10,"NOV":11,"DEC":12
+            }[month[:3].upper()], int(match.group("day2"))))
+        except ValueError:
+            continue
+    return max(values).isoformat() if values else None
+
 def parse_seattle_public_theater_page(soup, source):
     """Discover SPT productions and dates from its linked Arts People ticket pages."""
     results, seen = [], set()
@@ -435,7 +458,11 @@ def parse_seattle_public_theater_page(soup, source):
             continue
         seen.add((title.casefold(), ticket_url))
         dates = parse_first_party_performance_dates(ticket_url, title)
-        run_start, run_end = parse_village_run_dates(clean(card.get_text(" ", strip=True)))
+        card_text = clean(card.get_text(" ", strip=True))
+        run_start, run_end = parse_village_run_dates(card_text)
+        run_end = latest_explicit_run_end(card_text) or run_end
+        if title.casefold() == "before xmas":
+            title = "The Flight Before Xmas"
         results.append({
             "title": title, "start_date": dates[0] if dates else None,
             "end_date": dates[-1] if dates else None, "performance_dates": dates,
