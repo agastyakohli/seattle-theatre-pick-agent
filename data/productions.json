@@ -3038,14 +3038,14 @@
       "2026-12-31",
       "2027-01-02"
     ],
-    "venue": "",
-    "producer": "",
-    "description": "",
-    "url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2027-01-02/",
+    "venue": "Center Theatre at Seattle Center Armory",
+    "producer": "Theatre Puget Sound",
+    "description": "by Christopher Kidder-Mostrom & Sasha WarrenÂ Translated by Chris Lipscombe Directed by Rowan Gallagher",
+    "url": "https://latitudetheatre.org/a-klingon-christmas-carol----december-2026january-2027.html",
     "source_priority": 1,
     "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2027-01-02/",
-    "producer_url": "",
-    "ticket_url": "",
+    "producer_url": "https://latitudetheatre.org/a-klingon-christmas-carol----december-2026january-2027.html",
+    "ticket_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-04/",
     "id": "a5188315d3d80b5c",
     "performance_occurrences": [
       {
@@ -3084,7 +3084,7 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false,
+    "featured": true,
     "producer_type": "aggregator"
   },
   {
@@ -10570,6 +10570,139 @@
     "run_end_source": "NWTheatre 2026 Shows directory"
   },
   {
+    "title": "A Christmas Carol",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-27",
+    "performance_dates": [
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-09",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-26",
+      "2026-12-27"
+    ],
+    "venue": "",
+    "producer": "",
+    "description": "",
+    "url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-27/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-27/",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "22d854a1b1ff6e72",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-02",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-02/"
+      },
+      {
+        "date": "2026-12-03",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-03/"
+      },
+      {
+        "date": "2026-12-04",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-04/"
+      },
+      {
+        "date": "2026-12-05",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-05/1/"
+      },
+      {
+        "date": "2026-12-06",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-06/1/"
+      },
+      {
+        "date": "2026-12-09",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-09/"
+      },
+      {
+        "date": "2026-12-11",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-11/"
+      },
+      {
+        "date": "2026-12-12",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-12/1/"
+      },
+      {
+        "date": "2026-12-13",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-13/1/"
+      },
+      {
+        "date": "2026-12-15",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-15/"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-16/"
+      },
+      {
+        "date": "2026-12-17",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-17/"
+      },
+      {
+        "date": "2026-12-18",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-18/"
+      },
+      {
+        "date": "2026-12-19",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-19/1/"
+      },
+      {
+        "date": "2026-12-20",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-20/1/"
+      },
+      {
+        "date": "2026-12-22",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-22/1/"
+      },
+      {
+        "date": "2026-12-22",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-22/2/"
+      },
+      {
+        "date": "2026-12-23",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-23/1/"
+      },
+      {
+        "date": "2026-12-23",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-23/2/"
+      },
+      {
+        "date": "2026-12-24",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-24/1/"
+      },
+      {
+        "date": "2026-12-26",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-26/1/"
+      },
+      {
+        "date": "2026-12-27",
+        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-27/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false,
+    "run_end_date": "2026-12-27",
+    "run_end_source": "NWTheatre 2026 Shows directory"
+  },
+  {
     "title": "Madame Kate’s Holiday Treats (Nicely Naughty)",
     "start_date": "2026-12-10",
     "end_date": "2027-01-03",
@@ -11798,138 +11931,5 @@
       "Theatre Puget Sound Community Events Calendar"
     ],
     "featured": false
-  },
-  {
-    "title": "A Christmas Carol",
-    "start_date": "2026-12-02",
-    "end_date": "2026-12-27",
-    "performance_dates": [
-      "2026-12-02",
-      "2026-12-03",
-      "2026-12-04",
-      "2026-12-05",
-      "2026-12-06",
-      "2026-12-09",
-      "2026-12-11",
-      "2026-12-12",
-      "2026-12-13",
-      "2026-12-15",
-      "2026-12-16",
-      "2026-12-17",
-      "2026-12-18",
-      "2026-12-19",
-      "2026-12-20",
-      "2026-12-22",
-      "2026-12-23",
-      "2026-12-24",
-      "2026-12-26",
-      "2026-12-27"
-    ],
-    "venue": "",
-    "producer": "",
-    "description": "",
-    "url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-27/",
-    "source_priority": 1,
-    "producer_type": "aggregator",
-    "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-27/",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "22d854a1b1ff6e72",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-02",
-        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-02/"
-      },
-      {
-        "date": "2026-12-03",
-        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-03/"
-      },
-      {
-        "date": "2026-12-04",
-        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-04/"
-      },
-      {
-        "date": "2026-12-05",
-        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-05/1/"
-      },
-      {
-        "date": "2026-12-06",
-        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-06/1/"
-      },
-      {
-        "date": "2026-12-09",
-        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-09/"
-      },
-      {
-        "date": "2026-12-11",
-        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-11/"
-      },
-      {
-        "date": "2026-12-12",
-        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-12/1/"
-      },
-      {
-        "date": "2026-12-13",
-        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-13/1/"
-      },
-      {
-        "date": "2026-12-15",
-        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-15/"
-      },
-      {
-        "date": "2026-12-16",
-        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-16/"
-      },
-      {
-        "date": "2026-12-17",
-        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-17/"
-      },
-      {
-        "date": "2026-12-18",
-        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-18/"
-      },
-      {
-        "date": "2026-12-19",
-        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-19/1/"
-      },
-      {
-        "date": "2026-12-20",
-        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-20/1/"
-      },
-      {
-        "date": "2026-12-22",
-        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-22/1/"
-      },
-      {
-        "date": "2026-12-22",
-        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-22/2/"
-      },
-      {
-        "date": "2026-12-23",
-        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-23/1/"
-      },
-      {
-        "date": "2026-12-23",
-        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-23/2/"
-      },
-      {
-        "date": "2026-12-24",
-        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-24/1/"
-      },
-      {
-        "date": "2026-12-26",
-        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-26/1/"
-      },
-      {
-        "date": "2026-12-27",
-        "event_url": "https://theatrepugetsound.org/event/a-christmas-carol/2026-12-27/"
-      }
-    ],
-    "sources": [
-      "Theatre Puget Sound Community Events Calendar"
-    ],
-    "featured": false,
-    "run_end_date": "2026-12-27",
-    "run_end_source": "NWTheatre 2026 Shows directory"
   }
 ]
