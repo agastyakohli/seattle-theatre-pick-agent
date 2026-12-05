@@ -564,6 +564,47 @@ def parse_taproot_theatre_page(soup, source):
                 month_cursor.year + (1 if month_cursor.month == 12 else 0),
                 1 if month_cursor.month == 12 else month_cursor.month + 1, 1)
 
+    # Last-resort first-party discovery: obtain each production ID from
+    # its own Taproot page's Buy Tickets link, then query the documented
+    # production-scoped Events endpoint. Some clients deny the account-wide feed.
+    if not performances:
+        show_pages = {}
+        for anchor in soup.select("a[href]"):
+            href = urljoin(source["url"], anchor.get("href", ""))
+            parsed = urlparse(href)
+            label = clean(anchor.get_text(" ", strip=True))
+            if (parsed.netloc.casefold().removeprefix("www.") == "taproottheatre.org"
+                    and re.search(r"/20\d{2}/[^/]+/?$", parsed.path)
+                    and label and len(label) > 2):
+                show_pages[href] = label
+        for show_url, label in list(show_pages.items())[:20]:
+            try:
+                show_response = requests.get(show_url, headers=HEADERS, timeout=12)
+                show_response.raise_for_status()
+                show_soup = BeautifulSoup(show_response.text, "html.parser")
+                production_ids = set()
+                for anchor in show_soup.select("a[href]"):
+                    href = urljoin(show_url, anchor.get("href", ""))
+                    match = re.search(r"/production/(\d+)", href)
+                    if match:
+                        production_ids.add(match.group(1))
+                for production_id in production_ids:
+                    endpoint = f"{api_root}/events/client({client_id})/production({production_id})"
+                    scoped = requests.get(endpoint, headers=api_headers, timeout=15)
+                    if scoped.status_code != 200:
+                        print("TAPROOT PRODUCTION API:", label, "| production:", production_id,
+                              "| HTTP:", scoped.status_code)
+                        continue
+                    scoped_payload = scoped.json()
+                    scoped_items = scoped_payload.get("performances", []) if isinstance(scoped_payload, dict) else []
+                    for performance in scoped_items:
+                        if isinstance(performance, dict):
+                            performance = dict(performance)
+                            performance.setdefault("productionName", label)
+                            performances.append(performance)
+            except Exception as exc:
+                print("TAPROOT SHOW-PAGE FALLBACK WARNING:", label, str(exc)[:150])
+
     print("TAPROOT OVATION API:",
           "| client:", client_id,
           "| performances:", len(performances),
