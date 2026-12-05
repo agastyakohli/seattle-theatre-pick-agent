@@ -3025,69 +3025,6 @@
     "producer_type": "aggregator"
   },
   {
-    "title": "A Klingon Christmas Carol",
-    "start_date": "2026-12-04",
-    "end_date": "2027-01-02",
-    "performance_dates": [
-      "2026-12-04",
-      "2026-12-06",
-      "2026-12-20",
-      "2026-12-21",
-      "2026-12-24",
-      "2026-12-27",
-      "2026-12-31",
-      "2027-01-02"
-    ],
-    "venue": "Center Theatre at Seattle Center Armory",
-    "producer": "Theatre Puget Sound",
-    "description": "by Christopher Kidder-Mostrom & Sasha WarrenÂ Translated by Chris Lipscombe Directed by Rowan Gallagher",
-    "url": "https://latitudetheatre.org/a-klingon-christmas-carol----december-2026january-2027.html",
-    "source_priority": 1,
-    "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2027-01-02/",
-    "producer_url": "https://latitudetheatre.org/a-klingon-christmas-carol----december-2026january-2027.html",
-    "ticket_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-04/",
-    "id": "a5188315d3d80b5c",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-04",
-        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-04/"
-      },
-      {
-        "date": "2026-12-06",
-        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-06/"
-      },
-      {
-        "date": "2026-12-20",
-        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-20/"
-      },
-      {
-        "date": "2026-12-21",
-        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-21/"
-      },
-      {
-        "date": "2026-12-24",
-        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-24/"
-      },
-      {
-        "date": "2026-12-27",
-        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-27/"
-      },
-      {
-        "date": "2026-12-31",
-        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-31/"
-      },
-      {
-        "date": "2027-01-02",
-        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2027-01-02/"
-      }
-    ],
-    "sources": [
-      "Theatre Puget Sound Community Events Calendar"
-    ],
-    "featured": true,
-    "producer_type": "aggregator"
-  },
-  {
     "title": "The Dina Martina Christmas Show",
     "start_date": "2026-12-05",
     "end_date": "2026-12-24",
@@ -7660,15 +7597,9 @@
   },
   {
     "title": "Village Theatre Presents Dragapella: Oy Vey in a Manger",
-    "start_date": "2026-12-16",
-    "end_date": "2026-12-20",
-    "performance_dates": [
-      "2026-12-16",
-      "2026-12-17",
-      "2026-12-18",
-      "2026-12-19",
-      "2026-12-20"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "Village Theatre",
     "producer": "Village Theatre",
     "description": "It’s the most fabulous show in town! America’s Favorite Beautyshop Quartet,Dragapella! make their long-awaited Everett debut with this irreverent holiday smash. Four performers in glorious drag — and even more glorious four-part harmony — skewer the season with three decades’ worth of bawdy, brilliant wit. Naughty, never nice, and not-to-be-missed. (Recommended for adults.) Audience Note: Dragapella shows contain very adult language and themes, political commentary, and plenty of...",
@@ -7681,28 +7612,7 @@
     "producer_url": "https://villagetheatre.org/vtpresents",
     "ticket_url": "",
     "id": "f765634c93710039",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-16",
-        "event_url": "https://villagetheatre.org/vtpresents"
-      },
-      {
-        "date": "2026-12-17",
-        "event_url": "https://villagetheatre.org/vtpresents"
-      },
-      {
-        "date": "2026-12-18",
-        "event_url": "https://villagetheatre.org/vtpresents"
-      },
-      {
-        "date": "2026-12-19",
-        "event_url": "https://villagetheatre.org/vtpresents"
-      },
-      {
-        "date": "2026-12-20",
-        "event_url": "https://villagetheatre.org/vtpresents"
-      }
-    ],
+    "performance_occurrences": [],
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -7791,7 +7701,7 @@
       "2027-06-06"
     ],
     "run_start_date": "2027-03-23",
-    "run_end_date": "2026-03-08",
+    "run_end_date": "2027-06-06",
     "venue": "",
     "producer": "Village Theatre",
     "description": "",
@@ -9888,7 +9798,7 @@
     "run_end_date": null,
     "venue": "Seattle Public Theater",
     "producer": "Seattle Public Theater",
-    "description": "",
+    "description": "Current Season at Seattle Public Theater!",
     "url": "https://www.seattlepublictheater.org/current-season",
     "event_url": "https://www.seattlepublictheater.org/current-season",
     "producer_url": "https://www.seattlepublictheater.org/current-season",
@@ -9957,7 +9867,7 @@
     "sources": [
       "Seattle Public Theater Current Season"
     ],
-    "featured": false
+    "featured": true
   },
   {
     "title": "It's a Wonderful Life",
@@ -11217,9 +11127,7 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false,
-    "run_end_date": "2026-10-11",
-    "run_end_source": "NWTheatre 2026 Shows directory"
+    "featured": false
   },
   {
     "title": "Nanay",
@@ -11317,9 +11225,7 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false,
-    "run_end_date": "2026-11-14",
-    "run_end_source": "NWTheatre 2026 Shows directory"
+    "featured": false
   },
   {
     "title": "A Klingon Christmas Carol",
@@ -11605,9 +11511,7 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false,
-    "run_end_date": "2026-12-27",
-    "run_end_source": "NWTheatre 2026 Shows directory"
+    "featured": false
   },
   {
     "title": "THE DUMB WAITER by Harold Pinter",
@@ -11929,6 +11833,230 @@
     ],
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "A Klingon Christmas Carol",
+    "start_date": "2026-12-04",
+    "end_date": "2027-01-02",
+    "performance_dates": [
+      "2026-12-04",
+      "2026-12-06",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-24",
+      "2026-12-27",
+      "2026-12-31",
+      "2027-01-02"
+    ],
+    "venue": "",
+    "producer": "",
+    "description": "",
+    "url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2027-01-02/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2027-01-02/",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "a5188315d3d80b5c",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-04",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-04/"
+      },
+      {
+        "date": "2026-12-06",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-06/"
+      },
+      {
+        "date": "2026-12-20",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-20/"
+      },
+      {
+        "date": "2026-12-21",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-21/"
+      },
+      {
+        "date": "2026-12-24",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-24/"
+      },
+      {
+        "date": "2026-12-27",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-27/"
+      },
+      {
+        "date": "2026-12-31",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2026-12-31/"
+      },
+      {
+        "date": "2027-01-02",
+        "event_url": "https://theatrepugetsound.org/event/a-klingon-christmas-carol-2/2027-01-02/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Shrek The Musical",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Bainbridge Performing Arts, Theater",
+    "producer": "Bainbridge Performing Arts, Theater",
+    "description": "Shrek The Musical at Bainbridge Performing Arts, Theater",
+    "url": "https://www.broadwayworld.com/seattle/regional/Shrek-The-Musical-4386912",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/Shrek-The-Musical-4386912",
+    "run_start_date": "2026-11-27",
+    "run_end_date": "2026-12-20",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "f86189289ca90576",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Annie",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Spokane Childrens Theatre",
+    "producer": "Spokane Childrens Theatre",
+    "description": "Annie at Spokane Childrens Theatre",
+    "url": "https://www.broadwayworld.com/seattle/regional/Annie-4386913",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/Annie-4386913",
+    "run_start_date": "2026-11-27",
+    "run_end_date": "2026-12-20",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "0d0acb1f524bfbf0",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Shrek The Musical",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Anacortes Community Theatre",
+    "producer": "Anacortes Community Theatre",
+    "description": "Shrek The Musical at Anacortes Community Theatre",
+    "url": "https://www.broadwayworld.com/seattle/regional/Shrek-The-Musical-4386915",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/Shrek-The-Musical-4386915",
+    "run_start_date": "2026-11-20",
+    "run_end_date": "2026-12-19",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "6fe00f2ddaaa231a",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Fa la la la la, ha ha ha ha: A Holiday Musical Extravaganza!",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Unexpected Productions Improv",
+    "producer": "Unexpected Productions Improv",
+    "description": "This holiday comedy show begins with a festive sing-along and ends with a movie musical based on your suggestions. Saturdays in December Sarah Hanchar, Christine Riippi, and Guy Nelson, members of the Unexpected Productions ensemble, are joining forces to celebrate the most beloved aspect of the holiday season: Hallmark's feel-good holiday movie musicals! This festive event will commence with a sing-along and culminate in a holiday movie musical tailored to your suggestions. Bring the whole...",
+    "url": "https://www.broadwayworld.com/seattle/regional/Fa-la-la-la-laha-ha-ha-haA-Holiday-Musical-Extravaganza--4400342",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/Fa-la-la-la-laha-ha-ha-haA-Holiday-Musical-Extravaganza--4400342",
+    "run_start_date": "2026-11-28",
+    "run_end_date": "2026-12-19",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "2ca7f99782bb3203",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Groundhog Day",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Bellingham Theatre Guild",
+    "producer": "Bellingham Theatre Guild",
+    "description": "Groundhog Day at Bellingham Theatre Guild",
+    "url": "https://www.broadwayworld.com/seattle/regional/Groundhog-Day-4386914",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/Groundhog-Day-4386914",
+    "run_start_date": "2026-11-24",
+    "run_end_date": "2026-12-13",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "28cb046113d8f6a2",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The 25th Annual Putnam County Spelling Bee",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Plu Studio Theatre",
+    "producer": "Plu Studio Theatre",
+    "description": "The 25th Annual Putnam County Spelling Bee at Plu Studio Theatre",
+    "url": "https://www.broadwayworld.com/seattle/regional/The-25th-Annual-Putnam-County-Spelling-Bee-4386911",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/The-25th-Annual-Putnam-County-Spelling-Bee-4386911",
+    "run_start_date": "2026-12-10",
+    "run_end_date": "2026-12-12",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "695fb51fcf0bc578",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Shrek The Musical",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Evhs Performing Arts Center",
+    "producer": "Evhs Performing Arts Center",
+    "description": "Shrek The Musical at Evhs Performing Arts Center",
+    "url": "https://www.broadwayworld.com/seattle/regional/Shrek-The-Musical-4391784",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/Shrek-The-Musical-4391784",
+    "run_start_date": "2026-11-27",
+    "run_end_date": "2026-12-06",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "149da273abb492e7",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
     ],
     "featured": false
   }
