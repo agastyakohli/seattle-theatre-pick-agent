@@ -275,8 +275,14 @@ def event_links(event_url, fallback=None, item=None):
         for configured_source in CFG.get("sources", []):
             configured_producer = clean(configured_source.get("producer", "")).casefold()
             configured_host = urlparse(configured_source.get("url", "")).netloc.casefold()
+            original_path = urlparse(event_url).path.rstrip("/").casefold()
+            generic_paths = {
+                "", "/", "/current-season", "/performances", "/calendar",
+                "/shows", "/productions", "/events", "/season", "/whatson",
+            }
             if (item_producer and configured_producer == item_producer
-                    and configured_host == original_host):
+                    and configured_host == original_host
+                    and original_path not in generic_paths):
                 producer_url = event_url
                 break
     except Exception as exc:
