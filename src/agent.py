@@ -166,7 +166,10 @@ def event_links(event_url, fallback=None, item=None):
     """Enrich the selected calendar pick; prefer producer page, ticketing page, then calendar listing."""
     fallback = fallback or event_url
     producer_url = ""
-    ticket_url = ""
+    # Preserve a production-specific ticket destination discovered by a parser.
+    ticket_url = clean(item.get("ticket_url")) if item is not None else ""
+    if ticket_url and not urlparse(ticket_url).netloc:
+        ticket_url = ""
     try:
         response = requests.get(event_url, headers=HEADERS, timeout=15)
         response.raise_for_status()
@@ -212,7 +215,13 @@ def event_links(event_url, fallback=None, item=None):
                         organizer_url = urljoin(event_url, org["url"])
                         organizer_host = urlparse(organizer_url).netloc.casefold()
                         # Ticketing-platform organizer profiles are not producer websites.
-                        if not is_ticketing_host(organizer_host):
+                        organizer_path = urlparse(organizer_url).path.rstrip("/").casefold()
+                        generic_paths = {
+                            "", "/", "/current-season", "/performances", "/calendar",
+                            "/shows", "/productions", "/events", "/season", "/whatson",
+                        }
+                        if (not is_ticketing_host(organizer_host)
+                                and organizer_path not in generic_paths):
                             producer_url = organizer_url
                 if item is not None and not event_is_ticketing and obj.get("description") and any("Event" in t for t in (obj.get("@type", []) if isinstance(obj.get("@type"), list) else [obj.get("@type", "")])):
                     page_description = clean(obj.get("description"))
@@ -480,7 +489,8 @@ def parse_seattle_public_theater_page(soup, source):
             "run_start_date": run_start, "run_end_date": run_end,
             "venue": "Seattle Public Theater", "producer": "Seattle Public Theater",
             "description": card_text[:MAX_DESCRIPTION_CHARS],
-            "url": source["url"], "event_url": source["url"], "producer_url": source["url"],
+            # The season index is not a show-specific producer page.
+            "url": ticket_url, "event_url": source["url"], "producer_url": "",
             "ticket_url": ticket_url, "source": source["name"],
             "producer_type": "producer", "source_priority": source.get("priority", 1)})
         print("SPT FIRST-PARTY:", canonical_title, "| ticket dates:", ", ".join(dates) or "(not parsed)")
@@ -488,48 +498,101 @@ def parse_seattle_public_theater_page(soup, source):
 
 
 def parse_taproot_theatre_page(soup, source):
-    """Use Taproot's official page for show metadata and OvationTix public API for exact dates."""
+    """Use Taproot's OvationTix events API, with its public calendar API as fallback."""
     client_id = "37019"
-    api_url = f"https://api.ovationtix.com/public/events/client({client_id})"
+    api_root = "https://api.ovationtix.com/public"
+    api_headers = {**HEADERS, "clientId": client_id}
+    today = datetime.now(TZ).date()
+    performances = []
+    api_errors = []
+
+    events_url = f"{api_root}/events/client({client_id})"
     try:
-        api_response = requests.get(
-            api_url, headers={**HEADERS, "clientId": client_id}, timeout=20)
-        api_response.raise_for_status()
-        payload = api_response.json()
+        response = requests.get(events_url, headers=api_headers, timeout=20)
+        if response.status_code == 200:
+            payload = response.json()
+            performances = payload.get("performances", []) if isinstance(payload, dict) else []
+            api_errors = payload.get("errors", []) if isinstance(payload, dict) else []
+        else:
+            api_errors.append(f"events endpoint HTTP {response.status_code}")
+            print("TAPROOT OVATION EVENTS ENDPOINT:", response.status_code)
     except Exception as exc:
-        print("TAPROOT OVATION API WARNING:", str(exc)[:200])
+        api_errors.append(str(exc)[:160])
+        print("TAPROOT OVATION EVENTS WARNING:", str(exc)[:180])
+
+    # The documented calendar endpoint returns performances grouped by date.
+    # Query each month in the current 400-day inventory horizon as a fallback.
+    calendar_months_checked = 0
+    if not performances:
+        calendar_url = f"{api_root}/calendar/client({client_id})"
+        month_cursor = date(today.year, today.month, 1)
+        for _ in range(14):
+            try:
+                calendar_response = requests.get(
+                    calendar_url, params={"month": month_cursor.month, "year": month_cursor.year},
+                    headers=api_headers, timeout=15)
+                calendar_months_checked += 1
+                if calendar_response.status_code == 200:
+                    calendar_payload = calendar_response.json()
+                    by_date = calendar_payload.get("performancesByDateDisplay", {})
+                    if isinstance(by_date, dict):
+                        for date_key, day_items in by_date.items():
+                            if not isinstance(day_items, list):
+                                continue
+                            for performance in day_items:
+                                if isinstance(performance, dict):
+                                    performance = dict(performance)
+                                    performance["_calendarDate"] = date_key
+                                    performances.append(performance)
+                    if calendar_payload.get("errors"):
+                        api_errors.extend(calendar_payload.get("errors") or [])
+                else:
+                    print("TAPROOT OVATION CALENDAR ENDPOINT:", calendar_response.status_code,
+                          "| month:", month_cursor.strftime("%Y-%m"))
+                    if calendar_response.status_code in (401, 403, 404):
+                        break
+            except Exception as exc:
+                print("TAPROOT OVATION CALENDAR WARNING:", month_cursor.strftime("%Y-%m"),
+                      str(exc)[:150])
+            month_cursor = date(
+                month_cursor.year + (1 if month_cursor.month == 12 else 0),
+                1 if month_cursor.month == 12 else month_cursor.month + 1, 1)
+
+    print("TAPROOT OVATION API:",
+          "| client:", client_id,
+          "| performances:", len(performances),
+          "| calendar months checked:", calendar_months_checked,
+          "| errors:", clean(api_errors)[:220] if api_errors else "none")
+    if not performances:
+        print("TAPROOT FIRST-PARTY: no individual performance dates returned by either public endpoint")
         return []
 
-    performances = payload.get("performances", []) if isinstance(payload, dict) else []
-    api_errors = payload.get("errors", []) if isinstance(payload, dict) else []
-    print("TAPROOT OVATION API:", api_response.status_code,
-          "| client:", payload.get("clientName", ""),
-          "| performances:", len(performances),
-          "| errors:", clean(api_errors)[:180] if api_errors else "none")
-
     grouped = {}
-    today = datetime.now(TZ).date()
     for performance in performances:
         if not isinstance(performance, dict):
             continue
         if str(performance.get("displayCode", "T")).upper() in {"I", "C"}:
             continue
-        raw_date = performance.get("performanceDate") or ""
+        raw_date = performance.get("performanceDate") or performance.get("_calendarDate") or ""
         try:
             show_date = datetime.strptime(raw_date, "%m/%d/%Y").date()
         except (TypeError, ValueError):
             try:
-                show_date = datetime.fromtimestamp(
-                    int(performance.get("performanceStart")) / 1000, TZ).date()
-            except (TypeError, ValueError, OSError):
-                continue
+                show_date = date.fromisoformat(raw_date)
+            except (TypeError, ValueError):
+                try:
+                    show_date = datetime.fromtimestamp(
+                        int(performance.get("performanceStart")) / 1000, TZ).date()
+                except (TypeError, ValueError, OSError):
+                    continue
         if show_date < today:
             continue
         title = clean(performance.get("productionName", ""))
         if not title:
             continue
         item = grouped.setdefault(title, {
-            "dates": set(), "times": [], "description": clean(performance.get("productionDescription", "")),
+            "dates": set(), "times": [],
+            "description": clean(performance.get("productionDescription", "")),
             "production_id": performance.get("productionId")})
         item["dates"].add(show_date.isoformat())
         show_time = clean(performance.get("performanceTime", ""))
@@ -539,7 +602,6 @@ def parse_taproot_theatre_page(soup, source):
     results = []
     for title, item in sorted(grouped.items()):
         dates = sorted(item["dates"])
-        # Resolve the production's official Taproot page; fall back to the official performances index.
         page_url = source["url"]
         try:
             api = requests.get(
