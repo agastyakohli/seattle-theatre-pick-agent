@@ -564,11 +564,25 @@ def parse_taproot_theatre_page(soup, source):
                 month_cursor.year + (1 if month_cursor.month == 12 else 0),
                 1 if month_cursor.month == 12 else month_cursor.month + 1, 1)
 
-    # Last-resort first-party discovery: obtain each production ID from
-    # its own Taproot page's Buy Tickets link, then query the documented
-    # production-scoped Events endpoint. Some clients deny the account-wide feed.
+    # Last-resort first-party discovery: the current /performances/ page
+    # renders production names as headings, not links. Discover each title
+    # through the public WordPress search API, then query the production-scoped
+    # OvationTix endpoint using the ID in that page's Buy Tickets link.
     if not performances:
+        show_titles = []
+        in_show_list = False
+        for heading in soup.select("h1, h2, h3, h4"):
+            label = clean(heading.get_text(" ", strip=True))
+            if label.casefold() == "performances":
+                in_show_list = True
+                continue
+            if in_show_list and label.casefold() in {"explore our theatres", "ways to attend"}:
+                break
+            if in_show_list and len(label) > 3:
+                show_titles.append(label)
+        print("TAPROOT SHOW TITLE DISCOVERY:", len(show_titles), "| titles:", " ; ".join(show_titles[:12]))
         show_pages = {}
+        # Retain direct production links if Taproot adds them back to its page.
         for anchor in soup.select("a[href]"):
             href = urljoin(source["url"], anchor.get("href", ""))
             parsed = urlparse(href)
@@ -577,6 +591,30 @@ def parse_taproot_theatre_page(soup, source):
                     and re.search(r"/20\d{2}/[^/]+/?$", parsed.path)
                     and label and len(label) > 2):
                 show_pages[href] = label
+        # WordPress search supplies the individual show URLs when the calendar
+        # page uses unlinked headings, as it currently does.
+        for title in show_titles[:20]:
+            try:
+                search_response = requests.get(
+                    urljoin(source["url"], "/wp-json/wp/v2/search"),
+                    params={"search": title, "per_page": 10},
+                    headers=HEADERS, timeout=12)
+                search_response.raise_for_status()
+                title_words = set(re.findall(r"[a-z0-9]+", title.casefold())) - {"the", "a", "of", "and"}
+                for result in search_response.json():
+                    candidate = result.get("url", "")
+                    candidate_title = clean(result.get("title", ""))
+                    candidate_words = set(re.findall(r"[a-z0-9]+", candidate_title.casefold()))
+                    candidate_path = urlparse(candidate).path
+                    if (candidate.startswith("https://taproottheatre.org/")
+                            and re.search(r"/20\d{2}/[^/]+/?$", candidate_path)
+                            and title_words
+                            and len(title_words & candidate_words) >= min(2, len(title_words))):
+                        show_pages[candidate] = title
+                        break
+            except Exception as exc:
+                print("TAPROOT WORDPRESS DISCOVERY WARNING:", title, str(exc)[:140])
+        print("TAPROOT SHOW PAGES DISCOVERED:", len(show_pages))
         for show_url, label in list(show_pages.items())[:20]:
             try:
                 show_response = requests.get(show_url, headers=HEADERS, timeout=12)
@@ -588,6 +626,8 @@ def parse_taproot_theatre_page(soup, source):
                     match = re.search(r"/production/(\d+)", href)
                     if match:
                         production_ids.add(match.group(1))
+                if not production_ids:
+                    print("TAPROOT SHOW PAGE HAS NO PRODUCTION ID:", label, show_url)
                 for production_id in production_ids:
                     endpoint = f"{api_root}/events/client({client_id})/production({production_id})"
                     scoped = requests.get(endpoint, headers=api_headers, timeout=15)
