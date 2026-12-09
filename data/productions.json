@@ -1986,7 +1986,7 @@
       "2026-12-08"
     ],
     "venue": "",
-    "producer": "Theatre Puget Sound",
+    "producer": "",
     "description": "Zoom is the leader in modern enterprise communications, with an easy, reliable cloud platform for video and audio conferencing, chat, and webinars across mobile, desktop, and room systems.",
     "url": "https://us02web.zoom.us/s/85308287437?pwd=94jFfqhgvTPRwjZcjDLPnfpAPG7wzs.1",
     "event_url": "https://theatrepugetsound.org/event/tps-board-meeting-2/2026-12-08/",
@@ -2778,14 +2778,14 @@
       "2026-11-11",
       "2026-12-09"
     ],
-    "venue": "",
-    "producer": "",
-    "description": "",
+    "venue": "The Watershed Pub & Kitchen",
+    "producer": "Theatre Puget Sound",
+    "description": "Cold Reads/Cold Brews is a monthly gathering of people interested in reading plays while quaffing a beverage of choice at a local public house. It is also a way that […] \\n",
     "url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-12-09/",
     "source_priority": 1,
     "event_url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-12-09/",
     "producer_url": "",
-    "ticket_url": "",
+    "ticket_url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-12-09/",
     "id": "525adeb41b4c8cea",
     "performance_occurrences": [
       {
@@ -2800,7 +2800,7 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false,
+    "featured": true,
     "producer_type": "aggregator"
   },
   {
@@ -10837,6 +10837,285 @@
     "featured": false
   },
   {
+    "title": "A Wonderful Life",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Music Theatre of Wenatchee",
+    "producer": "Music Theatre of Wenatchee",
+    "description": "A timeless story of hope, heart, and second chances.",
+    "url": "https://www.broadwayworld.com/seattle/regional/A-Wonderful-Life",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/A-Wonderful-Life",
+    "run_start_date": "2026-12-10",
+    "run_end_date": "2026-12-20",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "7d49918d6bada89c",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "A 1940s Radio Christmas Carol",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Evergreen Playhouse",
+    "producer": "Evergreen Playhouse",
+    "description": "The long-awaited sequel to The 1940s Radio Hour, it's Christmas Eve, 1943, and the Feddington Players are broadcasting their contemporary take on Dickens' A Christmas Carol from a hole-in-the-wall studio in Newark, NJ. Mishaps, missed cues and the over-the-top theatrics of a veteran actor lead to an on-air breakdown and an improvised film noir ending to the classic tale.",
+    "url": "https://www.broadwayworld.com/seattle/regional/A-1940s-Radio-Christmas-Carol-4427116",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/A-1940s-Radio-Christmas-Carol-4427116",
+    "run_start_date": "2026-12-04",
+    "run_end_date": "2026-12-20",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "d5f2d61008f5bfce",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "A Christmas Carol, The Musical",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Edmonds Driftwood Players",
+    "producer": "Edmonds Driftwood Players",
+    "description": "Broadway heavy hitters Alan Menken and Lynn Ahrens bring new life to Charles Dickens' classic tale. Ebenezer Scrooge is confronted by three ghosts on Christmas Eve who lead him through his Past, Present and Future. The production is recommended for ages 5 and up.",
+    "url": "https://www.broadwayworld.com/seattle/regional/A-Christmas-CarolThe-Musical-4427112",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/A-Christmas-CarolThe-Musical-4427112",
+    "run_start_date": "2026-11-20",
+    "run_end_date": "2026-12-19",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "a1e659b7ebc185cc",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "How Hedgehog and Little Bear were visited by Aliens (Performed in Russian)",
+    "start_date": "2026-12-11",
+    "end_date": "2027-01-09",
+    "performance_dates": [
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-30",
+      "2027-01-09"
+    ],
+    "venue": "Resonance Studio Theatre",
+    "producer": "Resonance Studio Theatre",
+    "description": "An annual family winter musical and festive holiday celebration inspired by Sergey Kozlov's beloved stories. When a snowstorm keeps Hedgehog and Little Bear indoors before New Year's, the friends are visited by aliens while decorating the Christmas tree. The performance features original music and songs, falling snow, and a beautifully decorated tree.",
+    "url": "https://www.resonance-studio.org/events/skazka-ejgek",
+    "event_url": "https://www.resonance-studio.org/events/skazka-ejgek",
+    "run_start_date": "2026-12-04",
+    "run_end_date": "2026-12-13",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "https://www.resonance-studio.org/events/skazka-ejgek",
+    "ticket_url": "",
+    "verified_schedule_url": "https://www.resonance-studio.org/events",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-11",
+        "event_url": "https://www.resonance-studio.org/events/skazka-ejgek"
+      },
+      {
+        "date": "2026-12-12",
+        "event_url": "https://www.resonance-studio.org/events/skazka-ejgek"
+      },
+      {
+        "date": "2026-12-13",
+        "event_url": "https://www.resonance-studio.org/events/skazka-ejgek"
+      },
+      {
+        "date": "2026-12-30",
+        "event_url": "https://www.resonance-studio.org/events/skazka-ejgek"
+      },
+      {
+        "date": "2027-01-09",
+        "event_url": "https://www.resonance-studio.org/events/skazka-ejgek"
+      }
+    ],
+    "id": "00eae8b9f5ae7a77",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "A Snow White Christmas",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Masquers Theater",
+    "producer": "Masquers Theater",
+    "description": "A Christmas comedy musical fairy tale for the entire family. Prince Charming finds Snow White asleep in the forest, but the story of their happily ever after may not be so simple.",
+    "url": "https://www.broadwayworld.com/seattle/regional/A-Snow-White-Christmas",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/A-Snow-White-Christmas",
+    "run_start_date": "2026-12-04",
+    "run_end_date": "2026-12-13",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "7c95bc94465ac04b",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "A Christmas Story",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Tacoma Musical Playhouse",
+    "producer": "Tacoma Musical Playhouse",
+    "description": "A Christmas Story at Tacoma Musical Playhouse",
+    "url": "https://www.broadwayworld.com/seattle/regional/A-Christmas-Story-4427142",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/A-Christmas-Story-4427142",
+    "run_start_date": "2026-11-20",
+    "run_end_date": "2026-12-13",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "bc05d6dc1443ef70",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "A Christmas Peter Pan",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Bremerton Community Theatre",
+    "producer": "Bremerton Community Theatre",
+    "description": "On Christmas Eve in the Darling nursery, Peter Pan and Tinker Bell arrive to whisk Wendy, John and Michael away to a snow-covered Neverland. Captain Hook is plotting to ruin Christmas for everyone on the island, and Peter and his friends must save the holidays before the ticking crocodile catches up to him. Kathryn Schultz Miller's festive adaptation is written for family audiences.",
+    "url": "https://www.broadwayworld.com/seattle/regional/A-Christmas-Peter-Pan",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/A-Christmas-Peter-Pan",
+    "run_start_date": "2026-12-11",
+    "run_end_date": "2026-12-13",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "28a6c482838839d8",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Leftovers: A Stage Left Festival",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Stage Left Theater Association",
+    "producer": "Stage Left Theater Association",
+    "description": "Leftovers: A Stage Left Festival at Stage Left Theater Association",
+    "url": "https://www.broadwayworld.com/seattle/regional/LeftoversA-Stage-Left-Festival",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/LeftoversA-Stage-Left-Festival",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "cf02f920c43f5f52",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Cranberry Saucy Holiday Revue 2026",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Farrelli's Pizza",
+    "producer": "Farrelli's Pizza",
+    "description": "A deliciously cheeky evening of music, comedy, and holiday mischief, including a three-course meal with holiday dessert and the Cranberry Saucy Show. Some saucy content is possible and the show is recommended for ages 17+.",
+    "url": "https://www.broadwayworld.com/seattle/regional/Cranberry-Saucy-Holiday-Revue-2026",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/Cranberry-Saucy-Holiday-Revue-2026",
+    "run_start_date": "2026-12-04",
+    "run_end_date": "2026-12-12",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "ffb7bcb89275d59c",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Ballyhoo: Yesterday, Today, and Tomorrow",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Black Box Theatre at Edmonds College",
+    "producer": "Black Box Theatre at Edmonds College",
+    "description": "Join us for Ballyhoo: Yesterday, Today, and Tomorrow, an unforgettable fundraising celebration of Ballyhoo's past, present, and future! Ballyhoo alumni and current students will take the stage together in an incredible lineup of duets, trios, and showstopping performances. The evening brings together familiar faces, rising stars and cherished Ballyhoo memories.",
+    "url": "https://www.broadwayworld.com/seattle/regional/BallyhooYesterdayTodayand-Tomorrow",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/BallyhooYesterdayTodayand-Tomorrow",
+    "run_start_date": "2026-12-11",
+    "run_end_date": "2026-12-12",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "3857e96bf07cb137",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Groundhog Day: The Musical",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Bellingham Theatre Guild",
+    "producer": "Bellingham Theatre Guild",
+    "description": "Phil Connors, a seasoned big-city weatherman, is frustrated to be reporting the annual Groundhog Day Ceremony in small town Punxsutawney, PA. After covering the rodent's forecast, he awakens to discover it's February 2 once more. Will Phil accept that he is doomed to repeat the same day, or find the courage to change himself and his fate?",
+    "url": "https://www.broadwayworld.com/seattle/regional/Groundhog-DayThe-Musical-4427107",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/Groundhog-DayThe-Musical-4427107",
+    "run_start_date": "2026-11-27",
+    "run_end_date": "2026-12-11",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "218b4a38bd67f758",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
     "title": "Madame Kate’s Holiday Treats (Nicely Naughty)",
     "start_date": "2026-12-10",
     "end_date": "2027-01-03",
@@ -12061,279 +12340,126 @@
     "featured": false
   },
   {
-    "title": "A Wonderful Life",
+    "title": "The Jinkx & DeLa Holiday Show",
     "start_date": null,
     "end_date": null,
     "performance_dates": [],
-    "venue": "Music Theatre of Wenatchee",
-    "producer": "Music Theatre of Wenatchee",
-    "description": "A timeless story of hope, heart, and second chances.",
-    "url": "https://www.broadwayworld.com/seattle/regional/A-Wonderful-Life",
-    "event_url": "https://www.broadwayworld.com/seattle/regional/A-Wonderful-Life",
-    "run_start_date": "2026-12-10",
-    "run_end_date": "2026-12-20",
+    "venue": "Arlene Schnitzer Concert Hall",
+    "producer": "Arlene Schnitzer Concert Hall",
+    "description": "Award-winning comedy icons and drag queen powerhouses BenDeLaCreme and Jinkx Monsoon return for the 9th annual holiday show. Written and directed by BenDeLaCreme, with additional writing by Jinkx Monsoon, the brand new show features over-the-top camp spectacle, side-splitting gags, new songs, thrilling dance numbers and iconic costumes. Dancers include Chloe Albin, Jace Gonzalez, Derrbear, Mr. Babygirl, Ruby Mimosa and Jim Kent.",
+    "url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427777",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427777",
     "source_priority": 2,
     "producer_type": "aggregator",
     "producer_url": "",
     "ticket_url": "",
     "performance_occurrences": [],
-    "id": "7d49918d6bada89c",
+    "id": "d5e30f31b71a3a3c",
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
     "featured": false
   },
   {
-    "title": "A 1940s Radio Christmas Carol",
+    "title": "The Jinkx & DeLa Holiday Show",
     "start_date": null,
     "end_date": null,
     "performance_dates": [],
-    "venue": "Evergreen Playhouse",
-    "producer": "Evergreen Playhouse",
-    "description": "The long-awaited sequel to The 1940s Radio Hour, it's Christmas Eve, 1943, and the Feddington Players are broadcasting their contemporary take on Dickens' A Christmas Carol from a hole-in-the-wall studio in Newark, NJ. Mishaps, missed cues and the over-the-top theatrics of a veteran actor lead to an on-air breakdown and an improvised film noir ending to the classic tale.",
-    "url": "https://www.broadwayworld.com/seattle/regional/A-1940s-Radio-Christmas-Carol-4427116",
-    "event_url": "https://www.broadwayworld.com/seattle/regional/A-1940s-Radio-Christmas-Carol-4427116",
-    "run_start_date": "2026-12-04",
-    "run_end_date": "2026-12-20",
+    "venue": "Holly Theatre",
+    "producer": "Holly Theatre",
+    "description": "Award-winning comedy icons and drag queen powerhouses BenDeLaCreme and Jinkx Monsoon return for the 9th annual holiday show. Written and directed by BenDeLaCreme, with additional writing by Jinkx Monsoon, the brand new show features over-the-top camp spectacle, side-splitting gags, new songs, thrilling dance numbers and iconic costumes. Dancers include Chloe Albin, Jace Gonzalez, Derrbear, Mr. Babygirl, Ruby Mimosa and Jim Kent.",
+    "url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427776",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427776",
     "source_priority": 2,
     "producer_type": "aggregator",
     "producer_url": "",
     "ticket_url": "",
     "performance_occurrences": [],
-    "id": "d5f2d61008f5bfce",
+    "id": "ef3e68362c508a86",
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
     "featured": false
   },
   {
-    "title": "A Christmas Carol, The Musical",
+    "title": "The Jinkx & DeLa Holiday Show",
     "start_date": null,
     "end_date": null,
     "performance_dates": [],
-    "venue": "Edmonds Driftwood Players",
-    "producer": "Edmonds Driftwood Players",
-    "description": "Broadway heavy hitters Alan Menken and Lynn Ahrens bring new life to Charles Dickens' classic tale. Ebenezer Scrooge is confronted by three ghosts on Christmas Eve who lead him through his Past, Present and Future. The production is recommended for ages 5 and up.",
-    "url": "https://www.broadwayworld.com/seattle/regional/A-Christmas-CarolThe-Musical-4427112",
-    "event_url": "https://www.broadwayworld.com/seattle/regional/A-Christmas-CarolThe-Musical-4427112",
-    "run_start_date": "2026-11-20",
-    "run_end_date": "2026-12-19",
+    "venue": "House of Blues Las Vegas",
+    "producer": "House of Blues Las Vegas",
+    "description": "Award-winning comedy icons and drag queen powerhouses BenDeLaCreme and Jinkx Monsoon return for the 9th annual holiday show. Written and directed by BenDeLaCreme, with additional writing by Jinkx Monsoon, the brand new show features over-the-top camp spectacle, side-splitting gags, new songs, thrilling dance numbers and iconic costumes. Dancers include Chloe Albin, Jace Gonzalez, Derrbear, Mr. Babygirl, Ruby Mimosa and Jim Kent.",
+    "url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427775",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427775",
     "source_priority": 2,
     "producer_type": "aggregator",
     "producer_url": "",
     "ticket_url": "",
     "performance_occurrences": [],
-    "id": "a1e659b7ebc185cc",
+    "id": "6fdeff8b4123e564",
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
     "featured": false
   },
   {
-    "title": "How Hedgehog and Little Bear were visited by Aliens (Performed in Russian)",
-    "start_date": "2026-12-11",
-    "end_date": "2027-01-09",
-    "performance_dates": [
-      "2026-12-11",
-      "2026-12-12",
-      "2026-12-13",
-      "2026-12-30",
-      "2027-01-09"
-    ],
-    "venue": "Resonance Studio Theatre",
-    "producer": "Resonance Studio Theatre",
-    "description": "An annual family winter musical and festive holiday celebration inspired by Sergey Kozlov's beloved stories. When a snowstorm keeps Hedgehog and Little Bear indoors before New Year's, the friends are visited by aliens while decorating the Christmas tree. The performance features original music and songs, falling snow, and a beautifully decorated tree.",
-    "url": "https://www.resonance-studio.org/events/skazka-ejgek",
-    "event_url": "https://www.resonance-studio.org/events/skazka-ejgek",
-    "run_start_date": "2026-12-04",
-    "run_end_date": "2026-12-13",
+    "title": "The Jinkx & DeLa Holiday Show",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Popejoy Hall",
+    "producer": "Popejoy Hall",
+    "description": "Award-winning comedy icons and drag queen powerhouses BenDeLaCreme and Jinkx Monsoon return for the 9th annual holiday show. Written and directed by BenDeLaCreme, with additional writing by Jinkx Monsoon, the brand new show features over-the-top camp spectacle, side-splitting gags, new songs, thrilling dance numbers and iconic costumes. Dancers include Chloe Albin, Jace Gonzalez, Derrbear, Mr. Babygirl, Ruby Mimosa and Jim Kent.",
+    "url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427774",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427774",
     "source_priority": 2,
     "producer_type": "aggregator",
-    "producer_url": "https://www.resonance-studio.org/events/skazka-ejgek",
+    "producer_url": "",
     "ticket_url": "",
-    "verified_schedule_url": "https://www.resonance-studio.org/events",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-11",
-        "event_url": "https://www.resonance-studio.org/events/skazka-ejgek"
-      },
-      {
-        "date": "2026-12-12",
-        "event_url": "https://www.resonance-studio.org/events/skazka-ejgek"
-      },
-      {
-        "date": "2026-12-13",
-        "event_url": "https://www.resonance-studio.org/events/skazka-ejgek"
-      },
-      {
-        "date": "2026-12-30",
-        "event_url": "https://www.resonance-studio.org/events/skazka-ejgek"
-      },
-      {
-        "date": "2027-01-09",
-        "event_url": "https://www.resonance-studio.org/events/skazka-ejgek"
-      }
-    ],
-    "id": "00eae8b9f5ae7a77",
+    "performance_occurrences": [],
+    "id": "8fbcdcf052c071f8",
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
     "featured": false
   },
   {
-    "title": "A Snow White Christmas",
+    "title": "The Jinkx & DeLa Holiday Show",
     "start_date": null,
     "end_date": null,
     "performance_dates": [],
-    "venue": "Masquers Theater",
-    "producer": "Masquers Theater",
-    "description": "A Christmas comedy musical fairy tale for the entire family. Prince Charming finds Snow White asleep in the forest, but the story of their happily ever after may not be so simple.",
-    "url": "https://www.broadwayworld.com/seattle/regional/A-Snow-White-Christmas",
-    "event_url": "https://www.broadwayworld.com/seattle/regional/A-Snow-White-Christmas",
-    "run_start_date": "2026-12-04",
-    "run_end_date": "2026-12-13",
+    "venue": "Paramount Theatre (Denver)",
+    "producer": "Paramount Theatre (Denver)",
+    "description": "Award-winning comedy icons and drag queen powerhouses BenDeLaCreme and Jinkx Monsoon return for the 9th annual holiday show. Written and directed by BenDeLaCreme, with additional writing by Jinkx Monsoon, the brand new show features over-the-top camp spectacle, side-splitting gags, new songs, thrilling dance numbers and iconic costumes. Dancers include Chloe Albin, Jace Gonzalez, Derrbear, Mr. Babygirl, Ruby Mimosa and Jim Kent.",
+    "url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427773",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427773",
     "source_priority": 2,
     "producer_type": "aggregator",
     "producer_url": "",
     "ticket_url": "",
     "performance_occurrences": [],
-    "id": "7c95bc94465ac04b",
+    "id": "b5fa209657a6c597",
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
     "featured": false
   },
   {
-    "title": "A Christmas Story",
+    "title": "The Jinkx & DeLa Holiday Show",
     "start_date": null,
     "end_date": null,
     "performance_dates": [],
-    "venue": "Tacoma Musical Playhouse",
-    "producer": "Tacoma Musical Playhouse",
-    "description": "A Christmas Story at Tacoma Musical Playhouse",
-    "url": "https://www.broadwayworld.com/seattle/regional/A-Christmas-Story-4427142",
-    "event_url": "https://www.broadwayworld.com/seattle/regional/A-Christmas-Story-4427142",
-    "run_start_date": "2026-11-20",
-    "run_end_date": "2026-12-13",
+    "venue": "The Astro",
+    "producer": "The Astro",
+    "description": "Award-winning comedy icons and drag queen powerhouses BenDeLaCreme and Jinkx Monsoon return for the 9th annual holiday show. Written and directed by BenDeLaCreme, with additional writing by Jinkx Monsoon, the brand new show features over-the-top camp spectacle, side-splitting gags, new songs, thrilling dance numbers and iconic costumes. Dancers include Chloe Albin, Jace Gonzalez, Derrbear, Mr. Babygirl, Ruby Mimosa and Jim Kent.",
+    "url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427772",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427772",
     "source_priority": 2,
     "producer_type": "aggregator",
     "producer_url": "",
     "ticket_url": "",
     "performance_occurrences": [],
-    "id": "bc05d6dc1443ef70",
-    "sources": [
-      "BroadwayWorld Seattle Regional Shows"
-    ],
-    "featured": false
-  },
-  {
-    "title": "A Christmas Peter Pan",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "venue": "Bremerton Community Theatre",
-    "producer": "Bremerton Community Theatre",
-    "description": "On Christmas Eve in the Darling nursery, Peter Pan and Tinker Bell arrive to whisk Wendy, John and Michael away to a snow-covered Neverland. Captain Hook is plotting to ruin Christmas for everyone on the island, and Peter and his friends must save the holidays before the ticking crocodile catches up to him. Kathryn Schultz Miller's festive adaptation is written for family audiences.",
-    "url": "https://www.broadwayworld.com/seattle/regional/A-Christmas-Peter-Pan",
-    "event_url": "https://www.broadwayworld.com/seattle/regional/A-Christmas-Peter-Pan",
-    "run_start_date": "2026-12-11",
-    "run_end_date": "2026-12-13",
-    "source_priority": 2,
-    "producer_type": "aggregator",
-    "producer_url": "",
-    "ticket_url": "",
-    "performance_occurrences": [],
-    "id": "28a6c482838839d8",
-    "sources": [
-      "BroadwayWorld Seattle Regional Shows"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Leftovers: A Stage Left Festival",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "venue": "Stage Left Theater Association",
-    "producer": "Stage Left Theater Association",
-    "description": "Leftovers: A Stage Left Festival at Stage Left Theater Association",
-    "url": "https://www.broadwayworld.com/seattle/regional/LeftoversA-Stage-Left-Festival",
-    "event_url": "https://www.broadwayworld.com/seattle/regional/LeftoversA-Stage-Left-Festival",
-    "source_priority": 2,
-    "producer_type": "aggregator",
-    "producer_url": "",
-    "ticket_url": "",
-    "performance_occurrences": [],
-    "id": "cf02f920c43f5f52",
-    "sources": [
-      "BroadwayWorld Seattle Regional Shows"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Cranberry Saucy Holiday Revue 2026",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "venue": "Farrelli's Pizza",
-    "producer": "Farrelli's Pizza",
-    "description": "A deliciously cheeky evening of music, comedy, and holiday mischief, including a three-course meal with holiday dessert and the Cranberry Saucy Show. Some saucy content is possible and the show is recommended for ages 17+.",
-    "url": "https://www.broadwayworld.com/seattle/regional/Cranberry-Saucy-Holiday-Revue-2026",
-    "event_url": "https://www.broadwayworld.com/seattle/regional/Cranberry-Saucy-Holiday-Revue-2026",
-    "run_start_date": "2026-12-04",
-    "run_end_date": "2026-12-12",
-    "source_priority": 2,
-    "producer_type": "aggregator",
-    "producer_url": "",
-    "ticket_url": "",
-    "performance_occurrences": [],
-    "id": "ffb7bcb89275d59c",
-    "sources": [
-      "BroadwayWorld Seattle Regional Shows"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Ballyhoo: Yesterday, Today, and Tomorrow",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "venue": "Black Box Theatre at Edmonds College",
-    "producer": "Black Box Theatre at Edmonds College",
-    "description": "Join us for Ballyhoo: Yesterday, Today, and Tomorrow, an unforgettable fundraising celebration of Ballyhoo's past, present, and future! Ballyhoo alumni and current students will take the stage together in an incredible lineup of duets, trios, and showstopping performances. The evening brings together familiar faces, rising stars and cherished Ballyhoo memories.",
-    "url": "https://www.broadwayworld.com/seattle/regional/BallyhooYesterdayTodayand-Tomorrow",
-    "event_url": "https://www.broadwayworld.com/seattle/regional/BallyhooYesterdayTodayand-Tomorrow",
-    "run_start_date": "2026-12-11",
-    "run_end_date": "2026-12-12",
-    "source_priority": 2,
-    "producer_type": "aggregator",
-    "producer_url": "",
-    "ticket_url": "",
-    "performance_occurrences": [],
-    "id": "3857e96bf07cb137",
-    "sources": [
-      "BroadwayWorld Seattle Regional Shows"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Groundhog Day: The Musical",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "venue": "Bellingham Theatre Guild",
-    "producer": "Bellingham Theatre Guild",
-    "description": "Phil Connors, a seasoned big-city weatherman, is frustrated to be reporting the annual Groundhog Day Ceremony in small town Punxsutawney, PA. After covering the rodent's forecast, he awakens to discover it's February 2 once more. Will Phil accept that he is doomed to repeat the same day, or find the courage to change himself and his fate?",
-    "url": "https://www.broadwayworld.com/seattle/regional/Groundhog-DayThe-Musical-4427107",
-    "event_url": "https://www.broadwayworld.com/seattle/regional/Groundhog-DayThe-Musical-4427107",
-    "run_start_date": "2026-11-27",
-    "run_end_date": "2026-12-11",
-    "source_priority": 2,
-    "producer_type": "aggregator",
-    "producer_url": "",
-    "ticket_url": "",
-    "performance_occurrences": [],
-    "id": "218b4a38bd67f758",
+    "id": "d8067496864fc305",
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
