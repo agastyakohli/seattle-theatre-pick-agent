@@ -588,7 +588,7 @@ def parse_taproot_theatre_page(soup, source):
             parsed = urlparse(href)
             label = clean(anchor.get_text(" ", strip=True))
             if (parsed.netloc.casefold().removeprefix("www.") == "taproottheatre.org"
-                    and re.search(r"/20\d{2}/[^/]+/?$", parsed.path)
+                    and parsed.path.rstrip("/") not in {"", "/performances", "/current-season"}
                     and label and len(label) > 2):
                 show_pages[href] = label
         # WordPress search supplies the individual show URLs when the calendar
@@ -601,15 +601,18 @@ def parse_taproot_theatre_page(soup, source):
                     headers=HEADERS, timeout=12)
                 search_response.raise_for_status()
                 title_words = set(re.findall(r"[a-z0-9]+", title.casefold())) - {"the", "a", "of", "and"}
-                for result in search_response.json():
+                search_results = search_response.json()
+                print("TAPROOT WORDPRESS SEARCH:", title, "| results:", len(search_results),
+                      "| sample:", " ; ".join(clean(x.get("title", "")) for x in search_results[:5]))
+                for result in search_results:
                     candidate = result.get("url", "")
                     candidate_title = clean(result.get("title", ""))
-                    candidate_words = set(re.findall(r"[a-z0-9]+", candidate_title.casefold()))
-                    candidate_path = urlparse(candidate).path
-                    if (candidate.startswith("https://taproottheatre.org/")
-                            and re.search(r"/20\d{2}/[^/]+/?$", candidate_path)
-                            and title_words
-                            and len(title_words & candidate_words) >= min(2, len(title_words))):
+                    candidate_words = set(re.findall(r"[a-z0-9]+", candidate_title.casefold())) - {"the", "a", "of", "and"}
+                    candidate_path = urlparse(candidate).path.rstrip("/")
+                    overlap = len(title_words & candidate_words)
+                    if (urlparse(candidate).netloc.casefold().removeprefix("www.") == "taproottheatre.org"
+                            and candidate_path not in {"", "/performances", "/current-season"}
+                            and title_words and overlap >= min(2, len(title_words))):
                         show_pages[candidate] = title
                         break
             except Exception as exc:
@@ -1322,6 +1325,20 @@ def is_excluded_event(item):
     # STG's canceled-event pages use a standalone status word after the
     # presenter/title and explicitly promise automatic ticket refunds.
     if re.search(r"\b(?:canceled|cancelled|postponed)\b", description, re.IGNORECASE) and re.search(r"\brefund(?:ed|s)?\b", description, re.IGNORECASE):
+        return True
+
+    # Governance and administrative meetings are calendar events, not productions.
+    # Keep this title-scoped so a play mentioning a meeting is not rejected.
+    governance_meeting_patterns = [
+        r"\bboard\s+(?:of\s+directors\s+)?meeting\b",
+        r"\b(?:committee|task force|membership|members)\s+meeting\b",
+        r"\bannual\s+(?:general\s+)?meeting\b",
+        r"\b(?:general|special)\s+membership\s+meeting\b",
+        r"\bpublic\s+meeting\b",
+        r"\b(?:town hall|listening session|public hearing)\b",
+        r"\b(?:executive|finance|governance)\s+committee\b",
+    ]
+    if any(re.search(pattern, title, re.IGNORECASE) for pattern in governance_meeting_patterns):
         return True
 
     # Exclude instructional/participatory listings rather than public performances.
