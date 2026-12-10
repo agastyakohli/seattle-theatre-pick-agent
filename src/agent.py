@@ -1359,8 +1359,8 @@ def is_excluded_event(item):
     # Informal play-reading clubs are community gatherings, not productions.
     # The wording targets recurring script-evaluation meetups, not staged readings.
     nonproduction_reading_patterns = [
-        r"\\bcold reads?\\s*/\\s*cold brews?\\b",
-        r"\\bmonthly gathering\\b.{0,180}\\bread(?:ing)? plays\\b.{0,180}\\bpublic house\\b",
+        r"\bcold reads?\s*/\s*cold brews?\b",
+        r"\bmonthly gathering\b.{0,180}\bread(?:ing)? plays\b.{0,180}\bpublic house\b",
     ]
     if any(re.search(pattern, combined, re.IGNORECASE) for pattern in nonproduction_reading_patterns):
         return True
