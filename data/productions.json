@@ -2771,39 +2771,6 @@
     "producer_type": "aggregator"
   },
   {
-    "title": "Cold Reads/Cold Brews",
-    "start_date": "2026-11-11",
-    "end_date": "2026-12-09",
-    "performance_dates": [
-      "2026-11-11",
-      "2026-12-09"
-    ],
-    "venue": "The Watershed Pub & Kitchen",
-    "producer": "Theatre Puget Sound",
-    "description": "Cold Reads/Cold Brews is a monthly gathering of people interested in reading plays while quaffing a beverage of choice at a local public house. It is also a way that […] \\n",
-    "url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-12-09/",
-    "source_priority": 1,
-    "event_url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-12-09/",
-    "producer_url": "",
-    "ticket_url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-12-09/",
-    "id": "525adeb41b4c8cea",
-    "performance_occurrences": [
-      {
-        "date": "2026-11-11",
-        "event_url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-11-11/"
-      },
-      {
-        "date": "2026-12-09",
-        "event_url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-12-09/"
-      }
-    ],
-    "sources": [
-      "Theatre Puget Sound Community Events Calendar"
-    ],
-    "featured": true,
-    "producer_type": "aggregator"
-  },
-  {
     "title": "St. Luke’s Theatre Company Presents “Working: A Musical”",
     "start_date": "2026-11-13",
     "end_date": "2026-11-22",
@@ -7701,7 +7668,7 @@
       "2027-06-06"
     ],
     "run_start_date": "2027-03-23",
-    "run_end_date": "2027-06-06",
+    "run_end_date": "2026-03-08",
     "venue": "",
     "producer": "Village Theatre",
     "description": "",
@@ -8748,15 +8715,15 @@
       "2027-01-02",
       "2027-01-03"
     ],
-    "venue": "",
-    "producer": "",
-    "description": "",
-    "url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-03/",
+    "venue": "Skylark Cafe",
+    "producer": "Theatre Puget Sound",
+    "description": "Looking for a little holiday heat? Join us for Madame Kate\\'s Holiday Treats, a nicely naughty holiday burlesque cabaret, December 10–12 at 8 PM at Skylark Cafe! Expect a sparkling […] \\n",
+    "url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-10/",
     "source_priority": 1,
     "producer_type": "aggregator",
     "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-03/",
     "producer_url": "",
-    "ticket_url": "",
+    "ticket_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-10/",
     "id": "712b615c2a098d98",
     "performance_occurrences": [
       {
@@ -8843,7 +8810,7 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": true
   },
   {
     "title": "Haunted Holiday",
@@ -10709,7 +10676,7 @@
     "url": "https://www.broadwayworld.com/seattle/regional/Annie-4386913",
     "event_url": "https://www.broadwayworld.com/seattle/regional/Annie-4386913",
     "run_start_date": "2026-11-27",
-    "run_end_date": "2026-12-20",
+    "run_end_date": "2026-12-08",
     "source_priority": 2,
     "producer_type": "aggregator",
     "producer_url": "",
@@ -10719,7 +10686,8 @@
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
-    "featured": false
+    "featured": false,
+    "run_end_source": "NWTheatre 2026 Shows directory"
   },
   {
     "title": "Shrek The Musical",
@@ -11110,6 +11078,132 @@
     "ticket_url": "",
     "performance_occurrences": [],
     "id": "218b4a38bd67f758",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Jinkx & DeLa Holiday Show",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Arlene Schnitzer Concert Hall",
+    "producer": "Arlene Schnitzer Concert Hall",
+    "description": "Award-winning comedy icons and drag queen powerhouses BenDeLaCreme and Jinkx Monsoon return for the 9th annual holiday show. Written and directed by BenDeLaCreme, with additional writing by Jinkx Monsoon, the brand new show features over-the-top camp spectacle, side-splitting gags, new songs, thrilling dance numbers and iconic costumes. Dancers include Chloe Albin, Jace Gonzalez, Derrbear, Mr. Babygirl, Ruby Mimosa and Jim Kent.",
+    "url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427777",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427777",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "d5e30f31b71a3a3c",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Jinkx & DeLa Holiday Show",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Holly Theatre",
+    "producer": "Holly Theatre",
+    "description": "Award-winning comedy icons and drag queen powerhouses BenDeLaCreme and Jinkx Monsoon return for the 9th annual holiday show. Written and directed by BenDeLaCreme, with additional writing by Jinkx Monsoon, the brand new show features over-the-top camp spectacle, side-splitting gags, new songs, thrilling dance numbers and iconic costumes. Dancers include Chloe Albin, Jace Gonzalez, Derrbear, Mr. Babygirl, Ruby Mimosa and Jim Kent.",
+    "url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427776",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427776",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "ef3e68362c508a86",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Jinkx & DeLa Holiday Show",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "House of Blues Las Vegas",
+    "producer": "House of Blues Las Vegas",
+    "description": "Award-winning comedy icons and drag queen powerhouses BenDeLaCreme and Jinkx Monsoon return for the 9th annual holiday show. Written and directed by BenDeLaCreme, with additional writing by Jinkx Monsoon, the brand new show features over-the-top camp spectacle, side-splitting gags, new songs, thrilling dance numbers and iconic costumes. Dancers include Chloe Albin, Jace Gonzalez, Derrbear, Mr. Babygirl, Ruby Mimosa and Jim Kent.",
+    "url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427775",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427775",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "6fdeff8b4123e564",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Jinkx & DeLa Holiday Show",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Popejoy Hall",
+    "producer": "Popejoy Hall",
+    "description": "Award-winning comedy icons and drag queen powerhouses BenDeLaCreme and Jinkx Monsoon return for the 9th annual holiday show. Written and directed by BenDeLaCreme, with additional writing by Jinkx Monsoon, the brand new show features over-the-top camp spectacle, side-splitting gags, new songs, thrilling dance numbers and iconic costumes. Dancers include Chloe Albin, Jace Gonzalez, Derrbear, Mr. Babygirl, Ruby Mimosa and Jim Kent.",
+    "url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427774",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427774",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "8fbcdcf052c071f8",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Jinkx & DeLa Holiday Show",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Paramount Theatre (Denver)",
+    "producer": "Paramount Theatre (Denver)",
+    "description": "Award-winning comedy icons and drag queen powerhouses BenDeLaCreme and Jinkx Monsoon return for the 9th annual holiday show. Written and directed by BenDeLaCreme, with additional writing by Jinkx Monsoon, the brand new show features over-the-top camp spectacle, side-splitting gags, new songs, thrilling dance numbers and iconic costumes. Dancers include Chloe Albin, Jace Gonzalez, Derrbear, Mr. Babygirl, Ruby Mimosa and Jim Kent.",
+    "url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427773",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427773",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "b5fa209657a6c597",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Jinkx & DeLa Holiday Show",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "The Astro",
+    "producer": "The Astro",
+    "description": "Award-winning comedy icons and drag queen powerhouses BenDeLaCreme and Jinkx Monsoon return for the 9th annual holiday show. Written and directed by BenDeLaCreme, with additional writing by Jinkx Monsoon, the brand new show features over-the-top camp spectacle, side-splitting gags, new songs, thrilling dance numbers and iconic costumes. Dancers include Chloe Albin, Jace Gonzalez, Derrbear, Mr. Babygirl, Ruby Mimosa and Jim Kent.",
+    "url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427772",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427772",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "d8067496864fc305",
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
@@ -11630,7 +11724,9 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "run_end_date": "2026-10-11",
+    "run_end_source": "NWTheatre 2026 Shows directory"
   },
   {
     "title": "Nanay",
@@ -11728,7 +11824,9 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "run_end_date": "2026-11-14",
+    "run_end_source": "NWTheatre 2026 Shows directory"
   },
   {
     "title": "A Klingon Christmas Carol",
@@ -12014,7 +12112,9 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "run_end_date": "2026-12-27",
+    "run_end_source": "NWTheatre 2026 Shows directory"
   },
   {
     "title": "THE DUMB WAITER by Harold Pinter",
@@ -12340,128 +12440,30 @@
     "featured": false
   },
   {
-    "title": "The Jinkx & DeLa Holiday Show",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "venue": "Arlene Schnitzer Concert Hall",
-    "producer": "Arlene Schnitzer Concert Hall",
-    "description": "Award-winning comedy icons and drag queen powerhouses BenDeLaCreme and Jinkx Monsoon return for the 9th annual holiday show. Written and directed by BenDeLaCreme, with additional writing by Jinkx Monsoon, the brand new show features over-the-top camp spectacle, side-splitting gags, new songs, thrilling dance numbers and iconic costumes. Dancers include Chloe Albin, Jace Gonzalez, Derrbear, Mr. Babygirl, Ruby Mimosa and Jim Kent.",
-    "url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427777",
-    "event_url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427777",
-    "source_priority": 2,
-    "producer_type": "aggregator",
-    "producer_url": "",
-    "ticket_url": "",
-    "performance_occurrences": [],
-    "id": "d5e30f31b71a3a3c",
-    "sources": [
-      "BroadwayWorld Seattle Regional Shows"
+    "title": "Cold Reads/Cold Brews",
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-09",
+    "performance_dates": [
+      "2026-12-09"
     ],
-    "featured": false
-  },
-  {
-    "title": "The Jinkx & DeLa Holiday Show",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "venue": "Holly Theatre",
-    "producer": "Holly Theatre",
-    "description": "Award-winning comedy icons and drag queen powerhouses BenDeLaCreme and Jinkx Monsoon return for the 9th annual holiday show. Written and directed by BenDeLaCreme, with additional writing by Jinkx Monsoon, the brand new show features over-the-top camp spectacle, side-splitting gags, new songs, thrilling dance numbers and iconic costumes. Dancers include Chloe Albin, Jace Gonzalez, Derrbear, Mr. Babygirl, Ruby Mimosa and Jim Kent.",
-    "url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427776",
-    "event_url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427776",
-    "source_priority": 2,
+    "venue": "",
+    "producer": "",
+    "description": "",
+    "url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-12-09/",
+    "source_priority": 1,
     "producer_type": "aggregator",
+    "event_url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-12-09/",
     "producer_url": "",
     "ticket_url": "",
-    "performance_occurrences": [],
-    "id": "ef3e68362c508a86",
-    "sources": [
-      "BroadwayWorld Seattle Regional Shows"
+    "id": "525adeb41b4c8cea",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-09",
+        "event_url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-12-09/"
+      }
     ],
-    "featured": false
-  },
-  {
-    "title": "The Jinkx & DeLa Holiday Show",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "venue": "House of Blues Las Vegas",
-    "producer": "House of Blues Las Vegas",
-    "description": "Award-winning comedy icons and drag queen powerhouses BenDeLaCreme and Jinkx Monsoon return for the 9th annual holiday show. Written and directed by BenDeLaCreme, with additional writing by Jinkx Monsoon, the brand new show features over-the-top camp spectacle, side-splitting gags, new songs, thrilling dance numbers and iconic costumes. Dancers include Chloe Albin, Jace Gonzalez, Derrbear, Mr. Babygirl, Ruby Mimosa and Jim Kent.",
-    "url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427775",
-    "event_url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427775",
-    "source_priority": 2,
-    "producer_type": "aggregator",
-    "producer_url": "",
-    "ticket_url": "",
-    "performance_occurrences": [],
-    "id": "6fdeff8b4123e564",
     "sources": [
-      "BroadwayWorld Seattle Regional Shows"
-    ],
-    "featured": false
-  },
-  {
-    "title": "The Jinkx & DeLa Holiday Show",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "venue": "Popejoy Hall",
-    "producer": "Popejoy Hall",
-    "description": "Award-winning comedy icons and drag queen powerhouses BenDeLaCreme and Jinkx Monsoon return for the 9th annual holiday show. Written and directed by BenDeLaCreme, with additional writing by Jinkx Monsoon, the brand new show features over-the-top camp spectacle, side-splitting gags, new songs, thrilling dance numbers and iconic costumes. Dancers include Chloe Albin, Jace Gonzalez, Derrbear, Mr. Babygirl, Ruby Mimosa and Jim Kent.",
-    "url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427774",
-    "event_url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427774",
-    "source_priority": 2,
-    "producer_type": "aggregator",
-    "producer_url": "",
-    "ticket_url": "",
-    "performance_occurrences": [],
-    "id": "8fbcdcf052c071f8",
-    "sources": [
-      "BroadwayWorld Seattle Regional Shows"
-    ],
-    "featured": false
-  },
-  {
-    "title": "The Jinkx & DeLa Holiday Show",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "venue": "Paramount Theatre (Denver)",
-    "producer": "Paramount Theatre (Denver)",
-    "description": "Award-winning comedy icons and drag queen powerhouses BenDeLaCreme and Jinkx Monsoon return for the 9th annual holiday show. Written and directed by BenDeLaCreme, with additional writing by Jinkx Monsoon, the brand new show features over-the-top camp spectacle, side-splitting gags, new songs, thrilling dance numbers and iconic costumes. Dancers include Chloe Albin, Jace Gonzalez, Derrbear, Mr. Babygirl, Ruby Mimosa and Jim Kent.",
-    "url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427773",
-    "event_url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427773",
-    "source_priority": 2,
-    "producer_type": "aggregator",
-    "producer_url": "",
-    "ticket_url": "",
-    "performance_occurrences": [],
-    "id": "b5fa209657a6c597",
-    "sources": [
-      "BroadwayWorld Seattle Regional Shows"
-    ],
-    "featured": false
-  },
-  {
-    "title": "The Jinkx & DeLa Holiday Show",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "venue": "The Astro",
-    "producer": "The Astro",
-    "description": "Award-winning comedy icons and drag queen powerhouses BenDeLaCreme and Jinkx Monsoon return for the 9th annual holiday show. Written and directed by BenDeLaCreme, with additional writing by Jinkx Monsoon, the brand new show features over-the-top camp spectacle, side-splitting gags, new songs, thrilling dance numbers and iconic costumes. Dancers include Chloe Albin, Jace Gonzalez, Derrbear, Mr. Babygirl, Ruby Mimosa and Jim Kent.",
-    "url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427772",
-    "event_url": "https://www.broadwayworld.com/seattle/regional/The-Jinkx-DeLa-Holiday-Show-4427772",
-    "source_priority": 2,
-    "producer_type": "aggregator",
-    "producer_url": "",
-    "ticket_url": "",
-    "performance_occurrences": [],
-    "id": "d8067496864fc305",
-    "sources": [
-      "BroadwayWorld Seattle Regional Shows"
+      "Theatre Puget Sound Community Events Calendar"
     ],
     "featured": false
   }
