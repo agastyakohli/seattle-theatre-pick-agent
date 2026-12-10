@@ -158,7 +158,8 @@ def is_ticketing_host(host):
     host = (host or "").casefold().removeprefix("www.")
     return any(domain in host for domain in (
         "eventbrite.", "ticketmaster.", "showclix.", "brownpapertickets.",
-        "ticketweb.", "tixr.", "universe.com", "etix.com", "seetickets.", "ludus.com", "evvnt.com"
+        "ticketweb.", "tickettailor.com", "ticketleap.com", "tixr.", "universe.com",
+        "etix.com", "seetickets.", "ludus.com", "evvnt.com"
     ))
 
 
@@ -169,6 +170,10 @@ def event_links(event_url, fallback=None, item=None):
     # Preserve a production-specific ticket destination discovered by a parser.
     ticket_url = clean(item.get("ticket_url")) if item is not None else ""
     if ticket_url and not urlparse(ticket_url).netloc:
+        ticket_url = ""
+    # JSON-LD on aggregator pages sometimes labels the aggregator event URL
+    # itself as an offer. That is not a ticket destination.
+    if ticket_url and ticket_url.rstrip("/") == (event_url or "").rstrip("/"):
         ticket_url = ""
     try:
         response = requests.get(event_url, headers=HEADERS, timeout=15)
@@ -234,20 +239,29 @@ def event_links(event_url, fallback=None, item=None):
                     offers = [offers]
                 for offer in offers:
                     if isinstance(offer, dict) and offer.get("url") and not ticket_url:
-                        ticket_url = urljoin(event_url, offer["url"])
+                        offer_url = urljoin(event_url, offer["url"])
+                        offer_host = urlparse(offer_url).netloc.casefold()
+                        event_host = urlparse(event_url).netloc.casefold()
+                        if offer_url.rstrip("/") != event_url.rstrip("/") and (
+                                is_ticketing_host(offer_host) or offer_host != event_host):
+                            ticket_url = offer_url
         page_host = urlparse(event_url).netloc.casefold()
         # TPS labels the producer link "Website:" separately from its anchor.
         # Find that labeled anchor even when the label and link are siblings.
         for label_node in soup.find_all(["h2", "h3", "h4", "strong", "b", "dt", "p", "div"]):
             label_text = clean(label_node.get_text(" ", strip=True)).casefold().strip()
-            if label_text in ("website:", "website"):
+            if label_text == "website" or label_text.startswith("website:"):
+                # TPS may place the link inside the "Website:" heading itself.
                 candidate = label_node.find("a", href=True) or label_node.find_next("a", href=True)
                 if candidate:
                     href = urljoin(event_url, candidate.get("href", ""))
                     host = urlparse(href).netloc.casefold()
-                    if (href.startswith(("http://", "https://")) and host and host != page_host
-                            and not is_ticketing_host(host)):
-                        producer_url = href
+                    if href.startswith(("http://", "https://")) and host and host != page_host:
+                        if is_ticketing_host(host):
+                            if not ticket_url:
+                                ticket_url = href
+                        else:
+                            producer_url = href
                         break
         # Restrict ticket detection to event content so global site/footer links
         # (such as TPS Gregory Awards tickets) cannot be mistaken for this show's tickets.
@@ -264,7 +278,8 @@ def event_links(event_url, fallback=None, item=None):
                     or context.startswith("website:") or context.startswith("website "))
                     and host != page_host and not is_ticketing_host(host)):
                 producer_url = href
-            if not ticket_url and (any(term in host for term in ("eventbrite.", "ticketmaster.", "showclix.", "brownpapertickets.")) or any(term in label for term in ("buy tickets", "get tickets", "tickets"))):
+            if (not ticket_url and host != page_host
+                    and (is_ticketing_host(host) or any(term in label for term in ("buy tickets", "get tickets", "tickets")))):
                 ticket_url = href
         if item is not None and page_description:
             item["description"] = page_description[:MAX_DESCRIPTION_CHARS]
@@ -1339,6 +1354,15 @@ def is_excluded_event(item):
         r"\b(?:executive|finance|governance)\s+committee\b",
     ]
     if any(re.search(pattern, title, re.IGNORECASE) for pattern in governance_meeting_patterns):
+        return True
+
+    # Informal play-reading clubs are community gatherings, not productions.
+    # The wording targets recurring script-evaluation meetups, not staged readings.
+    nonproduction_reading_patterns = [
+        r"\\bcold reads?\\s*/\\s*cold brews?\\b",
+        r"\\bmonthly gathering\\b.{0,180}\\bread(?:ing)? plays\\b.{0,180}\\bpublic house\\b",
+    ]
+    if any(re.search(pattern, combined, re.IGNORECASE) for pattern in nonproduction_reading_patterns):
         return True
 
     # Exclude instructional/participatory listings rather than public performances.
