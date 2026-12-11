@@ -3999,7 +3999,7 @@
   {
     "title": "Seattle Theatre Group Archive",
     "start_date": "2026-11-03",
-    "end_date": "2026-12-22",
+    "end_date": "2026-12-29",
     "performance_dates": [
       "2026-11-03",
       "2026-11-10",
@@ -4008,7 +4008,8 @@
       "2026-12-01",
       "2026-12-08",
       "2026-12-15",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-29"
     ],
     "venue": "Paramount Theatre Tower",
     "producer": "",
@@ -4051,6 +4052,10 @@
       },
       {
         "date": "2026-12-22",
+        "event_url": "https://www.stgpresents.org/events/seattle-theatre-group-archive/"
+      },
+      {
+        "date": "2026-12-29",
         "event_url": "https://www.stgpresents.org/events/seattle-theatre-group-archive/"
       }
     ],
@@ -4786,10 +4791,11 @@
   {
     "title": "Free Paramount Tour",
     "start_date": "2026-11-07",
-    "end_date": "2026-12-05",
+    "end_date": "2027-01-02",
     "performance_dates": [
       "2026-11-07",
-      "2026-12-05"
+      "2026-12-05",
+      "2027-01-02"
     ],
     "venue": "The Paramount Theatre",
     "producer": "",
@@ -4808,6 +4814,10 @@
       },
       {
         "date": "2026-12-05",
+        "event_url": "https://www.stgpresents.org/events/free-paramount-tour/"
+      },
+      {
+        "date": "2027-01-02",
         "event_url": "https://www.stgpresents.org/events/free-paramount-tour/"
       }
     ],
@@ -8690,129 +8700,6 @@
     "featured": false
   },
   {
-    "title": "Madame Kate’s Holiday Treats (Nicely Naughty)",
-    "start_date": "2026-12-10",
-    "end_date": "2027-01-03",
-    "performance_dates": [
-      "2026-12-10",
-      "2026-12-11",
-      "2026-12-14",
-      "2026-12-15",
-      "2026-12-16",
-      "2026-12-17",
-      "2026-12-18",
-      "2026-12-21",
-      "2026-12-22",
-      "2026-12-23",
-      "2026-12-25",
-      "2026-12-26",
-      "2026-12-27",
-      "2026-12-28",
-      "2026-12-29",
-      "2026-12-30",
-      "2026-12-31",
-      "2027-01-01",
-      "2027-01-02",
-      "2027-01-03"
-    ],
-    "venue": "Skylark Cafe",
-    "producer": "Theatre Puget Sound",
-    "description": "Looking for a little holiday heat? Join us for Madame Kate\\'s Holiday Treats, a nicely naughty holiday burlesque cabaret, December 10–12 at 8 PM at Skylark Cafe! Expect a sparkling […] \\n",
-    "url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-10/",
-    "source_priority": 1,
-    "producer_type": "aggregator",
-    "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-03/",
-    "producer_url": "",
-    "ticket_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-10/",
-    "id": "712b615c2a098d98",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-10",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-10/"
-      },
-      {
-        "date": "2026-12-11",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-11/"
-      },
-      {
-        "date": "2026-12-14",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-14/"
-      },
-      {
-        "date": "2026-12-15",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-15/"
-      },
-      {
-        "date": "2026-12-16",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-16/"
-      },
-      {
-        "date": "2026-12-17",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-17/"
-      },
-      {
-        "date": "2026-12-18",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-18/"
-      },
-      {
-        "date": "2026-12-21",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-21/"
-      },
-      {
-        "date": "2026-12-22",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-22/"
-      },
-      {
-        "date": "2026-12-23",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-23/"
-      },
-      {
-        "date": "2026-12-25",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-25/"
-      },
-      {
-        "date": "2026-12-26",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-26/"
-      },
-      {
-        "date": "2026-12-27",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-27/"
-      },
-      {
-        "date": "2026-12-28",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-28/"
-      },
-      {
-        "date": "2026-12-29",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-29/"
-      },
-      {
-        "date": "2026-12-30",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-30/"
-      },
-      {
-        "date": "2026-12-31",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-31/"
-      },
-      {
-        "date": "2027-01-01",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-01/"
-      },
-      {
-        "date": "2027-01-02",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-02/"
-      },
-      {
-        "date": "2027-01-03",
-        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-03/"
-      }
-    ],
-    "sources": [
-      "Theatre Puget Sound Community Events Calendar"
-    ],
-    "featured": true
-  },
-  {
     "title": "Haunted Holiday",
     "start_date": "2026-12-16",
     "end_date": "2026-12-16",
@@ -10886,7 +10773,7 @@
     ],
     "venue": "Resonance Studio Theatre",
     "producer": "Resonance Studio Theatre",
-    "description": "An annual family winter musical and festive holiday celebration inspired by Sergey Kozlov's beloved stories. When a snowstorm keeps Hedgehog and Little Bear indoors before New Year's, the friends are visited by aliens while decorating the Christmas tree. The performance features original music and songs, falling snow, and a beautifully decorated tree.",
+    "description": "We are delighted to welcome children and adults alike to our annual family winter musical performance and festive holiday celebration. This year, the production is inspired by Sergey Kozlov's beloved stories. …A snowstorm rages across the fields throughout the week before New Year's, cove",
     "url": "https://www.resonance-studio.org/events/skazka-ejgek",
     "event_url": "https://www.resonance-studio.org/events/skazka-ejgek",
     "run_start_date": "2026-12-04",
@@ -10894,7 +10781,7 @@
     "source_priority": 2,
     "producer_type": "aggregator",
     "producer_url": "https://www.resonance-studio.org/events/skazka-ejgek",
-    "ticket_url": "",
+    "ticket_url": "https://rst.ludus.com/show_page.php?show_id=200552808&ref=web",
     "verified_schedule_url": "https://www.resonance-studio.org/events",
     "performance_occurrences": [
       {
@@ -10922,7 +10809,7 @@
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
-    "featured": false
+    "featured": true
   },
   {
     "title": "A Snow White Christmas",
@@ -11206,6 +11093,34 @@
     "id": "d8067496864fc305",
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Cold Reads/Cold Brews",
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-09",
+    "performance_dates": [
+      "2026-12-09"
+    ],
+    "venue": "",
+    "producer": "",
+    "description": "",
+    "url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-12-09/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "event_url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-12-09/",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "525adeb41b4c8cea",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-09",
+        "event_url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-12-09/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
     ],
     "featured": false
   },
@@ -12440,26 +12355,121 @@
     "featured": false
   },
   {
-    "title": "Cold Reads/Cold Brews",
-    "start_date": "2026-12-09",
-    "end_date": "2026-12-09",
+    "title": "Madame Kate’s Holiday Treats (Nicely Naughty)",
+    "start_date": "2026-12-10",
+    "end_date": "2027-01-03",
     "performance_dates": [
-      "2026-12-09"
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-03"
     ],
     "venue": "",
     "producer": "",
     "description": "",
-    "url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-12-09/",
+    "url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-03/",
     "source_priority": 1,
     "producer_type": "aggregator",
-    "event_url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-12-09/",
+    "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-03/",
     "producer_url": "",
     "ticket_url": "",
-    "id": "525adeb41b4c8cea",
+    "id": "712b615c2a098d98",
     "performance_occurrences": [
       {
-        "date": "2026-12-09",
-        "event_url": "https://theatrepugetsound.org/event/cold-reads-cold-brews/2026-12-09/"
+        "date": "2026-12-10",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-10/"
+      },
+      {
+        "date": "2026-12-11",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-11/"
+      },
+      {
+        "date": "2026-12-14",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-14/"
+      },
+      {
+        "date": "2026-12-15",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-15/"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-16/"
+      },
+      {
+        "date": "2026-12-17",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-17/"
+      },
+      {
+        "date": "2026-12-18",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-18/"
+      },
+      {
+        "date": "2026-12-21",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-21/"
+      },
+      {
+        "date": "2026-12-22",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-22/"
+      },
+      {
+        "date": "2026-12-23",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-23/"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-25/"
+      },
+      {
+        "date": "2026-12-26",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-26/"
+      },
+      {
+        "date": "2026-12-27",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-27/"
+      },
+      {
+        "date": "2026-12-28",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-28/"
+      },
+      {
+        "date": "2026-12-29",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-29/"
+      },
+      {
+        "date": "2026-12-30",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-30/"
+      },
+      {
+        "date": "2026-12-31",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2026-12-31/"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-01/"
+      },
+      {
+        "date": "2027-01-02",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-02/"
+      },
+      {
+        "date": "2027-01-03",
+        "event_url": "https://theatrepugetsound.org/event/madame-kates-holiday-treats-nicely-naughty/2027-01-03/"
       }
     ],
     "sources": [
