@@ -160,5 +160,13 @@
     "venue": "Resonance Studio Theatre",
     "published_at": "2026-12-11T08:42:16.824693-08:00",
     "url": "https://www.resonance-studio.org/events/skazka-ejgek"
+  },
+  {
+    "production_id": "9b5367776ec21d8e",
+    "title": "Footloose",
+    "producer": "Village Theatre",
+    "venue": "",
+    "published_at": "2026-12-12T08:19:16.064082-08:00",
+    "url": "https://villagetheatre.org/production-programs/kidstage-footloose/"
   }
 ]
