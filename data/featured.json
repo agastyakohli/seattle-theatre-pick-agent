@@ -168,5 +168,13 @@
     "venue": "",
     "published_at": "2026-12-12T08:19:16.064082-08:00",
     "url": "https://villagetheatre.org/production-programs/kidstage-footloose/"
+  },
+  {
+    "production_id": "8bc84127f96c808d",
+    "title": "Improv & Flow: Seattle Center",
+    "producer": "Theatre Puget Sound",
+    "venue": "Theatre Puget Sound",
+    "published_at": "2026-12-13T08:17:31.682384-08:00",
+    "url": "http://luma.com/theimprovplace"
   }
 ]

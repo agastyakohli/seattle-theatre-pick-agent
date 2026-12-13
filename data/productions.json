@@ -2745,13 +2745,13 @@
       "2026-11-08",
       "2026-12-13"
     ],
-    "venue": "",
-    "producer": "",
-    "description": "",
-    "url": "https://theatrepugetsound.org/event/improv-flow-seattle-center/2026-12-13/",
+    "venue": "Theatre Puget Sound",
+    "producer": "Theatre Puget Sound",
+    "description": "View and follow events from The Improv Place on Luma. Events hosted by The Improv Place",
+    "url": "http://luma.com/theimprovplace",
     "source_priority": 1,
     "event_url": "https://theatrepugetsound.org/event/improv-flow-seattle-center/2026-12-13/",
-    "producer_url": "",
+    "producer_url": "http://luma.com/theimprovplace",
     "ticket_url": "",
     "id": "8bc84127f96c808d",
     "performance_occurrences": [
@@ -2767,7 +2767,7 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false,
+    "featured": true,
     "producer_type": "aggregator"
   },
   {
@@ -12474,6 +12474,29 @@
     ],
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Charles Dickens' A Christmas Carol: The Musical",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Princess Theatre",
+    "producer": "Princess Theatre",
+    "description": "Ebenezer Scrooge, a prosperous curmudgeon who values wealth over the happiness of others, is forced to confront his selfish ways when three ghosts lead him through his Past, Present and Future on Christmas Eve. He emerges transformed and spends Christmas reconnecting with those who matter most to him.",
+    "url": "https://www.broadwayworld.com/seattle/regional/Charles-DickensA-Christmas-CarolThe-Musical",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/Charles-DickensA-Christmas-CarolThe-Musical",
+    "run_start_date": "2026-12-11",
+    "run_end_date": "2026-12-20",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "62ea6f82043c7dc8",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
     ],
     "featured": false
   }
