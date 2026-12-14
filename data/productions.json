@@ -341,7 +341,7 @@
     "producer": "ArtsWest",
     "description": "Inspired by classic holiday TV specials and musicals about putting on a musical, witness the birth of a new Seattle theater tradition as four of the city’s most beloved musical theater stars take you on a journey of song, dance, friendship, family, and the true meaning of the holidays.",
     "url": "https://www.artswest.org/events/snowed-in/",
-    "event_url": "https://www.broadwayworld.com/seattle/regional/Snowed-In",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/Snowed-In-4382165",
     "source_priority": 2,
     "producer_url": "https://www.artswest.org/events/snowed-in/",
     "ticket_url": "https://theatrepugetsound.org/event/snowed-in/2026-11-29/",
@@ -2738,39 +2738,6 @@
     "producer_type": "aggregator"
   },
   {
-    "title": "Improv & Flow: Seattle Center",
-    "start_date": "2026-11-08",
-    "end_date": "2026-12-13",
-    "performance_dates": [
-      "2026-11-08",
-      "2026-12-13"
-    ],
-    "venue": "Theatre Puget Sound",
-    "producer": "Theatre Puget Sound",
-    "description": "View and follow events from The Improv Place on Luma. Events hosted by The Improv Place",
-    "url": "http://luma.com/theimprovplace",
-    "source_priority": 1,
-    "event_url": "https://theatrepugetsound.org/event/improv-flow-seattle-center/2026-12-13/",
-    "producer_url": "http://luma.com/theimprovplace",
-    "ticket_url": "",
-    "id": "8bc84127f96c808d",
-    "performance_occurrences": [
-      {
-        "date": "2026-11-08",
-        "event_url": "https://theatrepugetsound.org/event/improv-flow-seattle-center/2026-11-08/"
-      },
-      {
-        "date": "2026-12-13",
-        "event_url": "https://theatrepugetsound.org/event/improv-flow-seattle-center/2026-12-13/"
-      }
-    ],
-    "sources": [
-      "Theatre Puget Sound Community Events Calendar"
-    ],
-    "featured": true,
-    "producer_type": "aggregator"
-  },
-  {
     "title": "St. Luke’s Theatre Company Presents “Working: A Musical”",
     "start_date": "2026-11-13",
     "end_date": "2026-11-22",
@@ -3304,13 +3271,13 @@
     ],
     "venue": "",
     "producer": "",
-    "description": "This magical, puppet-driven musical adaptation of A Christmas Carol transforms Dickens’ beloved tale into a visually stunning world where humans and puppets share the stage. By Leslie Bricusse (book, music, and lyrics); direction and puppets by Matthew Posner. Pay-what-you-choose tickets offered for this performance. Tickets here.",
+    "description": "PWYC performance (Dec. 14) – This fresh adaptation transforms Dickens’ beloved tale into a world where humans and puppets share the stage.",
     "categories": "* Theatre (Plays, Musicals & Opera),Free & Pay What You Choose,Musicals & Opera",
-    "url": "https://www.nwtheatre.org/event/scrooge-puppet-musical-renton-civic-theatre-pwyc-730/",
+    "url": "https://www.rentoncivictheatre.org/shows/scrooge",
     "event_url": "https://www.nwtheatre.org/event/scrooge-puppet-musical-renton-civic-theatre-pwyc-730/",
     "source_priority": 1,
     "producer_url": "",
-    "ticket_url": "",
+    "ticket_url": "https://www.rentoncivictheatre.org/shows/scrooge",
     "id": "63b7561f9c78d564",
     "performance_occurrences": [
       {
@@ -3321,7 +3288,7 @@
     "sources": [
       "NWTheatre Calendar"
     ],
-    "featured": false
+    "featured": true
   },
   {
     "title": "Red @ ArtsWest (West Seattle)",
@@ -6632,8 +6599,8 @@
     "url": "https://villagetheatre.org/mainstage/comefromaway/",
     "event_url": "https://villagetheatre.org/mainstage/comefromaway/",
     "run_end_date": "2027-01-31",
-    "source_priority": 1,
-    "producer_type": "producer",
+    "source_priority": 2,
+    "producer_type": "aggregator",
     "producer_url": "https://villagetheatre.org/mainstage/comefromaway/",
     "ticket_url": "https://villagetheatre.org/mainstage/come-from-away-iss/",
     "id": "084fb52c24feb340",
@@ -10762,15 +10729,9 @@
   },
   {
     "title": "How Hedgehog and Little Bear were visited by Aliens (Performed in Russian)",
-    "start_date": "2026-12-11",
-    "end_date": "2027-01-09",
-    "performance_dates": [
-      "2026-12-11",
-      "2026-12-12",
-      "2026-12-13",
-      "2026-12-30",
-      "2027-01-09"
-    ],
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
     "venue": "Resonance Studio Theatre",
     "producer": "Resonance Studio Theatre",
     "description": "We are delighted to welcome children and adults alike to our annual family winter musical performance and festive holiday celebration. This year, the production is inspired by Sergey Kozlov's beloved stories. …A snowstorm rages across the fields throughout the week before New Year's, cove",
@@ -10783,28 +10744,7 @@
     "producer_url": "https://www.resonance-studio.org/events/skazka-ejgek",
     "ticket_url": "https://rst.ludus.com/show_page.php?show_id=200552808&ref=web",
     "verified_schedule_url": "https://www.resonance-studio.org/events",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-11",
-        "event_url": "https://www.resonance-studio.org/events/skazka-ejgek"
-      },
-      {
-        "date": "2026-12-12",
-        "event_url": "https://www.resonance-studio.org/events/skazka-ejgek"
-      },
-      {
-        "date": "2026-12-13",
-        "event_url": "https://www.resonance-studio.org/events/skazka-ejgek"
-      },
-      {
-        "date": "2026-12-30",
-        "event_url": "https://www.resonance-studio.org/events/skazka-ejgek"
-      },
-      {
-        "date": "2027-01-09",
-        "event_url": "https://www.resonance-studio.org/events/skazka-ejgek"
-      }
-    ],
+    "performance_occurrences": [],
     "id": "00eae8b9f5ae7a77",
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
@@ -11244,6 +11184,29 @@
     ],
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Charles Dickens' A Christmas Carol: The Musical",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Princess Theatre",
+    "producer": "Princess Theatre",
+    "description": "Ebenezer Scrooge, a prosperous curmudgeon who values wealth over the happiness of others, is forced to confront his selfish ways when three ghosts lead him through his Past, Present and Future on Christmas Eve. He emerges transformed and spends Christmas reconnecting with those who matter most to him.",
+    "url": "https://www.broadwayworld.com/seattle/regional/Charles-DickensA-Christmas-CarolThe-Musical",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/Charles-DickensA-Christmas-CarolThe-Musical",
+    "run_start_date": "2026-12-11",
+    "run_end_date": "2026-12-20",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "62ea6f82043c7dc8",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
     ],
     "featured": false
   },
@@ -12478,23 +12441,97 @@
     "featured": false
   },
   {
-    "title": "Charles Dickens' A Christmas Carol: The Musical",
+    "title": "Improv & Flow: Seattle Center",
+    "start_date": "2026-12-13",
+    "end_date": "2026-12-13",
+    "performance_dates": [
+      "2026-12-13"
+    ],
+    "venue": "",
+    "producer": "",
+    "description": "",
+    "url": "https://theatrepugetsound.org/event/improv-flow-seattle-center/2026-12-13/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "event_url": "https://theatrepugetsound.org/event/improv-flow-seattle-center/2026-12-13/",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "8bc84127f96c808d",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-13",
+        "event_url": "https://theatrepugetsound.org/event/improv-flow-seattle-center/2026-12-13/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "R+H Cinderella",
     "start_date": null,
     "end_date": null,
     "performance_dates": [],
-    "venue": "Princess Theatre",
-    "producer": "Princess Theatre",
-    "description": "Ebenezer Scrooge, a prosperous curmudgeon who values wealth over the happiness of others, is forced to confront his selfish ways when three ghosts lead him through his Past, Present and Future on Christmas Eve. He emerges transformed and spends Christmas reconnecting with those who matter most to him.",
-    "url": "https://www.broadwayworld.com/seattle/regional/Charles-DickensA-Christmas-CarolThe-Musical",
-    "event_url": "https://www.broadwayworld.com/seattle/regional/Charles-DickensA-Christmas-CarolThe-Musical",
-    "run_start_date": "2026-12-11",
+    "venue": "Spokane Civic Theatre",
+    "producer": "Spokane Civic Theatre",
+    "description": "The Rodgers & Hammerstein musical reimagines the classic fairy tale with its most treasured songs and a witty, modern book by Douglas Carter Beane. Ella lives under the thumb of her stepmother and stepsisters until a royal ball brings her world together with Prince Topher's. The production is a delightfully reimagined take on a beloved fairy tale.",
+    "url": "https://www.broadwayworld.com/seattle/regional/R-H-Cinderella",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/R-H-Cinderella",
+    "run_start_date": "2026-11-27",
     "run_end_date": "2026-12-20",
     "source_priority": 2,
     "producer_type": "aggregator",
     "producer_url": "",
     "ticket_url": "",
     "performance_occurrences": [],
-    "id": "62ea6f82043c7dc8",
+    "id": "ebb41d951ba85861",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "It's A Wonderful Life: A Live Radio Play",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Spokane Civic Theatre",
+    "producer": "Spokane Civic Theatre",
+    "description": "This beloved American holiday classic comes to life as a live 1940s radio broadcast. An ensemble brings a few dozen characters to the stage as idealistic George Bailey considers ending his life on Christmas Eve. An angel, Clarence, shows him the positive impact he has had on his family and community.",
+    "url": "https://www.broadwayworld.com/seattle/regional/It-s-A-Wonderful-LifeA-Live-Radio-Play-4427138",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/It-s-A-Wonderful-LifeA-Live-Radio-Play-4427138",
+    "run_start_date": "2026-12-04",
+    "run_end_date": "2026-12-20",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "2ed25666b03c8241",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Five Christmases",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Port Angeles Community Playhouse",
+    "producer": "Port Angeles Community Playhouse",
+    "description": "Frances has a plan, and Owen definitely doesn't. Year after year, Christmas keeps bringing them back together through awkward family dinners, disastrous holiday traditions, and unexpected joy. A warm, witty holiday romantic comedy about timing, friendship, and discovering that love is worth the wait.",
+    "url": "https://www.broadwayworld.com/seattle/regional/Five-Christmases",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/Five-Christmases",
+    "run_start_date": "2026-12-04",
+    "run_end_date": "2026-12-20",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "3e72082695149406",
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
