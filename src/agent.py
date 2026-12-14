@@ -153,6 +153,14 @@ def title_tokens(value):
     ignored = {"the", "a", "an", "of", "and", "at", "in", "for", "by"}
     return {word for word in re.findall(r"[a-z0-9]+", clean(value).casefold()) if len(word) > 1 and word not in ignored}
 
+def featured_title_key(value):
+    """Normalize occurrence labels so one production cannot be featured twice."""
+    title = clean(value).casefold()
+    # Calendar feeds append venue and occurrence labels to the production title.
+    title = re.split(r"\\s+@\\s+", title, maxsplit=1)[0]
+    title = re.sub(r"\\([^)]*\\)", " ", title)
+    return re.sub(r"\\s+", " ", re.sub(r"[^a-z0-9]+", " ", title)).strip()
+
 
 def is_ticketing_host(host):
     host = (host or "").casefold().removeprefix("www.")
@@ -1814,9 +1822,9 @@ def main():
         print("RUN-END CROSS-CHECK WARNING:", str(exc))
 
     already = {x.get("production_id") for x in featured}
-    # Title-level suppression preserves historical featured entries across
-    # the identity-key migration from venue-based to producer-based IDs.
-    already_titles = {clean(x.get("title")).casefold() for x in featured if x.get("title")}
+    # Match production titles independently of calendar-added venue and
+    # occurrence labels (e.g. "(matinee)" vs "(pay-what-you-choose)").
+    already_titles = {featured_title_key(x.get("title")) for x in featured if x.get("title")}
     candidates = []
     # One pick per producer within a rolling seven-day window.
     recent_cutoff = datetime.now(TZ).date().toordinal() - 7
@@ -1837,7 +1845,9 @@ def main():
                 recent_producers.add(key)
 
     for p in productions:
-        if p.get("id") in already or clean(p.get("title")).casefold() in already_titles or p.get("featured"):
+        title_key = featured_title_key(p.get("title"))
+        if p.get("id") in already or (title_key and title_key in already_titles) or p.get("featured"):
+            print("SKIPPED ALREADY FEATURED PRODUCTION:", p.get("title", "(untitled)"))
             continue
         # A pick must have a performance explicitly listed for today.
         performance_dates = set(p.get("performance_dates") or [])
