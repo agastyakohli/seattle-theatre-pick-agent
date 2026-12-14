@@ -157,10 +157,9 @@ def featured_title_key(value):
     """Normalize occurrence labels so one production cannot be featured twice."""
     title = clean(value).casefold()
     # Calendar feeds append venue and occurrence labels to the production title.
-    title = re.split(r"\\s+@\\s+", title, maxsplit=1)[0]
-    title = re.sub(r"\\([^)]*\\)", " ", title)
-    return re.sub(r"\\s+", " ", re.sub(r"[^a-z0-9]+", " ", title)).strip()
-
+    title = re.split(r"\s+@\s+", title, maxsplit=1)[0]
+    title = re.sub(r"\([^)]*\)", " ", title)
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9]+", " ", title)).strip()
 
 def is_ticketing_host(host):
     host = (host or "").casefold().removeprefix("www.")
