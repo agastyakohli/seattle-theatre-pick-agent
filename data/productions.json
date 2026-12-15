@@ -7645,7 +7645,7 @@
       "2027-06-06"
     ],
     "run_start_date": "2027-03-23",
-    "run_end_date": "2026-03-08",
+    "run_end_date": "2027-06-06",
     "venue": "",
     "producer": "Village Theatre",
     "description": "",
@@ -10530,7 +10530,7 @@
     "url": "https://www.broadwayworld.com/seattle/regional/Annie-4386913",
     "event_url": "https://www.broadwayworld.com/seattle/regional/Annie-4386913",
     "run_start_date": "2026-11-27",
-    "run_end_date": "2026-12-08",
+    "run_end_date": "2026-12-20",
     "source_priority": 2,
     "producer_type": "aggregator",
     "producer_url": "",
@@ -11211,6 +11211,169 @@
     "featured": false
   },
   {
+    "title": "Improv & Flow: Seattle Center",
+    "start_date": "2026-12-13",
+    "end_date": "2026-12-13",
+    "performance_dates": [
+      "2026-12-13"
+    ],
+    "venue": "",
+    "producer": "",
+    "description": "",
+    "url": "https://theatrepugetsound.org/event/improv-flow-seattle-center/2026-12-13/",
+    "source_priority": 1,
+    "producer_type": "aggregator",
+    "event_url": "https://theatrepugetsound.org/event/improv-flow-seattle-center/2026-12-13/",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "8bc84127f96c808d",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-13",
+        "event_url": "https://theatrepugetsound.org/event/improv-flow-seattle-center/2026-12-13/"
+      }
+    ],
+    "sources": [
+      "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "R+H Cinderella",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Spokane Civic Theatre",
+    "producer": "Spokane Civic Theatre",
+    "description": "The Rodgers & Hammerstein musical reimagines the classic fairy tale with its most treasured songs and a witty, modern book by Douglas Carter Beane. Ella lives under the thumb of her stepmother and stepsisters until a royal ball brings her world together with Prince Topher's. The production is a delightfully reimagined take on a beloved fairy tale.",
+    "url": "https://www.broadwayworld.com/seattle/regional/R-H-Cinderella",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/R-H-Cinderella",
+    "run_start_date": "2026-11-27",
+    "run_end_date": "2026-12-20",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "ebb41d951ba85861",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "It's A Wonderful Life: A Live Radio Play",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Spokane Civic Theatre",
+    "producer": "Spokane Civic Theatre",
+    "description": "This beloved American holiday classic comes to life as a live 1940s radio broadcast. An ensemble brings a few dozen characters to the stage as idealistic George Bailey considers ending his life on Christmas Eve. An angel, Clarence, shows him the positive impact he has had on his family and community.",
+    "url": "https://www.broadwayworld.com/seattle/regional/It-s-A-Wonderful-LifeA-Live-Radio-Play-4427138",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/It-s-A-Wonderful-LifeA-Live-Radio-Play-4427138",
+    "run_start_date": "2026-12-04",
+    "run_end_date": "2026-12-20",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "2ed25666b03c8241",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Five Christmases",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Port Angeles Community Playhouse",
+    "producer": "Port Angeles Community Playhouse",
+    "description": "Frances has a plan, and Owen definitely doesn't. Year after year, Christmas keeps bringing them back together through awkward family dinners, disastrous holiday traditions, and unexpected joy. A warm, witty holiday romantic comedy about timing, friendship, and discovering that love is worth the wait.",
+    "url": "https://www.broadwayworld.com/seattle/regional/Five-Christmases",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/Five-Christmases",
+    "run_start_date": "2026-12-04",
+    "run_end_date": "2026-12-20",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "3e72082695149406",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Join Our Mailing List",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "run_start_date": "2026-11-10",
+    "run_end_date": "2027-01-31",
+    "venue": "",
+    "producer": "Village Theatre",
+    "description": "",
+    "url": "https://villagetheatre.org/production-programs/kidstage-footloose/",
+    "event_url": "https://villagetheatre.org/production-programs/kidstage-footloose/",
+    "producer_url": "https://villagetheatre.org/production-programs/kidstage-footloose/",
+    "source_priority": 1,
+    "producer_type": "producer",
+    "performance_occurrences": [],
+    "id": "d618e069b84a7b7c",
+    "sources": [
+      "Village Theatre See a Show"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Follow Us",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "run_start_date": "2026-11-10",
+    "run_end_date": "2027-01-31",
+    "venue": "",
+    "producer": "Village Theatre",
+    "description": "",
+    "url": "https://villagetheatre.org/production-programs/kidstage-footloose/",
+    "event_url": "https://villagetheatre.org/production-programs/kidstage-footloose/",
+    "producer_url": "https://villagetheatre.org/production-programs/kidstage-footloose/",
+    "source_priority": 1,
+    "producer_type": "producer",
+    "performance_occurrences": [],
+    "id": "9d248fefe0435e4a",
+    "sources": [
+      "Village Theatre See a Show"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Search",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "run_start_date": "2026-11-10",
+    "run_end_date": "2027-01-31",
+    "venue": "",
+    "producer": "Village Theatre",
+    "description": "",
+    "url": "https://villagetheatre.org/production-programs/kidstage-footloose/",
+    "event_url": "https://villagetheatre.org/production-programs/kidstage-footloose/",
+    "producer_url": "https://villagetheatre.org/production-programs/kidstage-footloose/",
+    "source_priority": 1,
+    "producer_type": "producer",
+    "performance_occurrences": [],
+    "id": "c7281216b0310b1d",
+    "sources": [
+      "Village Theatre See a Show"
+    ],
+    "featured": false
+  },
+  {
     "title": "Madame Kate’s Holiday Treats (Nicely Naughty)",
     "start_date": "2026-12-10",
     "end_date": "2027-01-03",
@@ -11725,9 +11888,7 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false,
-    "run_end_date": "2026-10-11",
-    "run_end_source": "NWTheatre 2026 Shows directory"
+    "featured": false
   },
   {
     "title": "Nanay",
@@ -11825,9 +11986,7 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false,
-    "run_end_date": "2026-11-14",
-    "run_end_source": "NWTheatre 2026 Shows directory"
+    "featured": false
   },
   {
     "title": "A Klingon Christmas Carol",
@@ -12113,9 +12272,7 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false,
-    "run_end_date": "2026-12-27",
-    "run_end_source": "NWTheatre 2026 Shows directory"
+    "featured": false
   },
   {
     "title": "THE DUMB WAITER by Harold Pinter",
@@ -12437,103 +12594,6 @@
     ],
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Improv & Flow: Seattle Center",
-    "start_date": "2026-12-13",
-    "end_date": "2026-12-13",
-    "performance_dates": [
-      "2026-12-13"
-    ],
-    "venue": "",
-    "producer": "",
-    "description": "",
-    "url": "https://theatrepugetsound.org/event/improv-flow-seattle-center/2026-12-13/",
-    "source_priority": 1,
-    "producer_type": "aggregator",
-    "event_url": "https://theatrepugetsound.org/event/improv-flow-seattle-center/2026-12-13/",
-    "producer_url": "",
-    "ticket_url": "",
-    "id": "8bc84127f96c808d",
-    "performance_occurrences": [
-      {
-        "date": "2026-12-13",
-        "event_url": "https://theatrepugetsound.org/event/improv-flow-seattle-center/2026-12-13/"
-      }
-    ],
-    "sources": [
-      "Theatre Puget Sound Community Events Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "R+H Cinderella",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "venue": "Spokane Civic Theatre",
-    "producer": "Spokane Civic Theatre",
-    "description": "The Rodgers & Hammerstein musical reimagines the classic fairy tale with its most treasured songs and a witty, modern book by Douglas Carter Beane. Ella lives under the thumb of her stepmother and stepsisters until a royal ball brings her world together with Prince Topher's. The production is a delightfully reimagined take on a beloved fairy tale.",
-    "url": "https://www.broadwayworld.com/seattle/regional/R-H-Cinderella",
-    "event_url": "https://www.broadwayworld.com/seattle/regional/R-H-Cinderella",
-    "run_start_date": "2026-11-27",
-    "run_end_date": "2026-12-20",
-    "source_priority": 2,
-    "producer_type": "aggregator",
-    "producer_url": "",
-    "ticket_url": "",
-    "performance_occurrences": [],
-    "id": "ebb41d951ba85861",
-    "sources": [
-      "BroadwayWorld Seattle Regional Shows"
-    ],
-    "featured": false
-  },
-  {
-    "title": "It's A Wonderful Life: A Live Radio Play",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "venue": "Spokane Civic Theatre",
-    "producer": "Spokane Civic Theatre",
-    "description": "This beloved American holiday classic comes to life as a live 1940s radio broadcast. An ensemble brings a few dozen characters to the stage as idealistic George Bailey considers ending his life on Christmas Eve. An angel, Clarence, shows him the positive impact he has had on his family and community.",
-    "url": "https://www.broadwayworld.com/seattle/regional/It-s-A-Wonderful-LifeA-Live-Radio-Play-4427138",
-    "event_url": "https://www.broadwayworld.com/seattle/regional/It-s-A-Wonderful-LifeA-Live-Radio-Play-4427138",
-    "run_start_date": "2026-12-04",
-    "run_end_date": "2026-12-20",
-    "source_priority": 2,
-    "producer_type": "aggregator",
-    "producer_url": "",
-    "ticket_url": "",
-    "performance_occurrences": [],
-    "id": "2ed25666b03c8241",
-    "sources": [
-      "BroadwayWorld Seattle Regional Shows"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Five Christmases",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "venue": "Port Angeles Community Playhouse",
-    "producer": "Port Angeles Community Playhouse",
-    "description": "Frances has a plan, and Owen definitely doesn't. Year after year, Christmas keeps bringing them back together through awkward family dinners, disastrous holiday traditions, and unexpected joy. A warm, witty holiday romantic comedy about timing, friendship, and discovering that love is worth the wait.",
-    "url": "https://www.broadwayworld.com/seattle/regional/Five-Christmases",
-    "event_url": "https://www.broadwayworld.com/seattle/regional/Five-Christmases",
-    "run_start_date": "2026-12-04",
-    "run_end_date": "2026-12-20",
-    "source_priority": 2,
-    "producer_type": "aggregator",
-    "producer_url": "",
-    "ticket_url": "",
-    "performance_occurrences": [],
-    "id": "3e72082695149406",
-    "sources": [
-      "BroadwayWorld Seattle Regional Shows"
     ],
     "featured": false
   }
