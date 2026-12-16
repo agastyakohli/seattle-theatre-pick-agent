@@ -1757,9 +1757,9 @@ def is_excluded_event(item):
     # Match the stated purpose as well as the gathering format so that a play
     # with a post-show discussion or a social scene in its description survives.
     nonproduction_gathering_patterns = [
-        r"\\b(?:networking|social|community)\\s+(?:mixer|gathering|meetup)\\b",
-        r"\\b(?:a|an|the)\\s+(?:community\\s+)?gathering\\b.{0,250}\\b(?:celebrate|reflect on|share|connect|network)\\b",
-        r"\\b(?:mixer|meetup)\\b.{0,180}\\b(?:network|connect|celebrate|reflect on)\\b",
+        r"\b(?:networking|social|community)\s+(?:mixer|gathering|meetup)\b",
+        r"\b(?:a|an|the)\s+(?:community\s+)?gathering\b.{0,250}\b(?:celebrate|reflect on|share|connect|network)\b",
+        r"\b(?:mixer|meetup)\b.{0,180}\b(?:network|connect|celebrate|reflect on)\b",
     ]
     if any(re.search(pattern, combined, re.IGNORECASE) for pattern in nonproduction_gathering_patterns):
         return True
