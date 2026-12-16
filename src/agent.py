@@ -497,8 +497,7 @@ def parse_seattle_public_theater_page(soup, source):
                 value = clean(str(node))
                 if value:
                     section_text.append(value)
-        card_text = clean(" ".join(section_text))        # Movie-night screenings and unrelated SPT presentations are not theatre productions.        if re.search(r"\bmovie night\b|\bfilm screening\b|\bfilmmaker\b|\bfilm\b", card_text, re.I):            continue        ticket_url = ticket_urls[0] if ticket_urls else ""
-        if not ticket_url:
+        card_text = clean(" ".join(section_text))        # Movie-night screenings and unrelated SPT presentations are not theatre productions.        if re.search(r"\bmovie night\b|\bfilm screening\b|\bfilmmaker\b|\bfilm\b", card_text, re.I):            continue        ticket_url = ticket_urls[0] if ticket_urls else ""        if not ticket_url:
             print("SPT DISCOVERY WITHOUT TICKET LINK:", title, "|", card_text[:180])
             continue
         key = (title.casefold(), ticket_url)
@@ -997,8 +996,7 @@ def extract(source):
                         producer = organizer.get("name", "") if isinstance(organizer, dict) else clean(organizer)                        # Aggregator start/end dates describe a production's run,
                         # not individual showtimes. Keep BroadwayWorld records as                        # discovery leads until an independent source provides
                         # explicit performance dates.                        discovery_only = bool(source.get("discovery_only"))
-                        event_item = {"title":clean(obj["name"]),
-                          "start_date":None if discovery_only else start,
+                        event_item = {"title":clean(obj["name"]),                          "start_date":None if discovery_only else start,
                           "end_date":None if discovery_only else end,
                           "performance_dates":[] if discovery_only else [start],
                           "venue":clean(venue), "producer":clean(producer),
@@ -1497,8 +1495,7 @@ def is_excluded_event(item):
         r"\bpublic\s+meeting\b",
         r"\b(?:town hall|listening session|public hearing)\b",        r"\b(?:executive|finance|governance)\s+committee\b",
     ]
-    if any(re.search(pattern, title, re.IGNORECASE) for pattern in governance_meeting_patterns):
-        return True
+    if any(re.search(pattern, title, re.IGNORECASE) for pattern in governance_meeting_patterns):        return True
 
     # Informal play-reading clubs are community gatherings, not productions.
     # The wording targets recurring script-evaluation meetups, not staged readings.
@@ -1889,7 +1886,7 @@ def main():
         except Exception as exc:
             print("SOURCE ERROR", source["name"], str(exc), file=sys.stderr)
     # Resolve aggregator leads against official show/ticket calendars before selection.
-    discovery_sources = {"BroadwayWorld Seattle Regional Shows", "Village Theatre See a Show", "ArtsWest All Events"}
+    discovery_sources = {"BroadwayWorld Seattle Regional Shows", "Village Theatre See a Show", "ArtsWest All Events", "Seattle Rep on TeenTix", "Intiman Theatre Official Productions", "Seattle Small Theatre Companies Directory"}
     discovery_leads = [item for item in found if item.get("source") in discovery_sources]
     verified_leads = 0
     discovery_leads.sort(key=lambda item: (
@@ -1997,8 +1994,7 @@ def main():
             and rule.get("date") == today
             for rule in CFG.get("exclude_occurrences", [])
         )
-        if excluded_occurrence:
-            print("SKIPPED INVALIDATED CALENDAR OCCURRENCE:", p.get("title"), "-", today)
+        if excluded_occurrence:            print("SKIPPED INVALIDATED CALENDAR OCCURRENCE:", p.get("title"), "-", today)
             continue
         # Reject stale calendar occurrences only when an independent directory
         # explicitly confirms that the production closed before today.
