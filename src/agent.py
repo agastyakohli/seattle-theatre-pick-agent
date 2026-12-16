@@ -497,8 +497,7 @@ def parse_seattle_public_theater_page(soup, source):
                 value = clean(str(node))
                 if value:
                     section_text.append(value)
-        card_text = clean(" ".join(section_text))        # Movie-night screenings and unrelated SPT presentations are not theatre productions.        if re.search(r"\bmovie night\b|\bfilm screening\b|\bfilmmaker\b|\bfilm\b", card_text, re.I):            continue        ticket_url = ticket_urls[0] if ticket_urls else ""        if not ticket_url:
-            print("SPT DISCOVERY WITHOUT TICKET LINK:", title, "|", card_text[:180])
+        card_text = clean(" ".join(section_text))        # Movie-night screenings and unrelated SPT presentations are not theatre productions.        if re.search(r"\bmovie night\b|\bfilm screening\b|\bfilmmaker\b|\bfilm\b", card_text, re.I):            continue        ticket_url = ticket_urls[0] if ticket_urls else ""        if not ticket_url:            print("SPT DISCOVERY WITHOUT TICKET LINK:", title, "|", card_text[:180])
             continue
         key = (title.casefold(), ticket_url)
         if key in seen:
@@ -946,6 +945,18 @@ def extract(source):
         results = parse_showout_listing_page(soup, source)
         diagnostic["showout_discoveries"] = len(results)
         return {"productions": results, "diagnostic": diagnostic}
+    if source.get("parser") == "community_theater":
+        results = parse_community_theater_directory(soup, source)
+        diagnostic["community_theatre_discoveries"] = len(results)
+        return {"productions": results, "diagnostic": diagnostic}
+    if source.get("parser") == "teentix_venue":
+        results = parse_teentix_venue_page(soup, source)
+        diagnostic["teentix_discoveries"] = len(results)
+        return {"productions": results, "diagnostic": diagnostic}
+    if source.get("parser") == "intiman_home":
+        results = parse_intiman_home(soup, source)
+        diagnostic["intiman_discoveries"] = len(results)
+        return {"productions": results, "diagnostic": diagnostic}
     if source["name"] == "NWTheatre Calendar":
         feed_url = "https://www.nwtheatre.org/"
         feed_response = requests.get(
@@ -997,8 +1008,7 @@ def extract(source):
                         # not individual showtimes. Keep BroadwayWorld records as                        # discovery leads until an independent source provides
                         # explicit performance dates.                        discovery_only = bool(source.get("discovery_only"))
                         event_item = {"title":clean(obj["name"]),                          "start_date":None if discovery_only else start,
-                          "end_date":None if discovery_only else end,
-                          "performance_dates":[] if discovery_only else [start],
+                          "end_date":None if discovery_only else end,                          "performance_dates":[] if discovery_only else [start],
                           "venue":clean(venue), "producer":clean(producer),
                           "description":clean(obj.get("description"))[:MAX_DESCRIPTION_CHARS],
                           "url":link, "event_url":link, "source":source["name"]}
@@ -1131,6 +1141,192 @@ def village_official_show_url(title, soup, card, source_url):
         if village_title_key(anchor.get_text(" ", strip=True)) == target and target:
             return href
     return ""
+
+
+def explicit_occurrences_from_text(value, require_time=False):
+    """Parse explicitly dated calendar entries; never convert a run range into performances."""
+    text_value = clean(value).replace("\u00a0", " ")
+    month_names = r"(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)"
+    pattern = re.compile(
+        rf"\b(?:(Mon|Tue|Wed|Thu|Fri|Sat|Sun)(?:day)?[,]?\s+)?"
+        rf"(?P<month>{month_names})\s+(?P<day>\d{{1,2}})(?:st|nd|rd|th)?"
+        rf"(?:,?\s*(?P<year>20\d{{2}}))?"
+        rf"(?:[,]?\s+(?P<time>\d{{1,2}}(?::\d{{2}})?\s*(?:am|pm)))?",
+        re.IGNORECASE)
+    today = datetime.now(TZ).date()
+    results = []
+    for match in pattern.finditer(text_value):
+        weekday = (match.group(1) or "").lower()[:3]
+        time_value = clean(match.group("time"))
+        if require_time and not time_value:
+            continue
+        month = dateparser.parse(match.group("month")).month
+        day = int(match.group("day"))
+        explicit_year = int(match.group("year")) if match.group("year") else None
+        years = [explicit_year] if explicit_year else [today.year, today.year + 1]
+        chosen = None
+        for year in years:
+            try:
+                candidate = date(year, month, day)
+            except ValueError:
+                continue
+            if weekday and candidate.strftime("%a").lower() != weekday:
+                continue
+            if candidate >= today:
+                chosen = candidate
+                break
+        if chosen:
+            results.append({"date": chosen.isoformat(), "time": time_value})
+    unique = {}
+    for occurrence in results:
+        unique[(occurrence["date"], occurrence["time"])] = occurrence
+    return list(unique.values())
+
+
+def parse_community_theater_directory(soup, source):
+    """Parse exact dated listings from the Seattle community-theatre directory."""
+    results, seen = [], set()
+    for heading in soup.select("h2, h3, h4"):
+        title = clean(heading.get_text(" ", strip=True))
+        if not title or title.casefold() in {"now playing in seattle", "coming soon"}:
+            continue
+        card = None
+        for ancestor in heading.parents:
+            if getattr(ancestor, "name", "") in ("body", "html"):
+                break
+            card_text = clean(ancestor.get_text(" ", strip=True))
+            if 100 <= len(card_text) <= 3500 and "Dates" in card_text and "Where" in card_text:
+                card = ancestor
+                break
+        if not card:
+            continue
+        card_text = clean(card.get_text(" ", strip=True))
+        occurrences = explicit_occurrences_from_text(card_text, require_time=True)
+        if not occurrences:
+            continue
+        anchors = card.select("a[href]")
+        about_url = ""
+        ticket_url = ""
+        producer = ""
+        for anchor in anchors:
+            label = clean(anchor.get_text(" ", strip=True))
+            href = urljoin(source["url"], anchor.get("href", ""))
+            folded = label.casefold()
+            if "about the show" in folded:
+                about_url = href
+            elif "get tickets" in folded or folded == "tickets":
+                ticket_url = href
+            elif label and not producer and len(label) < 90:
+                producer = label
+        if not about_url and not ticket_url:
+            continue
+        venue = ""
+        if "Where" in card_text:
+            venue = clean(card_text.split("Where", 1)[1].split("Tickets", 1)[0])
+        description = ""
+        if title in card_text:
+            description = card_text.split(title, 1)[1].split("Dates", 1)[0]
+        key = (title.casefold(), tuple(x["date"] for x in occurrences))
+        if key in seen:
+            continue
+        seen.add(key)
+        results.append({
+            "title": title, "start_date": min(x["date"] for x in occurrences),
+            "end_date": max(x["date"] for x in occurrences),
+            "performance_dates": sorted({x["date"] for x in occurrences}),
+            "performance_occurrences": occurrences, "venue": venue,
+            "producer": producer, "description": description[:MAX_DESCRIPTION_CHARS],
+            "url": source["url"], "event_url": source["url"],
+            "producer_url": about_url, "ticket_url": ticket_url,
+            "source": source["name"]})
+    print("COMMUNITY THEATRE DIRECTORY:", len(results), "productions with explicit dated performances")
+    return results
+
+
+def parse_teentix_venue_page(soup, source):
+    """Parse venue-specific TeenTix listings that publish weekday/date schedules."""
+    results, seen = [], set()
+    for heading in soup.select("h2, h3, h4"):
+        title = clean(heading.get_text(" ", strip=True))
+        if not title or title.casefold() in {"upcoming events", "partners"}:
+            continue
+        card = None
+        for ancestor in heading.parents:
+            if getattr(ancestor, "name", "") in ("body", "html"):
+                break
+            card_text = clean(ancestor.get_text(" ", strip=True))
+            if 35 <= len(card_text) <= 1600 and re.search(r"\b(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun),?\s+", card_text, re.I):
+                card = ancestor
+                break
+        if not card:
+            continue
+        card_text = clean(card.get_text(" ", strip=True))
+        occurrences = explicit_occurrences_from_text(card_text, require_time=False)
+        if not occurrences:
+            continue
+        title_anchor = heading.find("a", href=True) or heading.find_parent("a", href=True)
+        event_url = urljoin(source["url"], title_anchor.get("href", "")) if title_anchor else source["url"]
+        key = (title.casefold(), tuple(x["date"] for x in occurrences))
+        if key in seen:
+            continue
+        seen.add(key)
+        results.append({
+            "title": title, "start_date": min(x["date"] for x in occurrences),
+            "end_date": max(x["date"] for x in occurrences),
+            "performance_dates": sorted({x["date"] for x in occurrences}),
+            "performance_occurrences": occurrences,
+            "venue": "Seattle Rep", "producer": source.get("producer", "Seattle Rep"),
+            "description": card_text[:MAX_DESCRIPTION_CHARS],
+            "url": event_url, "event_url": event_url, "source": source["name"]})
+    print("TEENTIX VENUE SCHEDULE:", len(results), "productions with explicit dates")
+    return results
+
+
+def parse_intiman_home(soup, source):
+    """Discover Intiman show pages; their run ranges are leads, not performance dates."""
+    results, seen = [], set()
+    for heading in soup.select("h2, h3, h4"):
+        title = clean(heading.get_text(" ", strip=True))
+        if not title or title.casefold() in {"theatre", "everyone", "2026-27 season", "get tickets now"}:
+            continue
+        card = None
+        for ancestor in heading.parents:
+            if getattr(ancestor, "name", "") in ("body", "html"):
+                break
+            card_text = clean(ancestor.get_text(" ", strip=True))
+            start, end = parse_village_run_dates(card_text)
+            if 70 <= len(card_text) <= 2600 and start and end:
+                card = ancestor
+                break
+        if not card:
+            continue
+        card_text = clean(card.get_text(" ", strip=True))
+        start, end = parse_village_run_dates(card_text)
+        if not start or not end or date.fromisoformat(end) < datetime.now(TZ).date():
+            continue
+        show_anchor = None
+        ticket_anchor = None
+        for anchor in card.select("a[href]"):
+            label = clean(anchor.get_text(" ", strip=True)).casefold()
+            href = urljoin(source["url"], anchor.get("href", ""))
+            if title.casefold() in label:
+                show_anchor = href
+            elif "buy tickets" in label:
+                ticket_anchor = href
+        show_url = show_anchor or source["url"]
+        key = (title.casefold(), show_url)
+        if key in seen:
+            continue
+        seen.add(key)
+        results.append({
+            "title": title, "start_date": None, "end_date": None,
+            "performance_dates": [], "run_start_date": start, "run_end_date": end,
+            "venue": "", "producer": "Intiman Theatre",
+            "description": card_text[:MAX_DESCRIPTION_CHARS],
+            "url": show_url, "event_url": show_url, "producer_url": show_url,
+            "ticket_url": ticket_anchor or "", "source": source["name"]})
+    print("INTIMAN OFFICIAL DISCOVERIES:", len(results))
+    return results
 
 
 def parse_village_theatre_discovery_page(soup, source):
@@ -1497,8 +1693,7 @@ def is_excluded_event(item):
     ]
     if any(re.search(pattern, title, re.IGNORECASE) for pattern in governance_meeting_patterns):        return True
 
-    # Informal play-reading clubs are community gatherings, not productions.
-    # The wording targets recurring script-evaluation meetups, not staged readings.
+    # Informal play-reading clubs are community gatherings, not productions.    # The wording targets recurring script-evaluation meetups, not staged readings.
     nonproduction_reading_patterns = [
         r"\bcold reads?\s*/\s*cold brews?\b",
         r"\bmonthly gathering\b.{0,180}\bread(?:ing)? plays\b.{0,180}\bpublic house\b",
@@ -1997,8 +2192,7 @@ def main():
         if excluded_occurrence:            print("SKIPPED INVALIDATED CALENDAR OCCURRENCE:", p.get("title"), "-", today)
             continue
         # Reject stale calendar occurrences only when an independent directory
-        # explicitly confirms that the production closed before today.
-        if p.get("run_end_source") == "NWTheatre 2026 Shows directory" and p.get("run_end_date") and p["run_end_date"] < today:
+        # explicitly confirms that the production closed before today.        if p.get("run_end_source") == "NWTheatre 2026 Shows directory" and p.get("run_end_date") and p["run_end_date"] < today:
             print("SKIPPED CLOSED PRODUCTION:", p.get("title"), "- run ended", p["run_end_date"])
             continue
         if is_excluded_event(p):
