@@ -497,8 +497,7 @@ def parse_seattle_public_theater_page(soup, source):
                 value = clean(str(node))
                 if value:
                     section_text.append(value)
-        card_text = clean(" ".join(section_text))        # Movie-night screenings and unrelated SPT presentations are not theatre productions.        if re.search(r"\bmovie night\b|\bfilm screening\b|\bfilmmaker\b|\bfilm\b", card_text, re.I):            continue        ticket_url = ticket_urls[0] if ticket_urls else ""        if not ticket_url:            print("SPT DISCOVERY WITHOUT TICKET LINK:", title, "|", card_text[:180])
-            continue
+        card_text = clean(" ".join(section_text))        # Movie-night screenings and unrelated SPT presentations are not theatre productions.        if re.search(r"\bmovie night\b|\bfilm screening\b|\bfilmmaker\b|\bfilm\b", card_text, re.I):            continue        ticket_url = ticket_urls[0] if ticket_urls else ""        if not ticket_url:            print("SPT DISCOVERY WITHOUT TICKET LINK:", title, "|", card_text[:180])            continue
         key = (title.casefold(), ticket_url)
         if key in seen:
             continue
@@ -997,8 +996,7 @@ def extract(source):
                 if any("Event" in t for t in types):
                     location = obj.get("location") or {}
                     venue = location.get("name", "") if isinstance(location, dict) else clean(location)
-                    start = parse_date(obj.get("startDate"))
-                    end = parse_date(obj.get("endDate")) or start
+                    start = parse_date(obj.get("startDate"))                    end = parse_date(obj.get("endDate")) or start
                     link = urljoin(source["url"], obj.get("url") or source["url"])
                     if obj.get("name") and start:
                         organizer = obj.get("organizer") or obj.get("producer") or {}
@@ -1160,7 +1158,7 @@ def explicit_occurrences_from_text(value, require_time=False):
         time_value = clean(match.group("time"))
         if require_time and not time_value:
             continue
-        month = dateparser.parse(match.group("month")).month
+        month = {"jan":1,"feb":2,"mar":3,"apr":4,"may":5,"jun":6,"jul":7,"aug":8,"sep":9,"oct":10,"nov":11,"dec":12}[match.group("month")[:3].lower()]
         day = int(match.group("day"))
         explicit_year = int(match.group("year")) if match.group("year") else None
         years = [explicit_year] if explicit_year else [today.year, today.year + 1]
@@ -1497,8 +1495,7 @@ def verify_village_theatre_schedule(item, producer_page=""):
     item["verified_schedule_url"] = next(iter(verified.values()))
     print("VILLAGE SCHEDULE VERIFY: VERIFIED", clean(item.get("title")),
           "| dates:", ", ".join(sorted(verified)),
-          "| producer:", official_url, "| calendar:", item["verified_schedule_url"])
-    return [{"date": day, "event_url": official_url} for day in sorted(verified)]
+          "| producer:", official_url, "| calendar:", item["verified_schedule_url"])    return [{"date": day, "event_url": official_url} for day in sorted(verified)]
 
 
 def verify_discovery_schedule(item):
@@ -1997,8 +1994,7 @@ def main():
         token = os.environ.get("FB_PAGE_ACCESS_TOKEN")
         if not page_id or not token:
             raise RuntimeError("Missing FB_PAGE_ID or FB_PAGE_ACCESS_TOKEN secrets")
-        version = os.environ.get("META_GRAPH_VERSION", "v27.0")
-        response = requests.get("https://graph.facebook.com/" + version + "/" + page_id,
+        version = os.environ.get("META_GRAPH_VERSION", "v27.0")        response = requests.get("https://graph.facebook.com/" + version + "/" + page_id,
             params={"fields": "id,name", "access_token": token}, timeout=30)
         response.raise_for_status()
         page = response.json()
