@@ -24,6 +24,25 @@
       "parser": "seattle_public_theater"
     },
     {
+      "name": "5th Avenue Theatre Performance Calendar",
+      "url": "https://my.5thavenue.org/events",
+      "type": "html",
+      "enabled": true,
+      "priority": 1,
+      "producer": "5th Avenue Theatre",
+      "producer_type": "producer"
+    },
+    {
+      "name": "ArtsWest All Events",
+      "url": "https://www.artswest.org/events/",
+      "type": "html",
+      "enabled": true,
+      "priority": 1,
+      "producer": "ArtsWest",
+      "producer_type": "producer",
+      "discovery_only": true
+    },
+    {
       "name": "Taproot Theatre Performances",
       "url": "https://taproottheatre.org/performances/",
       "type": "html",
