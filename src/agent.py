@@ -1822,6 +1822,12 @@ def music_event_exclusion_reason(item):
     if re.search(r"\bconcerts?\b", title, re.IGNORECASE):
         return "event title identifies a concert"
 
+    # Instrumental ensembles and brass bands are concert presenters, not theatre
+    # productions. Use ensemble type as a signal rather than excluding every
+    # event whose title or description merely mentions a band or music.
+    if re.search(r"\b(?:brass|wind|marching|concert) bands?\b", title + " " + description, re.IGNORECASE):
+        return "event title/description identifies a band concert"
+
     music_description_patterns = [
         r"\bsinger[- ]songwriter\b",
         r"\blive music(?: performance| event| show)?\b",
