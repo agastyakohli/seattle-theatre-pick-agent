@@ -501,7 +501,10 @@ def parse_seattle_public_theater_page(soup, source):
         # Movie-night screenings and unrelated SPT presentations are not theatre productions.
         if re.search(r"\bmovie night\b|\bfilm screening\b|\bfilmmaker\b|\bfilm\b", card_text, re.I):
             continue
-        ticket_url = ticket_urls[0] if ticket_urls else ""        if not ticket_url:            print("SPT DISCOVERY WITHOUT TICKET LINK:", title, "|", card_text[:180])            continue
+        ticket_url = ticket_urls[0] if ticket_urls else ""
+        if not ticket_url:
+            print("SPT DISCOVERY WITHOUT TICKET LINK:", title, "|", card_text[:180])
+            continue
         key = (title.casefold(), ticket_url)
         if key in seen:
             continue
@@ -1690,15 +1693,20 @@ def is_excluded_event(item):
 
     # Governance and administrative meetings are calendar events, not productions.
     # Keep this title-scoped so a play mentioning a meeting is not rejected.
-    governance_meeting_patterns = [        r"\bboard\s+(?:of\s+directors\s+)?meeting\b",
+    governance_meeting_patterns = [
+        r"\bboard\s+(?:of\s+directors\s+)?meeting\b",
         r"\b(?:committee|task force|membership|members)\s+meeting\b",
-        r"\bannual\s+(?:general\s+)?meeting\b",        r"\b(?:general|special)\s+membership\s+meeting\b",
+        r"\bannual\s+(?:general\s+)?meeting\b",
+        r"\b(?:general|special)\s+membership\s+meeting\b",
         r"\bpublic\s+meeting\b",
-        r"\b(?:town hall|listening session|public hearing)\b",        r"\b(?:executive|finance|governance)\s+committee\b",
+        r"\b(?:town hall|listening session|public hearing)\b",
+        r"\b(?:executive|finance|governance)\s+committee\b",
     ]
-    if any(re.search(pattern, title, re.IGNORECASE) for pattern in governance_meeting_patterns):        return True
+    if any(re.search(pattern, title, re.IGNORECASE) for pattern in governance_meeting_patterns):
+        return True
 
-    # Informal play-reading clubs are community gatherings, not productions.    # The wording targets recurring script-evaluation meetups, not staged readings.
+    # Informal play-reading clubs are community gatherings, not productions.
+    # The wording targets recurring script-evaluation meetups, not staged readings.
     nonproduction_reading_patterns = [
         r"\bcold reads?\s*/\s*cold brews?\b",
         r"\bmonthly gathering\b.{0,180}\bread(?:ing)? plays\b.{0,180}\bpublic house\b",
@@ -2195,7 +2203,8 @@ def main():
             and rule.get("date") == today
             for rule in CFG.get("exclude_occurrences", [])
         )
-        if excluded_occurrence:            print("SKIPPED INVALIDATED CALENDAR OCCURRENCE:", p.get("title"), "-", today)
+        if excluded_occurrence:
+            print("SKIPPED INVALIDATED CALENDAR OCCURRENCE:", p.get("title"), "-", today)
             continue
         # Reject stale calendar occurrences only when an independent directory
         # explicitly confirms that the production closed before today.
