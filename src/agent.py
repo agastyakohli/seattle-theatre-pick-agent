@@ -1341,7 +1341,8 @@ def parse_intiman_home(soup, source):
 def parse_village_theatre_discovery_page(soup, source):
     """Discover current Village Theatre productions; run ranges are not performance dates."""
     allowed_sections = {
-        "mainstage theater", "village theatre presents", "student-performed productions"}    section = ""
+        "mainstage theater", "village theatre presents", "student-performed productions"}
+    section = ""
     results = []
     seen = set()
     today = datetime.now(TZ).date()
@@ -1506,7 +1507,8 @@ def verify_village_theatre_schedule(item, producer_page=""):
     item["verified_schedule_url"] = next(iter(verified.values()))
     print("VILLAGE SCHEDULE VERIFY: VERIFIED", clean(item.get("title")),
           "| dates:", ", ".join(sorted(verified)),
-          "| producer:", official_url, "| calendar:", item["verified_schedule_url"])    return [{"date": day, "event_url": official_url} for day in sorted(verified)]
+          "| producer:", official_url, "| calendar:", item["verified_schedule_url"])
+    return [{"date": day, "event_url": official_url} for day in sorted(verified)]
 
 
 def verify_discovery_schedule(item):
