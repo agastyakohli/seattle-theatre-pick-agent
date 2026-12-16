@@ -34,6 +34,24 @@
       "parser": "taproot_theatre"
     },
     {
+      "name": "Showout Seattle Daily",
+      "url": "https://showout.ai/seattle/{today}",
+      "type": "html",
+      "enabled": true,
+      "priority": 2,
+      "producer_type": "aggregator",
+      "parser": "showout"
+    },
+    {
+      "name": "Showout Greenwood (Taproot backup)",
+      "url": "https://showout.ai/seattle/greenwood",
+      "type": "html",
+      "enabled": true,
+      "priority": 2,
+      "producer_type": "aggregator",
+      "parser": "showout"
+    },
+    {
       "name": "Theatre Puget Sound Community Events Calendar",
       "url": "https://theatrepugetsound.org/community-events-calendar/",
       "type": "html",
