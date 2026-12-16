@@ -7239,23 +7239,31 @@
   },
   {
     "title": "The Wizard of Oz",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
     "venue": "The 5th Avenue Theatre",
     "producer": "The 5th Avenue Theatre",
     "description": "The Wizard of Oz runs November 27 through December 27, 2026 at The 5th Avenue Theatre in Seattle as part of the theatre's 2026/27 season. The production is one of five shows in a season that also includes A Chorus Line, Operation Mincemeat: A New Musical, Alice in Neverland, and Maybe Happy Ending. Additional casting and creative team details have not yet been announced.",
-    "url": "https://www.broadwayworld.com/seattle/regional/The-Wizard-of-Oz-4368986",
+    "url": "https://www.5thavenue.org/shows/2026-27/the-wizard-of-oz/",
     "event_url": "https://www.broadwayworld.com/seattle/regional/The-Wizard-of-Oz-4368986",
     "run_end_date": "2026-12-27",
     "source_priority": 2,
     "producer_type": "aggregator",
     "producer_url": "",
-    "ticket_url": "",
+    "ticket_url": "https://www.5thavenue.org/shows/2026-27/the-wizard-of-oz/",
     "id": "6052f61233238ec0",
-    "performance_occurrences": [],
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/the-wizard-of-oz-the-5th-avenue-theatre-2026-12-16-40904"
+      }
+    ],
     "sources": [
-      "BroadwayWorld Seattle Regional Shows"
+      "BroadwayWorld Seattle Regional Shows",
+      "Showout Seattle Daily"
     ],
     "featured": false,
     "run_end_source": "NWTheatre 2026 Shows directory"
@@ -7645,7 +7653,7 @@
       "2027-06-06"
     ],
     "run_start_date": "2027-03-23",
-    "run_end_date": "2026-03-08",
+    "run_end_date": "2027-06-06",
     "venue": "",
     "producer": "Village Theatre",
     "description": "",
@@ -8541,13 +8549,13 @@
     ],
     "venue": "Seattle Public Theater",
     "producer": "Seattle Public Theater",
-    "description": "Ghostly Christmas stories written by and read aloud by Seattle’s own author/actors Kelleen Conway and Scot Augustson. Add to that “Ebenezer”, a Seussian adaptation of “A Christmas Carol”, read aloud […] \\n",
-    "url": "https://app.arts-people.com/?show=326700",
-    "event_url": "https://www.seattlepublictheater.org/current-season",
+    "description": "Current Season at Seattle Public Theater!",
+    "url": "https://www.seattlepublictheater.org/current-season",
+    "event_url": "https://showout.ai/events/haunted-holiday-seattle-public-theater-2026-12-16-32282",
     "run_start_date": "2026-12-16",
     "run_end_date": "2026-12-17",
-    "source_priority": 1,
-    "producer_type": "producer",
+    "source_priority": 2,
+    "producer_type": "aggregator",
     "producer_url": "https://www.seattlepublictheater.org/current-season",
     "ticket_url": "https://app.arts-people.com/?show=326700",
     "id": "12689384a804529b",
@@ -8559,13 +8567,18 @@
       {
         "date": "2026-12-16",
         "event_url": "https://www.seattlepublictheater.org/current-season"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/haunted-holiday-seattle-public-theater-2026-12-16-32282"
       }
     ],
     "sources": [
       "Theatre Puget Sound Community Events Calendar",
-      "Seattle Public Theater Current Season"
+      "Seattle Public Theater Current Season",
+      "Showout Seattle Daily"
     ],
-    "featured": false
+    "featured": true
   },
   {
     "title": "It’s Cold Inside: A Holiday One-Act Play",
@@ -10530,7 +10543,7 @@
     "url": "https://www.broadwayworld.com/seattle/regional/Annie-4386913",
     "event_url": "https://www.broadwayworld.com/seattle/regional/Annie-4386913",
     "run_start_date": "2026-11-27",
-    "run_end_date": "2026-12-08",
+    "run_end_date": "2026-12-20",
     "source_priority": 2,
     "producer_type": "aggregator",
     "producer_url": "",
@@ -11460,15 +11473,16 @@
   {
     "title": "Festive Flavors of Pike Place Market: Holiday Food Tour",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
+    "end_date": "2026-12-16",
     "performance_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "venue": "Pike Place Market",
     "producer": "",
     "description": "A food tour of Pike Place Market during the holidays, with festive bites inspired by vendor traditions and stories from the artisans.",
     "url": "https://www.pikeplacemarket.org/events-calendar/festive-flavors-of-pike-place-market-holiday-food-tour-3/",
-    "event_url": "https://showout.ai/events/festive-flavors-of-pike-place-market-holiday-food-tour-pike-place-market-2026-12-15-329462",
+    "event_url": "https://showout.ai/events/festive-flavors-of-pike-place-market-holiday-food-tour-pike-place-market-2026-12-16-329466",
     "producer_url": "",
     "ticket_url": "https://www.pikeplacemarket.org/events-calendar/festive-flavors-of-pike-place-market-holiday-food-tour-3/",
     "producer_type": "aggregator",
@@ -11478,6 +11492,10 @@
       {
         "date": "2026-12-15",
         "event_url": "https://showout.ai/events/festive-flavors-of-pike-place-market-holiday-food-tour-pike-place-market-2026-12-15-329462"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/festive-flavors-of-pike-place-market-holiday-food-tour-pike-place-market-2026-12-16-329466"
       }
     ],
     "sources": [
@@ -11488,15 +11506,16 @@
   {
     "title": "Halo: The Great Journey",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
+    "end_date": "2026-12-16",
     "performance_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "venue": "MoPOP",
     "producer": "",
     "description": "MoPOP's Halo: The Great Journey artifact spotlight shows rare objects from 25 years of the franchise, including armor, artwork, collectibles, and gaming…",
-    "url": "https://showout.ai/events/halo-the-great-journey-mopop-2026-12-15-331867",
-    "event_url": "https://showout.ai/events/halo-the-great-journey-mopop-2026-12-15-331867",
+    "url": "https://showout.ai/events/halo-the-great-journey-mopop-2026-12-16-335415",
+    "event_url": "https://showout.ai/events/halo-the-great-journey-mopop-2026-12-16-335415",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -11506,6 +11525,10 @@
       {
         "date": "2026-12-15",
         "event_url": "https://showout.ai/events/halo-the-great-journey-mopop-2026-12-15-331867"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/halo-the-great-journey-mopop-2026-12-16-335415"
       }
     ],
     "sources": [
@@ -11604,17 +11627,18 @@
   {
     "title": "Gingerbread Afternoon Tea",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
+    "end_date": "2026-12-16",
     "performance_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "venue": "Fairmont Olympic Hotel, Seattle",
     "producer": "",
     "description": "The Fairmont Olympic Hotel serves a festive afternoon tea with savory sandwiches, pastries, scones, a holiday dessert cart, and gingerbread treats,…",
-    "url": "https://showout.ai/events/gingerbread-afternoon-tea-fairmont-olympic-hotel-seattle-2026-12-15-256253",
-    "event_url": "https://showout.ai/events/gingerbread-afternoon-tea-fairmont-olympic-hotel-seattle-2026-12-15-256253",
+    "url": "https://www.fairmont.com/en/hotels/seattle/fairmont-olympic-hotel/holiday-season-in-seattle---fairmont-olympic-hotel.html",
+    "event_url": "https://showout.ai/events/gingerbread-afternoon-tea-fairmont-olympic-hotel-seattle-2026-12-16-258454",
     "producer_url": "",
-    "ticket_url": "",
+    "ticket_url": "https://www.fairmont.com/en/hotels/seattle/fairmont-olympic-hotel/holiday-season-in-seattle---fairmont-olympic-hotel.html",
     "producer_type": "aggregator",
     "source_priority": 2,
     "id": "27be5432d21c830b",
@@ -11622,6 +11646,10 @@
       {
         "date": "2026-12-15",
         "event_url": "https://showout.ai/events/gingerbread-afternoon-tea-fairmont-olympic-hotel-seattle-2026-12-15-256253"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/gingerbread-afternoon-tea-fairmont-olympic-hotel-seattle-2026-12-16-258454"
       }
     ],
     "sources": [
@@ -11660,17 +11688,18 @@
   {
     "title": "Holiday Hooves",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
+    "end_date": "2026-12-16",
     "performance_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "venue": "Port of Everett, Pacific Rim Plaza",
     "producer": "",
     "description": "Santa’s reindeer make special appearances at the Port of Everett’s Pacific Rim Plaza, where families can see them up close and take photos in a festive…",
-    "url": "https://showout.ai/events/holiday-hooves-port-of-everett-pacific-rim-plaza-2026-12-15-256254",
-    "event_url": "https://showout.ai/events/holiday-hooves-port-of-everett-pacific-rim-plaza-2026-12-15-256254",
+    "url": "https://www.portofeverett.com/visit_the_waterfront/winter_events.php",
+    "event_url": "https://showout.ai/events/holiday-hooves-port-of-everett-pacific-rim-plaza-2026-12-16-258455",
     "producer_url": "",
-    "ticket_url": "",
+    "ticket_url": "https://www.portofeverett.com/visit_the_waterfront/winter_events.php",
     "producer_type": "aggregator",
     "source_priority": 2,
     "id": "4e32290fe151f678",
@@ -11678,6 +11707,10 @@
       {
         "date": "2026-12-15",
         "event_url": "https://showout.ai/events/holiday-hooves-port-of-everett-pacific-rim-plaza-2026-12-15-256254"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/holiday-hooves-port-of-everett-pacific-rim-plaza-2026-12-16-258455"
       }
     ],
     "sources": [
@@ -11772,17 +11805,18 @@
   {
     "title": "Home Alone",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
+    "end_date": "2026-12-16",
     "performance_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "venue": "Central Cinema",
     "producer": "",
     "description": "The McCallister family accidentally leaves Kevin behind when they go on holiday, and he must defend the house from two burglars. Central Cinema is…",
-    "url": "https://showout.ai/events/home-alone-central-cinema-2026-12-15-229262",
-    "event_url": "https://showout.ai/events/home-alone-central-cinema-2026-12-15-229262",
+    "url": "https://www.central-cinema.com/checkout/showing/home-alone/4248448/",
+    "event_url": "https://showout.ai/events/home-alone-central-cinema-2026-12-16-229264",
     "producer_url": "",
-    "ticket_url": "",
+    "ticket_url": "https://www.central-cinema.com/checkout/showing/home-alone/4248448/",
     "producer_type": "aggregator",
     "source_priority": 2,
     "id": "974ff4b950e9eafa",
@@ -11790,6 +11824,10 @@
       {
         "date": "2026-12-15",
         "event_url": "https://showout.ai/events/home-alone-central-cinema-2026-12-15-229262"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/home-alone-central-cinema-2026-12-16-229264"
       }
     ],
     "sources": [
@@ -11828,15 +11866,16 @@
   {
     "title": "Google Holiday Lights",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
+    "end_date": "2026-12-16",
     "performance_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "venue": "Feriton Spur Park",
     "producer": "",
     "description": "The annual Google Holiday Lights kick-off at Feriton Spur Park is a festive celebration with sparkle and joy for the whole community.",
-    "url": "https://showout.ai/events/google-holiday-lights-feriton-spur-park-2026-12-15-231179",
-    "event_url": "https://showout.ai/events/google-holiday-lights-feriton-spur-park-2026-12-15-231179",
+    "url": "https://showout.ai/events/google-holiday-lights-feriton-spur-park-2026-12-16-231180",
+    "event_url": "https://showout.ai/events/google-holiday-lights-feriton-spur-park-2026-12-16-231180",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -11846,6 +11885,10 @@
       {
         "date": "2026-12-15",
         "event_url": "https://showout.ai/events/google-holiday-lights-feriton-spur-park-2026-12-15-231179"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/google-holiday-lights-feriton-spur-park-2026-12-16-231180"
       }
     ],
     "sources": [
@@ -11912,15 +11955,16 @@
   {
     "title": "Garden d’Lights",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
+    "end_date": "2026-12-16",
     "performance_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "venue": "Bellevue Botanical Garden — Garden Grounds",
     "producer": "",
     "description": "The Bellevue Botanical Garden is filled with over half a million lights shaped like plants, flowers, birds, animals, and waterfalls. It's a holiday…",
-    "url": "https://showout.ai/events/garden-dlights-bellevue-botanical-garden-2026-12-15-153096",
-    "event_url": "https://showout.ai/events/garden-dlights-bellevue-botanical-garden-2026-12-15-153096",
+    "url": "https://showout.ai/events/garden-dlights-bellevue-botanical-garden-2026-12-16-153097",
+    "event_url": "https://showout.ai/events/garden-dlights-bellevue-botanical-garden-2026-12-16-153097",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -11930,6 +11974,10 @@
       {
         "date": "2026-12-15",
         "event_url": "https://showout.ai/events/garden-dlights-bellevue-botanical-garden-2026-12-15-153096"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/garden-dlights-bellevue-botanical-garden-2026-12-16-153097"
       }
     ],
     "sources": [
@@ -11968,15 +12016,16 @@
   {
     "title": "The Nightcap Before Christmas Pop-up Bars",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
+    "end_date": "2026-12-16",
     "performance_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "venue": "McMenamins Anderson School",
     "producer": "",
     "description": "McMenamins Anderson School hosts The Nightcap Before Christmas, a holiday pop-up bar with festive drinks like the Silk Top Hat and Old St. Fashioned,…",
-    "url": "https://showout.ai/events/the-nightcap-before-christmas-pop-up-bars-mcmenamins-anderson-school-2026-12-15-331372",
-    "event_url": "https://showout.ai/events/the-nightcap-before-christmas-pop-up-bars-mcmenamins-anderson-school-2026-12-15-331372",
+    "url": "https://showout.ai/events/the-nightcap-before-christmas-pop-up-bars-mcmenamins-anderson-school-2026-12-16-335006",
+    "event_url": "https://showout.ai/events/the-nightcap-before-christmas-pop-up-bars-mcmenamins-anderson-school-2026-12-16-335006",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -11986,6 +12035,10 @@
       {
         "date": "2026-12-15",
         "event_url": "https://showout.ai/events/the-nightcap-before-christmas-pop-up-bars-mcmenamins-anderson-school-2026-12-15-331372"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/the-nightcap-before-christmas-pop-up-bars-mcmenamins-anderson-school-2026-12-16-335006"
       }
     ],
     "sources": [
@@ -12052,15 +12105,16 @@
   {
     "title": "Winterfest Campus Lighting",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
+    "end_date": "2026-12-16",
     "performance_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "venue": "Seattle Center",
     "producer": "",
     "description": "Seattle Center's campus is decorated with twinkling lights in the trees and other light features. You can visit after dark to see the illuminated grounds.",
     "url": "https://seattlecenter.com/events/featured-events/winterfest",
-    "event_url": "https://showout.ai/events/winterfest-campus-lighting-seattle-center-2026-12-15-258409",
+    "event_url": "https://showout.ai/events/winterfest-campus-lighting-seattle-center-2026-12-16-258459",
     "producer_url": "",
     "ticket_url": "https://seattlecenter.com/events/featured-events/winterfest",
     "producer_type": "aggregator",
@@ -12070,6 +12124,10 @@
       {
         "date": "2026-12-15",
         "event_url": "https://showout.ai/events/winterfest-campus-lighting-seattle-center-2026-12-15-258409"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/winterfest-campus-lighting-seattle-center-2026-12-16-258459"
       }
     ],
     "sources": [
@@ -12108,15 +12166,16 @@
   {
     "title": "Fauntleroy Church Festival of Trees 2026",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
+    "end_date": "2026-12-16",
     "performance_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "venue": "Fauntleroy Church",
     "producer": "",
     "description": "Uniquely decorated trees are on display at Fauntleroy Church. Bring nonperishable food donations to vote for your favorite.",
-    "url": "https://showout.ai/events/fauntleroy-church-festival-of-trees-2026-2026-12-15-225362",
-    "event_url": "https://showout.ai/events/fauntleroy-church-festival-of-trees-2026-2026-12-15-225362",
+    "url": "https://showout.ai/events/fauntleroy-church-festival-of-trees-2026-2026-12-16-225364",
+    "event_url": "https://showout.ai/events/fauntleroy-church-festival-of-trees-2026-2026-12-16-225364",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -12126,6 +12185,10 @@
       {
         "date": "2026-12-15",
         "event_url": "https://showout.ai/events/fauntleroy-church-festival-of-trees-2026-2026-12-15-225362"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/fauntleroy-church-festival-of-trees-2026-2026-12-16-225364"
       }
     ],
     "sources": [
@@ -12136,15 +12199,16 @@
   {
     "title": "Puget Sound Stories: Seattle Music + Beyond and Jimi Hendrix: West Coast Seattle Boy",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
+    "end_date": "2026-12-16",
     "performance_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "venue": "Museum of Pop Culture",
     "producer": "",
     "description": "Two new long-term exhibitions at the Museum of Pop Culture explore the Pacific Northwest's music history through rare photographs, musical ephemera,…",
-    "url": "https://showout.ai/events/puget-sound-stories-seattle-music-beyond-and-jimi-hendrix-west-coast-seattle-boy-museum-of-pop-culture-2026-12-15-331868",
-    "event_url": "https://showout.ai/events/puget-sound-stories-seattle-music-beyond-and-jimi-hendrix-west-coast-seattle-boy-museum-of-pop-culture-2026-12-15-331868",
+    "url": "https://showout.ai/events/puget-sound-stories-seattle-music-beyond-and-jimi-hendrix-west-coast-seattle-boy-museum-of-pop-culture-2026-12-16-335416",
+    "event_url": "https://showout.ai/events/puget-sound-stories-seattle-music-beyond-and-jimi-hendrix-west-coast-seattle-boy-museum-of-pop-culture-2026-12-16-335416",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -12154,6 +12218,10 @@
       {
         "date": "2026-12-15",
         "event_url": "https://showout.ai/events/puget-sound-stories-seattle-music-beyond-and-jimi-hendrix-west-coast-seattle-boy-museum-of-pop-culture-2026-12-15-331868"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/puget-sound-stories-seattle-music-beyond-and-jimi-hendrix-west-coast-seattle-boy-museum-of-pop-culture-2026-12-16-335416"
       }
     ],
     "sources": [
@@ -12248,15 +12316,16 @@
   {
     "title": "Fantasy Lights",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
+    "end_date": "2026-12-16",
     "performance_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "venue": "Spanaway Park",
     "producer": "",
     "description": "Fantasy Lights at Spanaway Park is a holiday drive-through display with nearly 300 elaborate displays and thousands of lights along a 2-mile route by…",
     "url": "https://www.co.pierce.wa.us/1253/Fantasy-Lights",
-    "event_url": "https://showout.ai/events/fantasy-lights-spanaway-park-2026-12-15-207027",
+    "event_url": "https://showout.ai/events/fantasy-lights-spanaway-park-2026-12-16-207028",
     "producer_url": "",
     "ticket_url": "https://www.co.pierce.wa.us/1253/Fantasy-Lights",
     "producer_type": "aggregator",
@@ -12266,6 +12335,10 @@
       {
         "date": "2026-12-15",
         "event_url": "https://showout.ai/events/fantasy-lights-spanaway-park-2026-12-15-207027"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/fantasy-lights-spanaway-park-2026-12-16-207028"
       }
     ],
     "sources": [
@@ -12388,15 +12461,16 @@
   {
     "title": "Cameron Winter at Carnegie Hall (35mm)",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
+    "end_date": "2026-12-16",
     "performance_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "venue": "SIFF Cinema Uptown",
     "producer": "",
     "description": "A film of Cameron Winter's solo show at Carnegie Hall, shot on 35mm and 16mm by Paul Thomas Anderson, with Benny Safdie and Ariel Rechtshaid on the crew.…",
-    "url": "https://showout.ai/events/cameron-winter-at-carnegie-hall-35mm-siff-cinema-uptown-2026-12-15-103481",
-    "event_url": "https://showout.ai/events/cameron-winter-at-carnegie-hall-35mm-siff-cinema-uptown-2026-12-15-103481",
+    "url": "https://showout.ai/events/cameron-winter-at-carnegie-hall-35mm-siff-cinema-uptown-2026-12-16-103483",
+    "event_url": "https://showout.ai/events/cameron-winter-at-carnegie-hall-35mm-siff-cinema-uptown-2026-12-16-103483",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -12410,6 +12484,14 @@
       {
         "date": "2026-12-15",
         "event_url": "https://showout.ai/events/cameron-winter-at-carnegie-hall-35mm-siff-cinema-uptown-2026-12-15-103481"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/cameron-winter-at-carnegie-hall-35mm-siff-cinema-uptown-2026-12-16-103482"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/cameron-winter-at-carnegie-hall-35mm-siff-cinema-uptown-2026-12-16-103483"
       }
     ],
     "sources": [
@@ -12420,15 +12502,16 @@
   {
     "title": "Evergreen Christmas Lights",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
+    "end_date": "2026-12-16",
     "performance_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "venue": "Evergreen Church — Bothell Campus",
     "producer": "",
     "description": "Evergreen Church in Bothell is covered in thousands of lights synchronized to Christmas music. It is described as a winter wonderland and a celebration…",
-    "url": "https://showout.ai/events/evergreen-christmas-lights-evergreen-church-2026-12-15-206996",
-    "event_url": "https://showout.ai/events/evergreen-christmas-lights-evergreen-church-2026-12-15-206996",
+    "url": "https://showout.ai/events/evergreen-christmas-lights-evergreen-church-2026-12-16-206997",
+    "event_url": "https://showout.ai/events/evergreen-christmas-lights-evergreen-church-2026-12-16-206997",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -12438,6 +12521,10 @@
       {
         "date": "2026-12-15",
         "event_url": "https://showout.ai/events/evergreen-christmas-lights-evergreen-church-2026-12-15-206996"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/evergreen-christmas-lights-evergreen-church-2026-12-16-206997"
       }
     ],
     "sources": [
@@ -12504,15 +12591,16 @@
   {
     "title": "Holiday on the Docks",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
+    "end_date": "2026-12-16",
     "performance_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "venue": "Port of Edmonds",
     "producer": "",
     "description": "Boats decorated with holiday lights and decorations are on display at the Port of Edmonds Marina for visitors to enjoy.",
     "url": "https://www.edmondsholidays.com/holidaycalendar/holiday-on-the-docks",
-    "event_url": "https://showout.ai/events/holiday-on-the-docks-port-of-edmonds-2026-12-15-240143",
+    "event_url": "https://showout.ai/events/holiday-on-the-docks-port-of-edmonds-2026-12-16-240144",
     "producer_url": "",
     "ticket_url": "https://www.edmondsholidays.com/holidaycalendar/holiday-on-the-docks",
     "producer_type": "aggregator",
@@ -12522,6 +12610,10 @@
       {
         "date": "2026-12-15",
         "event_url": "https://showout.ai/events/holiday-on-the-docks-port-of-edmonds-2026-12-15-240143"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/holiday-on-the-docks-port-of-edmonds-2026-12-16-240144"
       }
     ],
     "sources": [
@@ -12840,15 +12932,16 @@
   {
     "title": "A Christmas Carol",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
+    "end_date": "2026-12-16",
     "performance_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "venue": "Union Arts Center — The Allen Theatre At ACT",
     "producer": "",
     "description": "Charles Dickens' story of Ebenezer Scrooge's journey with ghosts of Christmas past, present, and future comes to life at The Allen Theatre At ACT.",
     "url": "https://www.unionartscenter.org/a-christmas-carol-2026/",
-    "event_url": "https://showout.ai/events/a-christmas-carol-the-allen-theatre-at-act-2026-12-15-40855",
+    "event_url": "https://showout.ai/events/a-christmas-carol-the-allen-theatre-at-act-2026-12-16-40856",
     "producer_url": "",
     "ticket_url": "https://www.unionartscenter.org/a-christmas-carol-2026/",
     "producer_type": "aggregator",
@@ -12858,6 +12951,10 @@
       {
         "date": "2026-12-15",
         "event_url": "https://showout.ai/events/a-christmas-carol-the-allen-theatre-at-act-2026-12-15-40855"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/a-christmas-carol-the-allen-theatre-at-act-2026-12-16-40856"
       }
     ],
     "sources": [
@@ -13038,17 +13135,18 @@
   {
     "title": "Land of the Sweets: The Burlesque Nutcracker",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
+    "end_date": "2026-12-16",
     "performance_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "venue": "The Triple Door — Mainstage Theatre",
     "producer": "",
     "description": "Lily Verlaine directs this burlesque revue at Triple Door, where Tchaikovsky's music meets jazz-age style with original songs by Jasper McCann, a…",
-    "url": "https://showout.ai/events/land-of-the-sweets-the-burlesque-nutcracker-the-triple-door-2026-12-15-179631",
-    "event_url": "https://showout.ai/events/land-of-the-sweets-the-burlesque-nutcracker-the-triple-door-2026-12-15-179631",
+    "url": "https://tickets.thetripledoor.net/eventperformances.asp?evt=606",
+    "event_url": "https://showout.ai/events/land-of-the-sweets-the-burlesque-nutcracker-the-triple-door-2026-12-16-179632",
     "producer_url": "",
-    "ticket_url": "",
+    "ticket_url": "https://tickets.thetripledoor.net/eventperformances.asp?evt=606",
     "producer_type": "aggregator",
     "source_priority": 2,
     "id": "e44a4708b0ede576",
@@ -13056,6 +13154,10 @@
       {
         "date": "2026-12-15",
         "event_url": "https://showout.ai/events/land-of-the-sweets-the-burlesque-nutcracker-the-triple-door-2026-12-15-179631"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/land-of-the-sweets-the-burlesque-nutcracker-the-triple-door-2026-12-16-179632"
       }
     ],
     "sources": [
@@ -13290,9 +13392,10 @@
   {
     "title": "Snowflake Lane",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
+    "end_date": "2026-12-16",
     "performance_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "venue": "Bellevue Way NE & NE 4th St",
     "producer": "",
@@ -13308,6 +13411,10 @@
       {
         "date": "2026-12-15",
         "event_url": "https://showout.ai/events/snowflake-lane-bellevue-square-2026-12-13-317794"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/snowflake-lane-bellevue-square-2026-12-13-317794"
       }
     ],
     "sources": [
@@ -13318,15 +13425,16 @@
   {
     "title": "An Improvised Christmas Carol",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
+    "end_date": "2026-12-16",
     "performance_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "venue": "Unexpected Productions Improv Comedy at Pike Place Market",
     "producer": "",
     "description": "Unexpected Productions Improv Comedy at Pike Place Market turns Dickens' classic into a fast-paced, laugh-out-loud adventure. Audience suggestions guide…",
     "url": "https://www.eventbrite.com/e/1984491097293?aff=oddtdtcreator",
-    "event_url": "https://showout.ai/events/an-improvised-christmas-carol-2026-12-15-15056",
+    "event_url": "https://showout.ai/events/an-improvised-christmas-carol-2026-12-16-15057",
     "producer_url": "",
     "ticket_url": "https://www.eventbrite.com/e/1984491097293?aff=oddtdtcreator",
     "producer_type": "aggregator",
@@ -13336,6 +13444,10 @@
       {
         "date": "2026-12-15",
         "event_url": "https://showout.ai/events/an-improvised-christmas-carol-2026-12-15-15056"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/an-improvised-christmas-carol-2026-12-16-15057"
       }
     ],
     "sources": [
@@ -13346,15 +13458,16 @@
   {
     "title": "Spanish Harlem Orchestra Salsa Navidad",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
+    "end_date": "2026-12-16",
     "performance_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "venue": "Dimitriou's Jazz Alley",
     "producer": "",
     "description": "The 3x Grammy-winning Spanish Harlem Orchestra, a 13-piece band led by Oscar Hernández, performs salsa music at Dimitriou's Jazz Alley. Their set…",
     "url": "https://www.jazzalley.com/www-home/artist.jsp?shownum=8844",
-    "event_url": "https://showout.ai/events/spanish-harlem-orchestra-salsa-navidad-dimitrious-jazz-alley-2026-12-15-28536",
+    "event_url": "https://showout.ai/events/spanish-harlem-orchestra-salsa-navidad-dimitrious-jazz-alley-2026-12-16-28537",
     "producer_url": "",
     "ticket_url": "https://www.jazzalley.com/www-home/artist.jsp?shownum=8844",
     "producer_type": "aggregator",
@@ -13364,6 +13477,10 @@
       {
         "date": "2026-12-15",
         "event_url": "https://showout.ai/events/spanish-harlem-orchestra-salsa-navidad-dimitrious-jazz-alley-2026-12-15-28536"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/spanish-harlem-orchestra-salsa-navidad-dimitrious-jazz-alley-2026-12-16-28537"
       }
     ],
     "sources": [
@@ -13430,15 +13547,16 @@
   {
     "title": "Morvern Callar",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
+    "end_date": "2026-12-16",
     "performance_dates": [
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "venue": "The Beacon Cinema",
     "producer": "",
     "description": "Lynne Ramsay’s adaptation of Alan Warner’s novel follows Morvern Callar (Samantha Morton) after she finds her boyfriend dead, puts her name on his…",
-    "url": "https://showout.ai/events/morvern-callar-the-beacon-cinema-2026-12-15-180135",
-    "event_url": "https://showout.ai/events/morvern-callar-the-beacon-cinema-2026-12-15-180135",
+    "url": "https://showout.ai/events/morvern-callar-the-beacon-cinema-2026-12-16-180136",
+    "event_url": "https://showout.ai/events/morvern-callar-the-beacon-cinema-2026-12-16-180136",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -13448,6 +13566,10 @@
       {
         "date": "2026-12-15",
         "event_url": "https://showout.ai/events/morvern-callar-the-beacon-cinema-2026-12-15-180135"
+      },
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/morvern-callar-the-beacon-cinema-2026-12-16-180136"
       }
     ],
     "sources": [
@@ -13473,9 +13595,9 @@
     "venue": "Taproot Theatre Company's Jewell Mainstage Theatre",
     "producer": "Taproot Theatre",
     "description": "November 18–December 26 | By Lauren Gunderson. A faithful adaptation of Louisa May Alcott's beloved book where Alcott steps into the story.",
-    "url": "https://taproottheatre.org/2026/little-women/",
+    "url": "http://taproottheatre.org/",
     "event_url": "https://showout.ai/events/little-women-taproot-theatre-companys-jewell-mainstage-theatre-2026-12-30-331373",
-    "producer_url": "https://taproottheatre.org/2026/little-women/",
+    "producer_url": "http://taproottheatre.org/",
     "ticket_url": "https://ci.ovationtix.com/37019/production/1283072",
     "producer_type": "producer",
     "source_priority": 2,
@@ -14496,15 +14618,16 @@
   {
     "title": "Woodland Park Zoo Afternoon Tea in the Garden",
     "start_date": "2027-01-09",
-    "end_date": "2027-01-09",
+    "end_date": "2027-02-09",
     "performance_dates": [
-      "2027-01-09"
+      "2027-01-09",
+      "2027-02-09"
     ],
     "venue": "Woodland Park Zoo",
     "producer": "",
     "description": "An afternoon tea on the Pollinator Patio at Woodland Park Zoo, with tiered trays of tea sandwiches, petit fours, and scones. Guests 21 and older get a…",
-    "url": "https://showout.ai/events/woodland-park-zoo-afternoon-tea-in-the-garden-woodland-park-zoo-2027-01-09-326136",
-    "event_url": "https://showout.ai/events/woodland-park-zoo-afternoon-tea-in-the-garden-woodland-park-zoo-2027-01-09-326136",
+    "url": "https://showout.ai/events/woodland-park-zoo-afternoon-tea-in-the-garden-woodland-park-zoo-2027-02-09-335079",
+    "event_url": "https://showout.ai/events/woodland-park-zoo-afternoon-tea-in-the-garden-woodland-park-zoo-2027-02-09-335079",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -14514,6 +14637,10 @@
       {
         "date": "2027-01-09",
         "event_url": "https://showout.ai/events/woodland-park-zoo-afternoon-tea-in-the-garden-woodland-park-zoo-2027-01-09-326136"
+      },
+      {
+        "date": "2027-02-09",
+        "event_url": "https://showout.ai/events/woodland-park-zoo-afternoon-tea-in-the-garden-woodland-park-zoo-2027-02-09-335079"
       }
     ],
     "sources": [
@@ -14608,7 +14735,7 @@
     "producer": "Taproot Theatre",
     "description": "A theatrical show at Taproot Theatre Company's Jewell Mainstage Theatre about Fannie Lou Hamer's life and activism, featuring gospel music and…",
     "url": "http://taproottheatre.org/",
-    "event_url": "https://showout.ai/events/fannie-the-music-and-life-of-fannie-lou-hamer-taproot-theatre-companys-jewell-mainstage-theatre-2027-02-20-186450",
+    "event_url": "https://showout.ai/events/fannie-the-music-and-life-of-fannie-lou-hamer-taproot-theatre-companys-jewell-mainstage-theatre-2027-02-13-186445",
     "producer_url": "http://taproottheatre.org/",
     "ticket_url": "",
     "producer_type": "producer",
@@ -15582,6 +15709,3101 @@
     "featured": false
   },
   {
+    "title": "Dhanurmasam Margazhi Thiruvempavai Seva",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Hindu Temple & Cultural Center",
+    "producer": "",
+    "description": "Dhanurmasam Margazhi Thiruvempavai Seva — Other, Hindu Temple & Cultural Center, Wednesday, December 16, 2026.",
+    "url": "https://showout.ai/events/dhanurmasam-margazhi-thiruvempavai-seva-hindu-temple-and-cultural-center-2026-12-16-326538",
+    "event_url": "https://showout.ai/events/dhanurmasam-margazhi-thiruvempavai-seva-hindu-temple-and-cultural-center-2026-12-16-326538",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "618c3d910734361d",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/dhanurmasam-margazhi-thiruvempavai-seva-hindu-temple-and-cultural-center-2026-12-16-326538"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Dhanurmasam Margazhi Thiruppavai Seva",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Hindu Temple & Cultural Center",
+    "producer": "",
+    "description": "Dhanurmasam Margazhi Thiruppavai Seva — Community & Social, Hindu Temple & Cultural Center, Wednesday, December 16, 2026.",
+    "url": "https://showout.ai/events/dhanurmasam-margazhi-thiruppavai-seva-hindu-temple-and-cultural-center-2026-12-16-331941",
+    "event_url": "https://showout.ai/events/dhanurmasam-margazhi-thiruppavai-seva-hindu-temple-and-cultural-center-2026-12-16-331941",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "9c66f71b3f693624",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/dhanurmasam-margazhi-thiruppavai-seva-hindu-temple-and-cultural-center-2026-12-16-331941"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Field Trip: Whidbey Island",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Green Lake Park & Ride",
+    "producer": "",
+    "description": "A birding trip to Whidbey Island, led by Neil Zimmerman and Roniq Bartanen, meeting at the Green Lake Park & Ride. Participants can expect to see…",
+    "url": "https://showout.ai/events/field-trip-whidbey-island-green-lake-park-and-ride-2026-12-16-164358",
+    "event_url": "https://showout.ai/events/field-trip-whidbey-island-green-lake-park-and-ride-2026-12-16-164358",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "71cd36fd6a1d49d9",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/field-trip-whidbey-island-green-lake-park-and-ride-2026-12-16-164358"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Tea & Irish Scones Folio Tour with Caroline Cumming",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Folio: The Seattle Athenaeum",
+    "producer": "",
+    "description": "Executive Director Caroline Cumming leads an intimate tour of Folio: The Seattle Athenaeum, with warm tea and her freshly baked Irish scones. You'll…",
+    "url": "https://www.folioseattle.org/event-details/tea-irish-scones-folio-tour-with-caroline-cumming",
+    "event_url": "https://showout.ai/events/tea-and-irish-scones-folio-tour-with-caroline-cumming-folio-the-seattle-athenaeum-2026-12-16-310224",
+    "producer_url": "",
+    "ticket_url": "https://www.folioseattle.org/event-details/tea-irish-scones-folio-tour-with-caroline-cumming",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "81283b8efbb17abf",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/tea-and-irish-scones-folio-tour-with-caroline-cumming-folio-the-seattle-athenaeum-2026-12-16-310224"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Above The Reef: Behind-the-Scenes Experience",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Seattle Aquarium",
+    "producer": "",
+    "description": "Go behind the scenes at the Seattle Aquarium's Ocean Pavilion to see how staff care for sharks, rays, eels and schooling fish. You'll watch a morning…",
+    "url": "https://www.eventbrite.com/e/above-the-reef-behind-the-scenes-experience-in-ocean-pavilion-tickets-1997058991202",
+    "event_url": "https://showout.ai/events/above-the-reef-behind-the-scenes-experience-seattle-aquarium-2026-12-16-327470",
+    "producer_url": "",
+    "ticket_url": "https://www.eventbrite.com/e/above-the-reef-behind-the-scenes-experience-in-ocean-pavilion-tickets-1997058991202",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "937531595bc0b086",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/above-the-reef-behind-the-scenes-experience-seattle-aquarium-2026-12-16-327470"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Visiting Artist Davĩd Rios",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Museum of Glass",
+    "producer": "",
+    "description": "Davĩd Rios, a Chicano mixed-media artist, discusses his work and path from a Hilltop Artists program to glassmaking. The talk takes place at the Museum…",
+    "url": "https://showout.ai/events/visiting-artist-david-rios-museum-of-glass-2026-12-16-34598",
+    "event_url": "https://showout.ai/events/visiting-artist-david-rios-museum-of-glass-2026-12-16-34598",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "9967882fac70bd88",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/visiting-artist-david-rios-museum-of-glass-2026-12-16-34598"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "13th Dark Beer Fest",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Flying Lion Brewing",
+    "producer": "",
+    "description": "Flying Lion Brewing hosts its 13th Dark Beer Fest, a multi-day event with over 50 dark beers, including barrel-aged specials and a new tap list each day.…",
+    "url": "https://showout.ai/events/13th-annual-dark-beer-fest-flying-lion-brewing-2026-12-16-281828",
+    "event_url": "https://showout.ai/events/13th-annual-dark-beer-fest-flying-lion-brewing-2026-12-16-281828",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "7f0da7e7ffeb0535",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/13th-annual-dark-beer-fest-flying-lion-brewing-2026-12-16-281828"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Market to Table Tour & Cooking Class",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Atrium Kitchen",
+    "producer": "",
+    "description": "A tour of Pike Place Market with Chef Traci, followed by a hands-on cooking class and a meal at Atrium Kitchen. The experience includes visits to the…",
+    "url": "https://www.pikeplacemarket.org/events-calendar/market-to-table-tour-cooking-class-12pm/",
+    "event_url": "https://showout.ai/events/market-to-table-tour-and-cooking-class-atrium-kitchen-2026-12-16-329465",
+    "producer_url": "",
+    "ticket_url": "https://www.pikeplacemarket.org/events-calendar/market-to-table-tour-cooking-class-12pm/",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "aca3e199f989463d",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/market-to-table-tour-and-cooking-class-atrium-kitchen-2026-12-16-329465"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Best Christmas Pageant Ever",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Duwamish Longhouse and Cultural Center",
+    "producer": "",
+    "description": "A cast of performers ages 8-20 presents this holiday classic at the Duwamish Longhouse and Cultural Center, exploring the idea that the season's greatest…",
+    "url": "https://showout.ai/events/the-best-christmas-pageant-ever-duwamish-longhouse-and-cultural-center-2026-12-16-334679",
+    "event_url": "https://showout.ai/events/the-best-christmas-pageant-ever-duwamish-longhouse-and-cultural-center-2026-12-16-334679",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "2f009a9dce910c28",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/the-best-christmas-pageant-ever-duwamish-longhouse-and-cultural-center-2026-12-16-334679"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Mindfulness Meditation 12/16",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Bloedel Reserve — Japanese Guest House",
+    "producer": "",
+    "description": "Alexa Rosenthal leads a mindfulness meditation in the Japanese Guest House at Bloedel Reserve, incorporating poetry and sound bowls. Surrounded by…",
+    "url": "https://showout.ai/events/mindfulness-meditation-12-16-2026-12-16-182363",
+    "event_url": "https://showout.ai/events/mindfulness-meditation-12-16-2026-12-16-182363",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "23ea2076aa381669",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/mindfulness-meditation-12-16-2026-12-16-182363"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Unbound Symphony Holiday Quartet Performance",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Mercer (US) Inc. — The Grand Hall at Rainier Square",
+    "producer": "",
+    "description": "The Unbound Symphony Holiday Quartet performs at the Grand Hall inside Rainier Tower, across from Olympic Fairmont.",
+    "url": "https://showout.ai/events/unbound-symphony-holiday-quartet-performance-the-residences-at-rainier-square-2026-12-16-300958",
+    "event_url": "https://showout.ai/events/unbound-symphony-holiday-quartet-performance-the-residences-at-rainier-square-2026-12-16-300958",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "0896fcc69716cf60",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/unbound-symphony-holiday-quartet-performance-the-residences-at-rainier-square-2026-12-16-300958"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Українська година казок- Ukrainian Story Time",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Federal Way 320th Library",
+    "producer": "",
+    "description": "A Ukrainian story time at the Federal Way 320th Library where children and adults can enjoy stories and songs in Ukrainian in a cozy, friendly atmosphere.",
+    "url": "https://showout.ai/events/ukrainian-story-time-federal-way-320th-library-2026-12-16-94895",
+    "event_url": "https://showout.ai/events/ukrainian-story-time-federal-way-320th-library-2026-12-16-94895",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "221c3dcf1dfedf8b",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/ukrainian-story-time-federal-way-320th-library-2026-12-16-94895"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Winter Printmaking Workshop",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Black Diamond Library",
+    "producer": "",
+    "description": "Local artist Alyssa leads a hands-on printmaking workshop at Black Diamond Library where you can create winter-themed greeting cards to take home.",
+    "url": "https://showout.ai/events/winter-printmaking-workshop-black-diamond-library-2026-12-16-161712",
+    "event_url": "https://showout.ai/events/winter-printmaking-workshop-black-diamond-library-2026-12-16-161712",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "a1bd64559139de73",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/winter-printmaking-workshop-black-diamond-library-2026-12-16-161712"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Rolling Crone Singers Holiday Concert",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Edmonds Waterfront Center",
+    "producer": "",
+    "description": "The Rolling Crone Singers perform a holiday concert at the Edmonds Waterfront Center.",
+    "url": "https://showout.ai/events/rolling-crone-singers-holiday-concert-edmonds-waterfront-center-2026-12-16-183789",
+    "event_url": "https://showout.ai/events/rolling-crone-singers-holiday-concert-edmonds-waterfront-center-2026-12-16-183789",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "0337334700d86d99",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/rolling-crone-singers-holiday-concert-edmonds-waterfront-center-2026-12-16-183789"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Coliseum of Art: Let There Be Light",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Coliseum",
+    "producer": "",
+    "description": "Let There Be Light fills the historic Coliseum at Fifth and Pike with light art: glowing sculpture, projection, and interactive pieces that respond to…",
+    "url": "https://showout.ai/events/coliseum-of-art-let-there-be-light-coliseum-2026-12-16-281816",
+    "event_url": "https://showout.ai/events/coliseum-of-art-let-there-be-light-coliseum-2026-12-16-281816",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "e8ee68149534c071",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/coliseum-of-art-let-there-be-light-coliseum-2026-12-16-281816"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "TubaChristmas Tacoma",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Tacoma Community College – Building 2,",
+    "producer": "",
+    "description": "TubaChristmas Tacoma is a concert of tubas and other conical brass instruments at Tacoma Community College's Building 2. It's a chance to hear a festive,…",
+    "url": "https://showout.ai/events/tubachristmas-tacoma-tacoma-community-college-2026-12-16-329471",
+    "event_url": "https://showout.ai/events/tubachristmas-tacoma-tacoma-community-college-2026-12-16-329471",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "deff3633e49a9465",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/tubachristmas-tacoma-tacoma-community-college-2026-12-16-329471"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Bellevue Downtown Ice Rink",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Bellevue Downtown Park",
+    "producer": "",
+    "description": "Bellevue Downtown Ice Rink — Recreational / Outdoor Activity, Bellevue Downtown Park, Wednesday, December 16, 2026.",
+    "url": "https://showout.ai/events/bellevue-downtown-ice-rink-bellevue-downtown-park-2026-12-16-335413",
+    "event_url": "https://showout.ai/events/bellevue-downtown-ice-rink-bellevue-downtown-park-2026-12-16-335413",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "5e4f4c79b433270c",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/bellevue-downtown-ice-rink-bellevue-downtown-park-2026-12-16-335413"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Live Music: Jimmy Austin and The Kesselgarden Quartet",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Occidental Fine Arts",
+    "producer": "",
+    "description": "Jimmy Austin and the Kesselgarden Quartet play Klezmer music at Occidental Fine Arts, celebrating Eastern European Jewish musical traditions with…",
+    "url": "https://showout.ai/events/live-music-jimmy-austin-and-the-kesselgarden-quartet-occidental-fine-arts-2026-12-16-330162",
+    "event_url": "https://showout.ai/events/live-music-jimmy-austin-and-the-kesselgarden-quartet-occidental-fine-arts-2026-12-16-330162",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "e0dbb0a496485438",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/live-music-jimmy-austin-and-the-kesselgarden-quartet-occidental-fine-arts-2026-12-16-330162"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Miracle on 2nd: A Christmas Cocktail Pop-Up",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Rob Roy",
+    "producer": "",
+    "description": "Rob Roy is transformed into a Christmas wonderland with festive cocktails, decorations, and collectible glassware. Guests must be 21 or older.",
+    "url": "https://showout.ai/events/miracle-on-2nd-a-christmas-cocktail-pop-up-rob-roy-2026-12-16-334520",
+    "event_url": "https://showout.ai/events/miracle-on-2nd-a-christmas-cocktail-pop-up-rob-roy-2026-12-16-334520",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "78f51731de3a9a03",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/miracle-on-2nd-a-christmas-cocktail-pop-up-rob-roy-2026-12-16-334520"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Hardware",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "The Beacon Cinema",
+    "producer": "",
+    "description": "A scavenger finds a dismembered robot in the desert and brings it to town, where its skull ends up in an artist's apartment until the government's…",
+    "url": "https://showout.ai/events/hardware-the-beacon-cinema-2026-12-16-193774",
+    "event_url": "https://showout.ai/events/hardware-the-beacon-cinema-2026-12-16-193774",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "6600aab55d414263",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/hardware-the-beacon-cinema-2026-12-16-193774"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Billy Rosewarne",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "The Triple Door — MQ Stage & Lounge - No Cover!",
+    "producer": "",
+    "description": "Billy Rosewarne, a singer/songwriter from Wyoming, performs songs rooted in hard truth at The Triple Door.",
+    "url": "https://showout.ai/events/billy-rosewarne-the-triple-door-2026-12-16-76461",
+    "event_url": "https://showout.ai/events/billy-rosewarne-the-triple-door-2026-12-16-76461",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "8c2de5ab351464c4",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/billy-rosewarne-the-triple-door-2026-12-16-76461"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Argosy Christmas Ship Festival – Des Moines Departure",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Quarterdeck",
+    "producer": "",
+    "description": "The Argosy Christmas Ship Festival offers holiday sailings from Des Moines Marina aboard the Christmas Ship. Attendees can celebrate on the water with…",
+    "url": "https://showout.ai/events/argosy-christmas-ship-festival-des-moines-departure-quarterdeck-2026-12-16-84372",
+    "event_url": "https://showout.ai/events/argosy-christmas-ship-festival-des-moines-departure-quarterdeck-2026-12-16-84372",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "30fc5a7449c8f2be",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/argosy-christmas-ship-festival-des-moines-departure-quarterdeck-2026-12-16-84372"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Jane Austen Trivia Night",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Snoqualmie Library",
+    "producer": "",
+    "description": "Test your knowledge of Jane Austen at the Snoqualmie Library, where you can compete solo or as a team. Dressing up and bringing your own teacup is…",
+    "url": "https://showout.ai/events/jane-austen-trivia-night-snoqualmie-library-2026-12-16-107220",
+    "event_url": "https://showout.ai/events/jane-austen-trivia-night-snoqualmie-library-2026-12-16-107220",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "b1776e69ef2d7db6",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/jane-austen-trivia-night-snoqualmie-library-2026-12-16-107220"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Deep Listening: Sigur Rós - Ágætis Byrjun",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Shibuya HiFi",
+    "producer": "",
+    "description": "A listening session for Sigur Rós' album Ágætis Byrjun, hosted by Studio Q at Shibuya HiFi.",
+    "url": "https://www.shibuyahifi.com/event-details/deep-listening-sigur-ros-agaetis-byrjun",
+    "event_url": "https://showout.ai/events/deep-listening-sigur-ros-agaetis-byrjun-shibuya-hifi-2026-12-16-211427",
+    "producer_url": "",
+    "ticket_url": "https://www.shibuyahifi.com/event-details/deep-listening-sigur-ros-agaetis-byrjun",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "44144c396568d4ca",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/deep-listening-sigur-ros-agaetis-byrjun-shibuya-hifi-2026-12-16-211427"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Wednesday Wander: Holiday Lights Ride & Cookie Swap Party",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Sound Break Bike House",
+    "producer": "",
+    "description": "Join Summer, Morgan, and Amy for a ~10 mile bike ride from Sound Break Bike House to see holiday lights around the city.",
+    "url": "https://showout.ai/events/wednesday-wander-holiday-lights-ride-and-cookie-swap-party-sound-break-bike-house-2026-12-16-214909",
+    "event_url": "https://showout.ai/events/wednesday-wander-holiday-lights-ride-and-cookie-swap-party-sound-break-bike-house-2026-12-16-214909",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "c3ffc9928e2cefaf",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/wednesday-wander-holiday-lights-ride-and-cookie-swap-party-sound-break-bike-house-2026-12-16-214909"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Pier into the Night",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "7 Seas Brewing",
+    "producer": "",
+    "description": "Divers and an underwater ROV live-stream what they find below the dock at 7 Seas Brewing, with staff biologists identifying sea life like giant Pacific…",
+    "url": "https://showout.ai/events/peer-in-the-night-7-seas-brewing-2026-12-16-258460",
+    "event_url": "https://showout.ai/events/peer-in-the-night-7-seas-brewing-2026-12-16-258460",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "4df17922cdd03264",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/peer-in-the-night-7-seas-brewing-2026-12-16-258460"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Djangomatics",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Baker's",
+    "producer": "",
+    "description": "The Djangomatics play gypsy jazz in the style of Django Reinhardt at Baker's.",
+    "url": "https://showout.ai/events/the-djangomatics-bakers-2026-12-16-272902",
+    "event_url": "https://showout.ai/events/the-djangomatics-bakers-2026-12-16-272902",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "7d2b50f930546efd",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/the-djangomatics-bakers-2026-12-16-272902"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Elf Bar",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Corvus & Company",
+    "producer": "",
+    "description": "A pop-up Christmas experience at Corvus & Company with live elf entertainment, holiday décor, themed drinks, games, and photo moments. Guests can enjoy…",
+    "url": "https://feverup.com/m/813822",
+    "event_url": "https://showout.ai/events/the-elf-bar-corvus-and-company-2026-12-16-331595",
+    "producer_url": "",
+    "ticket_url": "https://feverup.com/m/813822",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "d08da2865ae25704",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/the-elf-bar-corvus-and-company-2026-12-16-331595"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Bò & Béo Dinner",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Ramie",
+    "producer": "",
+    "description": "Bò & Béo Dinner — Tasting / Pairing, Ramie, Wednesday, December 16, 2026.",
+    "url": "https://showout.ai/events/bo-and-beo-dinner-ramie-2026-12-16-281866",
+    "event_url": "https://showout.ai/events/bo-and-beo-dinner-ramie-2026-12-16-281866",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "0e050c12fc2b6a2c",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/bo-and-beo-dinner-ramie-2026-12-16-281866"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Wine Tasting with Grosgrain Winery & Winemaker",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "The Grape Choice",
+    "producer": "",
+    "description": "Wine Tasting with Grosgrain Winery & Winemaker — Tasting / Pairing, The Grape Choice, Wednesday, December 16, 2026.",
+    "url": "https://showout.ai/events/wine-tasting-with-grosgrain-winery-and-winemaker-the-grape-choice-2026-12-16-332132",
+    "event_url": "https://showout.ai/events/wine-tasting-with-grosgrain-winery-and-winemaker-the-grape-choice-2026-12-16-332132",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "fbda9b450d687fd4",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/wine-tasting-with-grosgrain-winery-and-winemaker-the-grape-choice-2026-12-16-332132"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Winter Bazaar!",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "The Collective Seattle",
+    "producer": "",
+    "description": "The Collective Seattle hosts a Winter Bazaar with hot drinks, cocktails, snacks, and holiday treats, plus local shopping and music.",
+    "url": "https://www.eventbrite.com/e/winter-bazaar-tickets-2004794154283",
+    "event_url": "https://showout.ai/events/winter-bazaar-the-collective-seattle-2026-12-16-201212",
+    "producer_url": "",
+    "ticket_url": "https://www.eventbrite.com/e/winter-bazaar-tickets-2004794154283",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "f89f586e0cccfb31",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/winter-bazaar-the-collective-seattle-2026-12-16-201212"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Talk: Artificial Intelligence and the Future of Creativity",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Art Love Salon",
+    "producer": "",
+    "description": "At Art Love Salon, a panel with Alex Murray and Celeste Garcia explores how AI is changing creativity, productivity, and human imagination. Discussion…",
+    "url": "https://showout.ai/events/artificial-intelligence-and-the-future-of-creativity-art-love-salon-2026-12-16-254844",
+    "event_url": "https://showout.ai/events/artificial-intelligence-and-the-future-of-creativity-art-love-salon-2026-12-16-254844",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "7bc241cd5ec7447e",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/artificial-intelligence-and-the-future-of-creativity-art-love-salon-2026-12-16-254844"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Art on the Rocks",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Cascadia Art Museum",
+    "producer": "",
+    "description": "A guided tour of Northwest art at Cascadia Art Museum, followed by a cocktail-making class at Epulo Bistro where the drinks are inspired by the art. It's…",
+    "url": "https://showout.ai/events/art-on-the-rocks-cascadia-art-museum-2026-12-16-81077",
+    "event_url": "https://showout.ai/events/art-on-the-rocks-cascadia-art-museum-2026-12-16-81077",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "a8599254476fec23",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/art-on-the-rocks-cascadia-art-museum-2026-12-16-81077"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "A Season for Singing with Nancy Stewart",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Newcastle Library",
+    "producer": "",
+    "description": "Nancy Stewart leads a musical celebration of holiday traditions, explaining the origins of customs like decorating with holly and sharing how children…",
+    "url": "https://showout.ai/events/a-season-for-singing-with-nancy-stewart-newcastle-library-2026-12-16-93610",
+    "event_url": "https://showout.ai/events/a-season-for-singing-with-nancy-stewart-newcastle-library-2026-12-16-93610",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "20af6b5003a2640b",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/a-season-for-singing-with-nancy-stewart-newcastle-library-2026-12-16-93610"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Annie Eastwood & Billy Stapleton",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Sparrow",
+    "producer": "",
+    "description": "Annie Eastwood and Billy Stapleton perform at Sparrow. Annie Eastwood, called “the Songbird,” is known for her wide vocal range and ability to sing…",
+    "url": "https://www.opentable.com/booking/experiences-availability?rid=1248058&restref=1248058&experienceId=815291&utm_source=external&utm_medium=referral&utm_campaign=shared",
+    "event_url": "https://showout.ai/events/annie-eastwood-and-billy-stapleton-sparrow-2026-12-16-170000",
+    "producer_url": "",
+    "ticket_url": "https://www.opentable.com/booking/experiences-availability?rid=1248058&restref=1248058&experienceId=815291&utm_source=external&utm_medium=referral&utm_campaign=shared",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "b18eef70ce2cfa54",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/annie-eastwood-and-billy-stapleton-sparrow-2026-12-16-170000"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "A Very Sinatra Christmas Special",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Olympic Rooftop Pavilion",
+    "producer": "",
+    "description": "A jazz vocalist sings holiday tunes that Frank Sinatra loved, at the Olympic Rooftop Pavilion. The show goes on even if it rains.",
+    "url": "https://feverup.com/m/138628",
+    "event_url": "https://showout.ai/events/a-very-sinatra-christmas-special-olympic-rooftop-pavilion-2026-12-16-211817",
+    "producer_url": "",
+    "ticket_url": "https://feverup.com/m/138628",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "1e69f63b61996553",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/a-very-sinatra-christmas-special-olympic-rooftop-pavilion-2026-12-16-211817"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Laser Nightmare Before Christmas",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Laser Dome at the Pacific Science Center",
+    "producer": "",
+    "description": "Two laser shows at the Laser Dome at the Pacific Science Center, set to the soundtrack of The Nightmare Before Christmas and music from the…",
+    "url": "https://showout.ai/events/laser-nightmare-before-christmas-laser-dome-at-the-pacific-science-center-2026-12-16-296338",
+    "event_url": "https://showout.ai/events/laser-nightmare-before-christmas-laser-dome-at-the-pacific-science-center-2026-12-16-296338",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "d8ceba2f88b4e351",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/laser-nightmare-before-christmas-laser-dome-at-the-pacific-science-center-2026-12-16-296338"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Velocity",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "The Spar",
+    "producer": "",
+    "description": "Velocity performs Weather Report's music at the University of Puget Sound, then plays hip holiday jazz live at Bakes Place.",
+    "url": "https://showout.ai/events/velocity-the-spar-2026-12-16-301684",
+    "event_url": "https://showout.ai/events/velocity-the-spar-2026-12-16-301684",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "e02131e6e082fd6e",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/velocity-the-spar-2026-12-16-301684"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Kinky Live Nude Figure Drawing",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Kink Center",
+    "producer": "",
+    "description": "A live nude figure drawing session at Kink Center where models pose in kink gear, couples, and scenes with extended times for drawing props.",
+    "url": "https://kinkcenter.org/calendar/kinky-live-nude-figure-drawing/f1HAWZXEEzv8LbWsbLQcCm",
+    "event_url": "https://showout.ai/events/kinky-live-nude-figure-drawing-kink-center-2026-12-16-310637",
+    "producer_url": "",
+    "ticket_url": "https://kinkcenter.org/calendar/kinky-live-nude-figure-drawing/f1HAWZXEEzv8LbWsbLQcCm",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "be35c7306a56030d",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/kinky-live-nude-figure-drawing-kink-center-2026-12-16-310637"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Holiday Jazz: Sam Hood",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Tipsy Blackbird Wine Bar",
+    "producer": "",
+    "description": "Kitsap pianist and vocalist Sam Hood plays holiday classics and jazz standards at Tipsy Blackbird Wine Bar.",
+    "url": "https://showout.ai/events/holiday-jazz-sam-hood-tipsy-blackbird-wine-bar-2026-12-16-310673",
+    "event_url": "https://showout.ai/events/holiday-jazz-sam-hood-tipsy-blackbird-wine-bar-2026-12-16-310673",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "0d734931c0db58ac",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/holiday-jazz-sam-hood-tipsy-blackbird-wine-bar-2026-12-16-310673"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Movie on the Lanes: The Polar Express",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Ocean5",
+    "producer": "",
+    "description": "Ocean5 shows The Polar Express on its big screens while you bowl. It is part of Holiday Spirit Week, which includes daily dress-up themes.",
+    "url": "https://showout.ai/events/movie-on-the-lanes-the-polar-express-ocean5-2026-12-16-329229",
+    "event_url": "https://showout.ai/events/movie-on-the-lanes-the-polar-express-ocean5-2026-12-16-329229",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "d599437b81c78891",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/movie-on-the-lanes-the-polar-express-ocean5-2026-12-16-329229"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Kellie Rose",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "The Alexis Royal Sonesta Hotel Seattle",
+    "producer": "",
+    "description": "Kellie Rose — Concert, The Alexis Royal Sonesta Hotel Seattle, Wednesday, December 16, 2026.",
+    "url": "https://www.bandsintown.com/e/109195230?app_id=spt_feed&came_from=281&utm_medium=web&utm_source=spt_feed&utm_campaign=event",
+    "event_url": "https://showout.ai/events/kellie-rose-the-alexis-royal-sonesta-hotel-seattle-2026-12-16-330159",
+    "producer_url": "",
+    "ticket_url": "https://www.bandsintown.com/e/109195230?app_id=spt_feed&came_from=281&utm_medium=web&utm_source=spt_feed&utm_campaign=event",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "db459845544efa43",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/kellie-rose-the-alexis-royal-sonesta-hotel-seattle-2026-12-16-330159"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Winter Solstice Showcase",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Lui Building - Cornish College of the Arts",
+    "producer": "",
+    "description": "The Cornish College of the Arts Design Department showcases student work from the Design, Game Art, and Illustration programs, with food, drinks, and…",
+    "url": "https://showout.ai/events/winter-solstice-showcase-lui-building-cornish-college-of-the-arts-2026-12-16-331445",
+    "event_url": "https://showout.ai/events/winter-solstice-showcase-lui-building-cornish-college-of-the-arts-2026-12-16-331445",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "65a04d5092378323",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/winter-solstice-showcase-lui-building-cornish-college-of-the-arts-2026-12-16-331445"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Home Team",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "The Vera Project",
+    "producer": "",
+    "description": "The Home Team, an American rock band from Seattle, performs at The Vera Project. The band includes vocalist Brian Butcher, bassist Ryne Olson, guitarist…",
+    "url": "https://www.bandsintown.com/e/109156622?app_id=spt_feed&came_from=281&utm_medium=web&utm_source=spt_feed&utm_campaign=event",
+    "event_url": "https://showout.ai/events/the-home-team-the-vera-project-2026-12-16-334668",
+    "producer_url": "",
+    "ticket_url": "https://www.bandsintown.com/e/109156622?app_id=spt_feed&came_from=281&utm_medium=web&utm_source=spt_feed&utm_campaign=event",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "3e01b71fa4be4713",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/the-home-team-the-vera-project-2026-12-16-334668"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Unspoken Truths of American History",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Dexter Horton Building",
+    "producer": "",
+    "description": "A discussion at the Dexter Horton Building on historical truths aimed at self-restoration and community healing, connected to Juneteenth and themes of…",
+    "url": "https://showout.ai/events/the-unspoken-truths-of-american-history-dexter-horton-building-2026-12-16-258774",
+    "event_url": "https://showout.ai/events/the-unspoken-truths-of-american-history-dexter-horton-building-2026-12-16-258774",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "d38144490a048523",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/the-unspoken-truths-of-american-history-dexter-horton-building-2026-12-16-258774"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Dead Poet Society x Honey Revenge",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "The Showbox",
+    "producer": "",
+    "description": "Dead Poet Society and Honey Revenge perform at The Showbox. Dead Poet Society's music blends anger and melody, drawing from their album 'Monarch' and…",
+    "url": "https://www.axs.com/events/1536062/dead-poet-society-x-honey-revenge-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+    "event_url": "https://showout.ai/events/dead-poet-society-x-honey-revenge-the-showbox-2026-12-16-22105",
+    "producer_url": "",
+    "ticket_url": "https://www.axs.com/events/1536062/dead-poet-society-x-honey-revenge-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "6861751a6f937d09",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/dead-poet-society-x-honey-revenge-the-showbox-2026-12-16-22105"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Mictlantecuhtli Aztec Dance Practice (Wednesdays)",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "The LAB @ 1010",
+    "producer": "",
+    "description": "Mictlantecuhtli-Mictlancihuatl hosts a community Aztec dance practice at Seattle Drum School of Music - The LAB @ 1010, open to all ages. The gathering…",
+    "url": "https://seattledrumschool.com/events/mictlantecuhtli-aztec-dance-practice/",
+    "event_url": "https://showout.ai/events/mictlantecuhtli-aztec-dance-practice-wednesdays-the-lab-1010-2026-11-11-185911",
+    "producer_url": "",
+    "ticket_url": "https://seattledrumschool.com/events/mictlantecuhtli-aztec-dance-practice/",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "996448ff257e67f2",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/mictlantecuhtli-aztec-dance-practice-wednesdays-the-lab-1010-2026-11-11-185911"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Paul Matthew Moore: Silent Reading Party (Over Dinner)",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Hotel Sorrento",
+    "producer": "",
+    "description": "Bring your own reading material and read silently in the Fireside Room at Hotel Sorrento while Paul Matthew Moore plays live piano. The Sorrento's…",
+    "url": "https://btt.boldtypetickets.com/events/189579455/silent-reading-party-over-dinner",
+    "event_url": "https://showout.ai/events/silent-reading-party-over-dinner-2026-12-16-272233",
+    "producer_url": "",
+    "ticket_url": "https://btt.boldtypetickets.com/events/189579455/silent-reading-party-over-dinner",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "2b6fbe33ca32d2dc",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/silent-reading-party-over-dinner-2026-12-16-272233"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Stories of Arrival",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Tukwila Historical Society",
+    "producer": "",
+    "description": "The Tukwila Historical Society hosts a monthly series where community members share stories of arrival and the experiences that shape Tukwila. It’s a…",
+    "url": "https://showout.ai/events/tukwila-historical-society-stories-of-arrival-tukwila-historical-society-2026-12-16-6361",
+    "event_url": "https://showout.ai/events/tukwila-historical-society-stories-of-arrival-tukwila-historical-society-2026-12-16-6361",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "409847e1a1614387",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/tukwila-historical-society-stories-of-arrival-tukwila-historical-society-2026-12-16-6361"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Holiday History Extravaganza with Vanishing Seattle",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Museum of History & Industry (MOHAI) — Faye G. Allen Grand Atrium",
+    "producer": "",
+    "description": "MOHAI and Vanishing Seattle host a history extravaganza with Drag Bingo hosted by Miss Intermission and GLAMAZONIA, local trivia, festive film clips by…",
+    "url": "https://showout.ai/events/holiday-history-extravaganza-with-vanishing-seattle-museum-of-history-and-industry-mohai-2026-12-16-45567",
+    "event_url": "https://showout.ai/events/holiday-history-extravaganza-with-vanishing-seattle-museum-of-history-and-industry-mohai-2026-12-16-45567",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "0d2b734ba9181f19",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/holiday-history-extravaganza-with-vanishing-seattle-museum-of-history-and-industry-mohai-2026-12-16-45567"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Westside Boogie",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Nectar Lounge",
+    "producer": "",
+    "description": "Compton rapper Westside Boogie performs at Nectar Lounge with 4ust Collective and DJ Indica Jones. Known for his confessional storytelling style, he has…",
+    "url": "https://www.tixr.com/groups/nectarlounge/events/westside-boogie-plus-4ust-collective-dj-indica-jones-208949",
+    "event_url": "https://showout.ai/events/westside-boogie-plus-dj-indica-jones-nectar-lounge-2026-12-16-88469",
+    "producer_url": "",
+    "ticket_url": "https://www.tixr.com/groups/nectarlounge/events/westside-boogie-plus-4ust-collective-dj-indica-jones-208949",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "8db7934346260e09",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/westside-boogie-plus-dj-indica-jones-nectar-lounge-2026-12-16-88469"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Pageant of the Nativity",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Saint Mark's Episcopal Cathedral",
+    "producer": "",
+    "description": "Saint Mark's Cathedral presents a telling of Christ's birth that fills the nave with angels, Magi, scripture, choristers, and music from nine centuries.…",
+    "url": "https://showout.ai/events/the-pageant-of-the-nativity-saint-marks-episcopal-cathedral-2026-12-16-122857",
+    "event_url": "https://showout.ai/events/the-pageant-of-the-nativity-saint-marks-episcopal-cathedral-2026-12-16-122857",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "fd70c3b8b3973380",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/the-pageant-of-the-nativity-saint-marks-episcopal-cathedral-2026-12-16-122857"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Matt Weiner, Jacob Zimmerman & Tony Foster",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "The Pink Door",
+    "producer": "",
+    "description": "Matt Weiner, Jacob Zimmerman and Tony Foster perform at The Pink Door. Matt Weiner is a Seattle-based double bass player who performs across jazz, folk…",
+    "url": "https://showout.ai/events/matt-weiner-jacob-zimmerman-and-tony-foster-the-pink-door-2026-12-16-128371",
+    "event_url": "https://showout.ai/events/matt-weiner-jacob-zimmerman-and-tony-foster-the-pink-door-2026-12-16-128371",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "552a622d8f47b813",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/matt-weiner-jacob-zimmerman-and-tony-foster-the-pink-door-2026-12-16-128371"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Winter Spirits",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Roosevelt High School",
+    "producer": "",
+    "description": "The Winter Spirits — Theater, Roosevelt High School, Wednesday, December 16, 2026.",
+    "url": "https://showout.ai/events/the-winter-spirits-roosevelt-high-school-2026-12-16-150052",
+    "event_url": "https://showout.ai/events/the-winter-spirits-roosevelt-high-school-2026-12-16-150052",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "8e0d2597bca132d2",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/the-winter-spirits-roosevelt-high-school-2026-12-16-150052"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Jump Monkeys",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "North City Bistro and Wine Shop",
+    "producer": "",
+    "description": "The Jump Monkeys play acoustic jump, swing, country, and blues at North City Bistro and Wine Shop, with special guests.",
+    "url": "https://showout.ai/events/the-jump-monkeys-north-city-bistro-and-wine-shop-2026-12-16-160164",
+    "event_url": "https://showout.ai/events/the-jump-monkeys-north-city-bistro-and-wine-shop-2026-12-16-160164",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "8c29a7ff18be2a9a",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/the-jump-monkeys-north-city-bistro-and-wine-shop-2026-12-16-160164"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Bird Trivia + Pint Night Fundraiser for Birds Connect Seattle",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Bizarre Brewing",
+    "producer": "",
+    "description": "The Birds Connect Seattle NextGen Council hosts bird trivia at Bizarre Brewing, with a dollar from every pint benefiting Birds Connect Seattle. All ages…",
+    "url": "https://showout.ai/events/bird-trivia-pint-night-fundraiser-for-birds-connect-seattle-bizarre-brewing-2026-12-16-182783",
+    "event_url": "https://showout.ai/events/bird-trivia-pint-night-fundraiser-for-birds-connect-seattle-bizarre-brewing-2026-12-16-182783",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "9a39e6d7f12e4559",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/bird-trivia-pint-night-fundraiser-for-birds-connect-seattle-bizarre-brewing-2026-12-16-182783"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Swervedriver",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Neumos",
+    "producer": "",
+    "description": "Swervedriver, the English alternative rock band formed in Oxford in 1989 around Adam Franklin and Jimmy Hartridge, play at Neumos. The band has released…",
+    "url": "https://www.axs.com/events/1443845/swervedriver-tickets?skin=neumos",
+    "event_url": "https://showout.ai/events/swervedriver-neumos-2026-12-16-184187",
+    "producer_url": "",
+    "ticket_url": "https://www.axs.com/events/1443845/swervedriver-tickets?skin=neumos",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "03b40586abce2607",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/swervedriver-neumos-2026-12-16-184187"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Harris Lemberg",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Salmon Bay Eagles - Fraternal Order of Eagles Aerie#2141",
+    "producer": "",
+    "description": "Harris Lemberg on piano, Buzzy Korkowski on bass, and Mauricio Castro Ruiz on drums play at Salmon Bay Eagles.",
+    "url": "https://showout.ai/events/harris-lemberg-salmon-bay-eagles-fraternal-order-of-eagles-aerie-2141-2026-12-16-189839",
+    "event_url": "https://showout.ai/events/harris-lemberg-salmon-bay-eagles-fraternal-order-of-eagles-aerie-2141-2026-12-16-189839",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "0ce10779aa9119ce",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/harris-lemberg-salmon-bay-eagles-fraternal-order-of-eagles-aerie-2141-2026-12-16-189839"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "SUGaR PLUM GARY",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Seattle Open Arts Place (formerly known as 18th & Union)",
+    "producer": "",
+    "description": "Jumpsuit is an experimental night for works-in-progress, crossing genres of live performance. Curated by the Short Shorts team, it gives performers more…",
+    "url": "https://radialtheater.org/sugar-plum-gary",
+    "event_url": "https://showout.ai/events/emmett-montgomerys-sugar-plum-gary-seattle-open-arts-place-2026-12-16-200613",
+    "producer_url": "",
+    "ticket_url": "https://radialtheater.org/sugar-plum-gary",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "aac0b41e07bdde79",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/emmett-montgomerys-sugar-plum-gary-seattle-open-arts-place-2026-12-16-200613"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Moviecat Trivia",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Central Cinema",
+    "producer": "",
+    "description": "Jess & Brian host MovieCat Trivia at Central Cinema, featuring big screen clips and unique categories for a multimedia trivia experience.",
+    "url": "https://www.central-cinema.com/checkout/showing/moviecat-trivia/4248449/",
+    "event_url": "https://showout.ai/events/moviecat-trivia-central-cinema-2026-12-16-229265",
+    "producer_url": "",
+    "ticket_url": "https://www.central-cinema.com/checkout/showing/moviecat-trivia/4248449/",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "d07346d9c2b0e810",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/moviecat-trivia-central-cinema-2026-12-16-229265"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Elf Buddy's Sing and Cheer Along",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Majestic Bay Theatres",
+    "producer": "",
+    "description": "A screening of the movie where Buddy the elf goes to New York to find his father, with opportunities to sing and cheer along. It's at Majestic Bay…",
+    "url": "https://showout.ai/events/elf-buddys-sing-and-cheer-along-majestic-bay-theatres-2026-12-16-283094",
+    "event_url": "https://showout.ai/events/elf-buddys-sing-and-cheer-along-majestic-bay-theatres-2026-12-16-283094",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "feb6bd3e6f93983f",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/elf-buddys-sing-and-cheer-along-majestic-bay-theatres-2026-12-16-283094"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Prog!",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Mermaid Lounge — Seattle",
+    "producer": "",
+    "description": "Crates of obscure progressive music, with thought-provoking lyrics and intricate finger-tapping, await at Mermaid Lounge. Fine drinks and cool company…",
+    "url": "https://showout.ai/events/prog-mermaid-lounge-2026-12-16-288294",
+    "event_url": "https://showout.ai/events/prog-mermaid-lounge-2026-12-16-288294",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "96571ddb3a6efa02",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/prog-mermaid-lounge-2026-12-16-288294"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Pride Skate: A Tribute to Brandi Carlile",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Southgate Roller Rink",
+    "producer": "",
+    "description": "Southgate Roller Rink and the Seattle Bramily host a Pride Skate tribute to Brandi Carlile, with DJ Slayground, a Brandi-themed drag show, and Baby…",
+    "url": "https://www.strangertickets.com/events/189487991/pride-skate-a-tribute-to-brandi-carlile",
+    "event_url": "https://showout.ai/events/pride-skate-a-tribute-to-brandi-carlile-southgate-roller-rink-2026-12-16-289044",
+    "producer_url": "",
+    "ticket_url": "https://www.strangertickets.com/events/189487991/pride-skate-a-tribute-to-brandi-carlile",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "12da14e3c5ecd922",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/pride-skate-a-tribute-to-brandi-carlile-southgate-roller-rink-2026-12-16-289044"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Holiday PAW-MEET!",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Ounces Taproom & Beer Garden",
+    "producer": "",
+    "description": "Bring your dog in festive attire to Ounces Taproom & Beer Garden to meet other local dog owners. This is the first of a monthly casual gathering for pups…",
+    "url": "https://www.ounceswestseattle.com/events/holiday-paw-meet",
+    "event_url": "https://showout.ai/events/holiday-paw-meet-ounces-taproom-and-beer-garden-2026-12-16-296168",
+    "producer_url": "",
+    "ticket_url": "https://www.ounceswestseattle.com/events/holiday-paw-meet",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "3291ee9ff6e92b00",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/holiday-paw-meet-ounces-taproom-and-beer-garden-2026-12-16-296168"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Vicci Martinez & Emily Tarver",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Airport Tavern Music Hall",
+    "producer": "",
+    "description": "Vicci Martinez and Emily Tarver perform a holiday home show at Airport Tavern Music Hall.",
+    "url": "https://seetickets.us/event/vicci-martinez-and-emily-tarver/712180",
+    "event_url": "https://showout.ai/events/vicci-martinez-and-emily-tarver-airport-tavern-music-hall-2026-12-16-300752",
+    "producer_url": "",
+    "ticket_url": "https://seetickets.us/event/vicci-martinez-and-emily-tarver/712180",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "550ca467ad216c25",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/vicci-martinez-and-emily-tarver-airport-tavern-music-hall-2026-12-16-300752"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "SADDLE!",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "The Mountain Room: Bar at the R",
+    "producer": "",
+    "description": "A night of queer line dancing and partner dancing at The Mountain Room, with a dedicated beginner hour. The event is a collaboration between Hitchtown…",
+    "url": "https://tickets.venuepilot.com/e/ah-saddle-lgbtq-line-dancing-2026-12-16-the-mountain-room-bar-at-the-r-seattle-dc323b",
+    "event_url": "https://showout.ai/events/saddle-the-mountain-room-bar-at-the-r-2026-12-16-305155",
+    "producer_url": "",
+    "ticket_url": "https://tickets.venuepilot.com/e/ah-saddle-lgbtq-line-dancing-2026-12-16-the-mountain-room-bar-at-the-r-seattle-dc323b",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "928e9dcbab4e0f91",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/saddle-the-mountain-room-bar-at-the-r-2026-12-16-305155"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Laugh Out Loud Comedy Night: Joe Crudo, Adam Tiller and Claude Stuart",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Quil Ceda Creek Casino — The Stage",
+    "producer": "",
+    "description": "Laugh Out Loud Comedy Night: Joe Crudo, Adam Tiller and Claude Stuart — Comedy, Quil Ceda Creek Casino — The Stage, Wednesday, December 16, 2026.",
+    "url": "https://showout.ai/events/laugh-out-loud-comedy-night-joe-crudo-adam-tiller-and-claude-stuart-quil-ceda-creek-casino-2026-12-16-310217",
+    "event_url": "https://showout.ai/events/laugh-out-loud-comedy-night-joe-crudo-adam-tiller-and-claude-stuart-quil-ceda-creek-casino-2026-12-16-310217",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "ac9782a19d328a9c",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/laugh-out-loud-comedy-night-joe-crudo-adam-tiller-and-claude-stuart-quil-ceda-creek-casino-2026-12-16-310217"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Umer Piracha | Sufi Vocals & Improvisation",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Vermillion",
+    "producer": "",
+    "description": "Umer Piracha, a vocalist from Multan now based in Brooklyn, performs solo Sufi vocals and improvisation at Vermillion. His work blends khayal and qawwali…",
+    "url": "https://showout.ai/events/umer-piracha-sufi-vocals-and-improvisation-vermillion-2026-12-16-310808",
+    "event_url": "https://showout.ai/events/umer-piracha-sufi-vocals-and-improvisation-vermillion-2026-12-16-310808",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "131b958c7149125d",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/umer-piracha-sufi-vocals-and-improvisation-vermillion-2026-12-16-310808"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Seattle Symphony Holiday Series",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Benaroya Hall",
+    "producer": "",
+    "description": "The Seattle Symphony performs at Benaroya Hall. The Seattle Symphony is an American orchestra based in Seattle, Washington, and is resident at Benaroya…",
+    "url": "https://showout.ai/events/seattle-symphony-holiday-series-benaroya-hall-2026-12-16-331202",
+    "event_url": "https://showout.ai/events/seattle-symphony-holiday-series-benaroya-hall-2026-12-16-331202",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "617e761155212f4a",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/seattle-symphony-holiday-series-benaroya-hall-2026-12-16-331202"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Radiohead - OK Computer",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Shibuya HiFi",
+    "producer": "",
+    "description": "Radiohead's album OK Computer is played at Shibuya HiFi, blending dystopian themes with experimental rock.",
+    "url": "https://www.shibuyahifi.com/event-details/radiohead-ok-computer-8",
+    "event_url": "https://showout.ai/events/radiohead-ok-computer-shibuya-hifi-2026-12-16-335151",
+    "producer_url": "",
+    "ticket_url": "https://www.shibuyahifi.com/event-details/radiohead-ok-computer-8",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "e28ac07e36babbba",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/radiohead-ok-computer-shibuya-hifi-2026-12-16-335151"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Doug Beavers",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Dimitriou's Jazz Alley",
+    "producer": "",
+    "description": "Doug Beavers performs at Dimitriou's Jazz Alley. Beavers is a Grammy Award-winning trombonist, composer, and arranger based in New York who leads his own…",
+    "url": "https://www.bandsintown.com/e/108864263?app_id=spt_feed&came_from=281&utm_medium=web&utm_source=spt_feed&utm_campaign=event",
+    "event_url": "https://showout.ai/events/doug-beavers-dimitrious-jazz-alley-2026-12-16-336320",
+    "producer_url": "",
+    "ticket_url": "https://www.bandsintown.com/e/108864263?app_id=spt_feed&came_from=281&utm_medium=web&utm_source=spt_feed&utm_campaign=event",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "4c10ea292e130216",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/doug-beavers-dimitrious-jazz-alley-2026-12-16-336320"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Reji Marc",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "The Point",
+    "producer": "",
+    "description": "Reji Marc performs at The Point. Reji Marc is an entrepreneur, songwriter, guitarist, and vocalist from Seattle who performs Alternative Blues Rock 'n'…",
+    "url": "https://www.bandsintown.com/e/109287408?app_id=spt_feed&came_from=281&utm_medium=web&utm_source=spt_feed&utm_campaign=event",
+    "event_url": "https://showout.ai/events/reji-marc-the-point-2026-12-16-336321",
+    "producer_url": "",
+    "ticket_url": "https://www.bandsintown.com/e/109287408?app_id=spt_feed&came_from=281&utm_medium=web&utm_source=spt_feed&utm_campaign=event",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "14723f563b08e305",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/reji-marc-the-point-2026-12-16-336321"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Poetry Potluck",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Ballard Branch - The Seattle Public Library",
+    "producer": "",
+    "description": "Poetry Potluck — Spoken Word / Reading, Ballard Branch - The Seattle Public Library, Wednesday, December 16, 2026.",
+    "url": "https://showout.ai/events/poetry-potluck-ballard-branch-the-seattle-public-library-2026-12-16-332532",
+    "event_url": "https://showout.ai/events/poetry-potluck-ballard-branch-the-seattle-public-library-2026-12-16-332532",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "8bcd49afcffd38b5",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/poetry-potluck-ballard-branch-the-seattle-public-library-2026-12-16-332532"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Dressing Room's Mistletoe Manor",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Can Can Seattle: A Culinary Cabaret",
+    "producer": "",
+    "description": "The Dressing Room at Can Can Seattle is transformed into Mistletoe Manor, a festive hideaway above Pike Place Market with vintage Christmas decorations.…",
+    "url": "https://showout.ai/events/the-dressing-rooms-mistletoe-manor-can-can-seattle-a-culinary-cabaret-2026-12-16-334642",
+    "event_url": "https://showout.ai/events/the-dressing-rooms-mistletoe-manor-can-can-seattle-a-culinary-cabaret-2026-12-16-334642",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "f765ef787dfa8238",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/the-dressing-rooms-mistletoe-manor-can-can-seattle-a-culinary-cabaret-2026-12-16-334642"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Everett Silvertips vs. Calgary Hitmen",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Angel of the Winds Arena",
+    "producer": "",
+    "description": "The Everett Silvertips face the Calgary Hitmen in a WHL regular season hockey game at Angel of the Winds Arena.",
+    "url": "https://www.ticketmaster.com/event/0F0064F6A4E4B432",
+    "event_url": "https://showout.ai/events/everett-silvertips-vs-calgary-hitmen-angel-of-the-winds-arena-2026-12-16-29584",
+    "producer_url": "",
+    "ticket_url": "https://www.ticketmaster.com/event/0F0064F6A4E4B432",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "0cdcae8069a0f3e2",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/everett-silvertips-vs-calgary-hitmen-angel-of-the-winds-arena-2026-12-16-29584"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Fargo in 35mm",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "SIFF Film Center",
+    "producer": "",
+    "description": "SIFF Film Center shows the 30th anniversary screening of Fargo in 35mm. Jerry Lundegaard hires two thugs to kidnap his wife, and Police Chief Marge…",
+    "url": "https://showout.ai/events/fargo-in-35mm-siff-film-center-2026-12-16-222436",
+    "event_url": "https://showout.ai/events/fargo-in-35mm-siff-film-center-2026-12-16-222436",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "a567e295dfa266b2",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/fargo-in-35mm-siff-film-center-2026-12-16-222436"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Eddie Pepitone",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Emerald City Comedy Club",
+    "producer": "",
+    "description": "Eddie Pepitone performs stand-up comedy at Emerald City Comedy Club, blending social rage, self-doubt, and sardonic enlightenment in an energetic show.",
+    "url": "https://emeraldcitycomedy.com/shows/388837",
+    "event_url": "https://showout.ai/events/eddie-pepitone-emerald-city-comedy-club-2026-12-16-21399",
+    "producer_url": "",
+    "ticket_url": "https://emeraldcitycomedy.com/shows/388837",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "d64460561c8ca194",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/eddie-pepitone-emerald-city-comedy-club-2026-12-16-21399"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Beer & Ballet",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Marion Oliver McCaw Hall",
+    "producer": "",
+    "description": "George Balanchine’s The Nutcracker® at McCaw Hall features the PNB Orchestra, dance performances, sets, and costumes.",
+    "url": "https://bit.ly/PNB-The-Nutcracker",
+    "event_url": "https://showout.ai/events/george-balanchines-the-nutcracker-mccaw-hall-2026-12-16-33799",
+    "producer_url": "",
+    "ticket_url": "https://bit.ly/PNB-The-Nutcracker",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "66dec363331fe333",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/george-balanchines-the-nutcracker-mccaw-hall-2026-12-16-33799"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Cascadia Big Band Christmas Show",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "The Royal Room Seattle",
+    "producer": "",
+    "description": "Cascadia Big Band plays Christmas classics at The Royal Room Seattle, with Roger Bare on vocals.",
+    "url": "https://showout.ai/events/cascadia-big-band-christmas-show-the-royal-room-seattle-2026-12-16-39020",
+    "event_url": "https://showout.ai/events/cascadia-big-band-christmas-show-the-royal-room-seattle-2026-12-16-39020",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "8e77995f2fc318de",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/cascadia-big-band-christmas-show-the-royal-room-seattle-2026-12-16-39020"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Tracey Nelson",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Black Lodge",
+    "producer": "",
+    "description": "Tracey Nelson performs at Black Lodge. Nelson is a New York singer-songwriter who plays country-inflected indie rock with earnest, esoteric lyrics.",
+    "url": "https://opendatecal.theveraproject.org/events/tracey-nelson-december-16-2026-759105/",
+    "event_url": "https://showout.ai/events/tracey-nelson-black-lodge-2026-12-16-107476",
+    "producer_url": "",
+    "ticket_url": "https://opendatecal.theveraproject.org/events/tracey-nelson-december-16-2026-759105/",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "5bdf0dc789865355",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/tracey-nelson-black-lodge-2026-12-16-107476"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Year in Review 2026",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Town Hall Seattle — The Great Hall",
+    "producer": "",
+    "description": "KUOW's Bill Radke and special guests take the stage at Town Hall Seattle to look back at 2026 with insights, laughs, and surprises, reflecting on the…",
+    "url": "https://www.eventbrite.com/e/year-in-review-2026-tickets-2002768509525",
+    "event_url": "https://showout.ai/events/year-in-review-2026-town-hall-seattle-2026-12-16-126052",
+    "producer_url": "",
+    "ticket_url": "https://www.eventbrite.com/e/year-in-review-2026-tickets-2002768509525",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "e31d83f5328e75e9",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/year-in-review-2026-town-hall-seattle-2026-12-16-126052"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Faculty Concert: Craig Sheppard and Rachel Lee Priday, Beethoven Sonatas, Part 1",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Meany Hall",
+    "producer": "",
+    "description": "Faculty colleagues Craig Sheppard and Rachel Lee Priday perform the complete Beethoven sonatas for piano and violin over two evenings, starting on the…",
+    "url": "https://ticketing.artsevents.washington.edu/13327/13329",
+    "event_url": "https://showout.ai/events/faculty-concert-craig-sheppard-and-rachel-lee-priday-beethoven-sonatas-part-1-meany-hall-2026-12-16-164948",
+    "producer_url": "",
+    "ticket_url": "https://ticketing.artsevents.washington.edu/13327/13329",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "2ecefbab5c0fac89",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/faculty-concert-craig-sheppard-and-rachel-lee-priday-beethoven-sonatas-part-1-meany-hall-2026-12-16-164948"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Dickens Carolers of Seattle",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Stimson-Green Mansion",
+    "producer": "",
+    "description": "The Dickens Carolers of Seattle perform at the Stimson-Green Mansion.",
+    "url": "https://preservewa.app.neoncrm.com/forms/dickens-carolers-concert-dec-16-2026-reg",
+    "event_url": "https://showout.ai/events/the-dickens-carolers-of-seattle-stimson-green-mansion-2026-12-16-173294",
+    "producer_url": "",
+    "ticket_url": "https://preservewa.app.neoncrm.com/forms/dickens-carolers-concert-dec-16-2026-reg",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "500626ad85284148",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/the-dickens-carolers-of-seattle-stimson-green-mansion-2026-12-16-173294"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Come From Away",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Village Theatre — ISSAQUAH",
+    "producer": "",
+    "description": "A musical with book, music, and lyrics by Irene Sankoff and David Hein, originally produced by Junkyard Dog Productions, at Village Theatre.",
+    "url": "https://villagetheatre.org/mainstage/come-from-away-iss/",
+    "event_url": "https://showout.ai/events/come-from-away-village-theatre-2026-12-16-188580",
+    "producer_url": "",
+    "ticket_url": "https://villagetheatre.org/mainstage/come-from-away-iss/",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "c055651b15153b09",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/come-from-away-village-theatre-2026-12-16-188580"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Peter Pan Goes Wrong",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Bagley Wright Theater",
+    "producer": "",
+    "description": "The Cornley Drama Society attempts to stage Peter Pan at the Bagley Wright Theater, with a series of mishaps and mayhem unfolding. A joyfully escalating…",
+    "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong/performances",
+    "event_url": "https://showout.ai/events/peter-pan-goes-wrong-bagley-wright-theater-2026-12-16-193440",
+    "producer_url": "",
+    "ticket_url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong/performances",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "d9ab17e02cac7a42",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/peter-pan-goes-wrong-bagley-wright-theater-2026-12-16-193440"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "TV STAR • 44GO Live Taping",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Central Saloon",
+    "producer": "",
+    "description": "Band In Seattle is taping its twelfth season at Central Saloon, with performances by TV STAR (indie rock) and 44GO (shoegaze rock). You can be part of…",
+    "url": "https://showout.ai/events/tv-star-44go-band-in-seattle-live-taping-central-saloon-2026-12-16-200685",
+    "event_url": "https://showout.ai/events/tv-star-44go-band-in-seattle-live-taping-central-saloon-2026-12-16-200685",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "a543a5321fef8daf",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/tv-star-44go-band-in-seattle-live-taping-central-saloon-2026-12-16-200685"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Super Krewe",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Sea Monster Lounge",
+    "producer": "",
+    "description": "Super Krewe, a Seattle brass ensemble, plays a mix of original songs and curated classics inspired by New Orleans street-band tradition at Sea Monster…",
+    "url": "https://showout.ai/events/super-krewe-sea-monster-lounge-2026-12-16-202584",
+    "event_url": "https://showout.ai/events/super-krewe-sea-monster-lounge-2026-12-16-202584",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "d92876dd1dea1172",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/super-krewe-sea-monster-lounge-2026-12-16-202584"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Keith Baggerly & the Roadside Attraction Big Band Holiday Show",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Aurora Borealis",
+    "producer": "",
+    "description": "Keith Baggerly & the Roadside Attraction Big Band play Jazz, Blues, Swing, and Standards at Aurora Borealis.",
+    "url": "https://showout.ai/events/keith-baggerly-and-the-roadside-attraction-big-band-holiday-show-aurora-borealis-2026-12-16-207393",
+    "event_url": "https://showout.ai/events/keith-baggerly-and-the-roadside-attraction-big-band-holiday-show-aurora-borealis-2026-12-16-207393",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "e98f88e93e64964b",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/keith-baggerly-and-the-roadside-attraction-big-band-holiday-show-aurora-borealis-2026-12-16-207393"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Oy Vey in a Manger",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Everett Performing Arts Center",
+    "producer": "",
+    "description": "The Kinsey Sicks perform at Everett Performing Arts Center. They are an a cappella quartet known as 'America's Favorite Dragapella Beautyshop Quartet'.",
+    "url": "https://villagetheatre.org/villagetheatrepresents/iframe-oy-vey/",
+    "event_url": "https://showout.ai/events/oy-vey-in-a-manger-everett-performing-arts-center-2026-12-16-276537",
+    "producer_url": "",
+    "ticket_url": "https://villagetheatre.org/villagetheatrepresents/iframe-oy-vey/",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "90cadbd294a55116",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/oy-vey-in-a-manger-everett-performing-arts-center-2026-12-16-276537"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Hundreds Of Beavers",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Tasveer",
+    "producer": "",
+    "description": "A drunken applejack salesman in the 19th century must become a fur trapper by defeating hundreds of beavers. The film stars Ryland Brickson Cole Tews,…",
+    "url": "https://showout.ai/events/hundreds-of-beavers-tasveer-2026-12-16-282921",
+    "event_url": "https://showout.ai/events/hundreds-of-beavers-tasveer-2026-12-16-282921",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "3bd5dbc42cdd5ed5",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/hundreds-of-beavers-tasveer-2026-12-16-282921"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Laser Trans-Siberian Orchestra",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Laser Dome at the Pacific Science Center",
+    "producer": "",
+    "description": "Two laser shows at the Laser Dome at the Pacific Science Center, one set to the soundtrack of The Nightmare Before Christmas and the other to music from…",
+    "url": "https://showout.ai/events/laser-trans-siberian-orchestra-laser-dome-at-the-pacific-science-center-2026-12-16-296339",
+    "event_url": "https://showout.ai/events/laser-trans-siberian-orchestra-laser-dome-at-the-pacific-science-center-2026-12-16-296339",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "2e66b3d9b3bfab36",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/laser-trans-siberian-orchestra-laser-dome-at-the-pacific-science-center-2026-12-16-296339"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Waterfront Comedy Night",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Wild Haus Floating Saunas",
+    "producer": "",
+    "description": "Three comics perform an hour-plus show at Wild Haus Floating Saunas, a new waterfront venue.",
+    "url": "https://www.eventbrite.com/e/waterfront-comedy-night-tickets-2005646315119",
+    "event_url": "https://showout.ai/events/winter-comedy-night-wild-haus-floating-saunas-2026-12-16-298146",
+    "producer_url": "",
+    "ticket_url": "https://www.eventbrite.com/e/waterfront-comedy-night-tickets-2005646315119",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "5ffc6ae11cc165ac",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/winter-comedy-night-wild-haus-floating-saunas-2026-12-16-298146"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Hallmarked",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Tacoma Little Theatre",
+    "producer": "",
+    "description": "A West Coast premiere musical comedy that affectionately spoofs Hallmark movies, following Julie as a visit to Vermont challenges her resolve to avoid a…",
+    "url": "https://showout.ai/events/hallmarked-tacoma-little-theatre-2026-12-16-335487",
+    "event_url": "https://showout.ai/events/hallmarked-tacoma-little-theatre-2026-12-16-335487",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "ea5be1d510c4c278",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/hallmarked-tacoma-little-theatre-2026-12-16-335487"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "WESTERN WEDNESDAYS: Country Dance Night",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Hidden Hall",
+    "producer": "",
+    "description": "Hidden Hall hosts a country dance night with Hoot&Holler and Dance Rangers, featuring line dancing, two step, and swing to classic and modern country…",
+    "url": "https://www.tixr.com/groups/hiddenhall/events/western-wednesdays-country-dance-night-204438",
+    "event_url": "https://showout.ai/events/western-wednesdays-country-dance-night-hidden-hall-2026-12-16-18106",
+    "producer_url": "",
+    "ticket_url": "https://www.tixr.com/groups/hiddenhall/events/western-wednesdays-country-dance-night-204438",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "ddf75011cd17d5f1",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/western-wednesdays-country-dance-night-hidden-hall-2026-12-16-18106"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Localities/ An Odyssey Pt.III",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Spectrum Dance Theater",
+    "producer": "",
+    "description": "Donald Byrd’s Localities/An Odyssey, Pt. 3 is a series of dance works inspired by his unpublished memoir, performed by Spectrum Dance Theater company…",
+    "url": "https://ci.ovationtix.com/36947/production/1286931",
+    "event_url": "https://showout.ai/events/spectrum-dance-theater-localities-an-odyssey-pt-3-spectrum-dance-theater-2026-12-16-33549",
+    "producer_url": "",
+    "ticket_url": "https://ci.ovationtix.com/36947/production/1286931",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "a1711f82eb7f861e",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/spectrum-dance-theater-localities-an-odyssey-pt-3-spectrum-dance-theater-2026-12-16-33549"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "JD McPherson - SOCKS: A Rock N' Roll Christmas Tour",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Tractor Tavern",
+    "producer": "",
+    "description": "JD McPherson performs at Tractor Tavern. JD McPherson is an American singer-songwriter and guitarist from Broken Arrow, Oklahoma, known for a retro sound…",
+    "url": "https://app.opendate.io/e/sold-out-jd-mcpherson-socks-a-rock-n-roll-christmas-tour-december-16-2026-761631",
+    "event_url": "https://showout.ai/events/jd-mcpherson-socks-a-rock-n-roll-christmas-tour-tractor-tavern-2026-12-16-34888",
+    "producer_url": "",
+    "ticket_url": "https://app.opendate.io/e/sold-out-jd-mcpherson-socks-a-rock-n-roll-christmas-tour-december-16-2026-761631",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "a9777e1957565553",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/jd-mcpherson-socks-a-rock-n-roll-christmas-tour-tractor-tavern-2026-12-16-34888"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "A Holiday Spectacular: Mitch and his Merry Melody Makers, Buddy Jolly",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "The Sunset Tavern",
+    "producer": "",
+    "description": "Mitch and his Merry Melody Makers and Buddy Jolly perform at The Sunset Tavern.",
+    "url": "https://dice.fm/event/a-holiday-spectacular-mitch-and-his-merry-melody-makers-buddy-jolly-16th-dec-the-sunset-tavern-seattle-tickets",
+    "event_url": "https://showout.ai/events/a-holiday-spectacular-mitch-and-his-merry-melody-makers-buddy-jolly-the-sunset-tavern-2026-12-16-71085",
+    "producer_url": "",
+    "ticket_url": "https://dice.fm/event/a-holiday-spectacular-mitch-and-his-merry-melody-makers-buddy-jolly-16th-dec-the-sunset-tavern-seattle-tickets",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "067b191c39583c91",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/a-holiday-spectacular-mitch-and-his-merry-melody-makers-buddy-jolly-the-sunset-tavern-2026-12-16-71085"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Criminal Presents: An Evening with Phoebe Judge",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Neptune Theatre",
+    "producer": "",
+    "description": "Phoebe Judge, host of the podcast Criminal, tells stories about her own eccentric family and the secrets that shaped her life and work. This is an…",
+    "url": "https://showout.ai/events/phoebe-judge-neptune-theatre-2026-12-16-103503",
+    "event_url": "https://showout.ai/events/phoebe-judge-neptune-theatre-2026-12-16-103503",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "4d7415017da40ee7",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/phoebe-judge-neptune-theatre-2026-12-16-103503"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "SPELL SLAYERS LIVE | Magic: The Gathering with Bosco, Irene the Alien, Maldhound, Jane Don't",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "The Crocodile",
+    "producer": "",
+    "description": "Bosco and Irene the Alien host a live Magic: The Gathering Commander game at The Crocodile, joined by Maldhound and Jane Don't. The game features special…",
+    "url": "https://calendar.thecrocodile.com/shows/spell-slayers-live-magic-the-gathering-with-bosco-irene-the-alien-maldhound-jane-don-t-16-dec",
+    "event_url": "https://showout.ai/events/spell-slayers-live-magic-the-gathering-with-bosco-irene-the-alien-maldhound-jane-dont-the-crocodile-2026-12-16-109891",
+    "producer_url": "",
+    "ticket_url": "https://calendar.thecrocodile.com/shows/spell-slayers-live-magic-the-gathering-with-bosco-irene-the-alien-maldhound-jane-don-t-16-dec",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "7b009ff7e5936bed",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/spell-slayers-live-magic-the-gathering-with-bosco-irene-the-alien-maldhound-jane-dont-the-crocodile-2026-12-16-109891"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Alex Dugdale Trio",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Zig Zag Cafe",
+    "producer": "",
+    "description": "Alex Dugdale Trio — Concert, Zig Zag Cafe, Wednesday, December 16, 2026.",
+    "url": "https://showout.ai/events/alex-dugdale-trio-zig-zag-cafe-2026-12-16-128372",
+    "event_url": "https://showout.ai/events/alex-dugdale-trio-zig-zag-cafe-2026-12-16-128372",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "c7245c58df9f8fd9",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/alex-dugdale-trio-zig-zag-cafe-2026-12-16-128372"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Loose Wing + Pilot Seat + The Hugs + David Coppin Lanegan",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Conor Byrne Pub (Cooperative)",
+    "producer": "",
+    "description": "Loose Wing plays hook-laden psychedelic Americana and indie-pop, with songs by Claire Tucker of Black Nite Crash. Pilot Seat fuses indie and alternative…",
+    "url": "https://app.opendate.io/e/loose-wing-pilot-seat-the-hugs-david-coppin-lanegan-december-16-2026-804762",
+    "event_url": "https://showout.ai/events/loose-wing-pilot-seat-the-hugs-david-coppin-lanegan-conor-byrne-pub-cooperative-2026-12-16-129810",
+    "producer_url": "",
+    "ticket_url": "https://app.opendate.io/e/loose-wing-pilot-seat-the-hugs-david-coppin-lanegan-december-16-2026-804762",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "7d4080c4f2d394b2",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/loose-wing-pilot-seat-the-hugs-david-coppin-lanegan-conor-byrne-pub-cooperative-2026-12-16-129810"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Black Mariah Theater, Margo Adrift & Hex City",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "The Rabbit Box",
+    "producer": "",
+    "description": "Black Mariah Theater, Margo Adrift, and Hex City present 'Bands In Wonderland', an evening of theatrical and transcendental music at The Rabbit Box. Hex…",
+    "url": "https://www.pikeplacemarket.org/events-calendar/black-mariah-theater-margo-adrift-hex-city/",
+    "event_url": "https://showout.ai/events/hex-city-black-mariah-theater-and-margo-adrift-the-rabbit-box-2026-12-16-159454",
+    "producer_url": "",
+    "ticket_url": "https://www.pikeplacemarket.org/events-calendar/black-mariah-theater-margo-adrift-hex-city/",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "a9ffbacc524bca7f",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/hex-city-black-mariah-theater-and-margo-adrift-the-rabbit-box-2026-12-16-159454"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Mikey Flores, The Prince On, Happy Feather, Rose Winter",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Chop Suey",
+    "producer": "",
+    "description": "Mikey Flores, The Prince On, Happy Feather, and Rose Winter perform at Chop Suey.",
+    "url": "https://www.ticketweb.com/event/mikey-flores-the-prince-on-chop-suey-tickets/14415234?REFID=clientsitewp",
+    "event_url": "https://showout.ai/events/live-music-mikey-flores-the-prince-on-kataniica-carl-christensen-chop-suey-2026-12-16-175264",
+    "producer_url": "",
+    "ticket_url": "https://www.ticketweb.com/event/mikey-flores-the-prince-on-chop-suey-tickets/14415234?REFID=clientsitewp",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "960b2186e0a31dd3",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/live-music-mikey-flores-the-prince-on-kataniica-carl-christensen-chop-suey-2026-12-16-175264"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Sueños de Salsa Salsa y Bachata",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Suenos de Salsa",
+    "producer": "",
+    "description": "Sueños de Salsa Salsa y Bachata — Dance, Suenos de Salsa, Wednesday, December 16, 2026.",
+    "url": "https://showout.ai/events/suenos-de-salsa-salsa-y-bachata-suenos-de-salsa-2026-12-16-184548",
+    "event_url": "https://showout.ai/events/suenos-de-salsa-salsa-y-bachata-suenos-de-salsa-2026-12-16-184548",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "867c8d2250c2d2a1",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/suenos-de-salsa-salsa-y-bachata-suenos-de-salsa-2026-12-16-184548"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Leché! - Every 3rd Wednesday!",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Unicorn",
+    "producer": "",
+    "description": "Leché! is a Latinx drag variety show at Unicorn, featuring drag performances, drinks, food, and music.",
+    "url": "https://www.eventbrite.com/e/leche-a-holiday-latinx-drag-show-tickets-1999881269713",
+    "event_url": "https://showout.ai/events/leche-every-3rd-wednesday-unicorn-2026-12-16-5231",
+    "producer_url": "",
+    "ticket_url": "https://www.eventbrite.com/e/leche-a-holiday-latinx-drag-show-tickets-1999881269713",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "456e4bef602142c7",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/leche-every-3rd-wednesday-unicorn-2026-12-16-5231"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "SWING Dance + FREE Beginner Drop-in Lesson",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Reverie Ballroom",
+    "producer": "",
+    "description": "Swing and Lindy Hop dancing with a free beginner drop-in lesson at Reverie Ballroom. The lesson leads into a social dance, and blues dancing happens…",
+    "url": "https://showout.ai/events/swing-dance-free-beginner-drop-in-lesson-reverie-ballroom-2026-12-16-30223",
+    "event_url": "https://showout.ai/events/swing-dance-free-beginner-drop-in-lesson-reverie-ballroom-2026-12-16-30223",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "6030d82e8291619c",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/swing-dance-free-beginner-drop-in-lesson-reverie-ballroom-2026-12-16-30223"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Dub Lounge International",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "performance_dates": [
+      "2026-12-16"
+    ],
+    "venue": "Sea Monster Lounge",
+    "producer": "",
+    "description": "Dub Lounge International, a reggae band from Seattle, plays roots, reggae, and dub with live improvisation at Sea Monster Lounge.",
+    "url": "https://showout.ai/events/dub-lounge-international-sea-monster-lounge-2026-12-16-270033",
+    "event_url": "https://showout.ai/events/dub-lounge-international-sea-monster-lounge-2026-12-16-270033",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "753053f3db2b4ba0",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-16",
+        "event_url": "https://showout.ai/events/dub-lounge-international-sea-monster-lounge-2026-12-16-270033"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Seattle Rap Story Lab: Free Rap Writing Workshop",
+    "start_date": "2026-12-19",
+    "end_date": "2027-01-23",
+    "performance_dates": [
+      "2026-12-19",
+      "2026-12-26",
+      "2027-01-09",
+      "2027-01-23"
+    ],
+    "venue": "Broadview Branch - The Seattle Public Library",
+    "producer": "",
+    "description": "A free drop-in workshop at the Broadview Branch of The Seattle Public Library where young rappers, singers, songwriters, producers and DJs can write from…",
+    "url": "https://showout.ai/events/seattle-rap-story-lab-free-rap-writing-workshop-broadview-branch-the-seattle-public-library-2027-01-23-335054",
+    "event_url": "https://showout.ai/events/seattle-rap-story-lab-free-rap-writing-workshop-broadview-branch-the-seattle-public-library-2027-01-23-335054",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "77581b8347d4ce92",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-19",
+        "event_url": "https://showout.ai/events/seattle-rap-story-lab-free-rap-writing-workshop-broadview-branch-the-seattle-public-library-2026-12-19-335015"
+      },
+      {
+        "date": "2026-12-26",
+        "event_url": "https://showout.ai/events/seattle-rap-story-lab-free-rap-writing-workshop-broadview-branch-the-seattle-public-library-2026-12-26-335021"
+      },
+      {
+        "date": "2027-01-09",
+        "event_url": "https://showout.ai/events/seattle-rap-story-lab-free-rap-writing-workshop-broadview-branch-the-seattle-public-library-2027-01-09-335033"
+      },
+      {
+        "date": "2027-01-23",
+        "event_url": "https://showout.ai/events/seattle-rap-story-lab-free-rap-writing-workshop-broadview-branch-the-seattle-public-library-2027-01-23-335054"
+      }
+    ],
+    "sources": [
+      "Showout Greenwood (Taproot backup)"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Winters Return – Solstice Concert, presented by Seattle Folklore Society",
+    "start_date": "2026-12-19",
+    "end_date": "2026-12-19",
+    "performance_dates": [
+      "2026-12-19"
+    ],
+    "venue": "Phinney Center Campus: Brick Building",
+    "producer": "",
+    "description": "William Pint, Felicia Dale, Tania Opland, and Mike Freeman perform WinterSongs at the Phinney Center Community Hall. The concert features hammered…",
+    "url": "https://www.seafolklore.org/events/winters-return-pint-dale-opland-freeman/",
+    "event_url": "https://showout.ai/events/tania-opland-mike-freeman-and-pint-and-dale-winters-return-concert-phinney-neighborhood-center-2026-12-19-268176",
+    "producer_url": "",
+    "ticket_url": "https://www.seafolklore.org/events/winters-return-pint-dale-opland-freeman/",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "6753158fa0accb8a",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-19",
+        "event_url": "https://showout.ai/events/tania-opland-mike-freeman-and-pint-and-dale-winters-return-concert-phinney-neighborhood-center-2026-12-19-268176"
+      }
+    ],
+    "sources": [
+      "Showout Greenwood (Taproot backup)"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Lunar New Year",
+    "start_date": "2027-02-07",
+    "end_date": "2027-02-07",
+    "performance_dates": [
+      "2027-02-07"
+    ],
+    "venue": "Phinney Center Campus: Brick Building",
+    "producer": "",
+    "description": "Celebrate the Year of the Horse at the Phinney Center Campus with free arts and crafts, a calligraphy workshop, paper lantern decorating, LQ Lion…",
+    "url": "https://www.phinneycenter.org/events/lunar-new-year/",
+    "event_url": "https://showout.ai/events/lunar-new-year-phinney-center-campus-brick-building-2027-02-07-211818",
+    "producer_url": "",
+    "ticket_url": "https://www.phinneycenter.org/events/lunar-new-year/",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "9c3ba7ce5fd78744",
+    "performance_occurrences": [
+      {
+        "date": "2027-02-07",
+        "event_url": "https://showout.ai/events/lunar-new-year-phinney-center-campus-brick-building-2027-02-07-211818"
+      }
+    ],
+    "sources": [
+      "Showout Greenwood (Taproot backup)"
+    ],
+    "featured": false
+  },
+  {
     "title": "Madame Kate’s Holiday Treats (Nicely Naughty)",
     "start_date": "2026-12-10",
     "end_date": "2027-01-03",
@@ -16096,9 +19318,7 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false,
-    "run_end_date": "2026-10-11",
-    "run_end_source": "NWTheatre 2026 Shows directory"
+    "featured": false
   },
   {
     "title": "Nanay",
@@ -16196,9 +19416,7 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false,
-    "run_end_date": "2026-11-14",
-    "run_end_source": "NWTheatre 2026 Shows directory"
+    "featured": false
   },
   {
     "title": "A Klingon Christmas Carol",
@@ -16484,9 +19702,7 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false,
-    "run_end_date": "2026-12-27",
-    "run_end_source": "NWTheatre 2026 Shows directory"
+    "featured": false
   },
   {
     "title": "THE DUMB WAITER by Harold Pinter",
