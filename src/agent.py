@@ -497,8 +497,7 @@ def parse_seattle_public_theater_page(soup, source):
                 value = clean(str(node))
                 if value:
                     section_text.append(value)
-        card_text = clean(" ".join(section_text))        # Movie-night screenings and unrelated SPT presentations are not theatre productions.
-        if re.search(r"\bmovie night\b|\bfilm screening\b|\bfilmmaker\b|\bfilm\b", card_text, re.I):            continue
+        card_text = clean(" ".join(section_text))        # Movie-night screenings and unrelated SPT presentations are not theatre productions.        if re.search(r"\bmovie night\b|\bfilm screening\b|\bfilmmaker\b|\bfilm\b", card_text, re.I):            continue
         ticket_url = ticket_urls[0] if ticket_urls else ""
         if not ticket_url:
             print("SPT DISCOVERY WITHOUT TICKET LINK:", title, "|", card_text[:180])
@@ -761,11 +760,11 @@ def parse_showout_listing_page(soup, source):
         "live music", "visual arts", "concert", "dance",
     }
     date_pattern = re.compile(
-        r"(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\\s+"
+        r"(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s+"
         r"(January|February|March|April|May|June|July|August|September|October|November|December)"
-        r"\\s+(\\d{1,2})(?:,\\s*(20\\d{2}))?",
+        r"\s+(\d{1,2})(?:,\s*(20\d{2}))?",
         re.I)
-    time_pattern = re.compile(r"\\b(?:\\d{1,2}:\\d{2}\\s*(?:AM|PM)|\\d{1,2}\\s*(?:AM|PM))\\b", re.I)
+    time_pattern = re.compile(r"\b(?:\d{1,2}:\d{2}\s*(?:AM|PM)|\d{1,2}\s*(?:AM|PM))\b", re.I)
 
     for node in soup.select("h2, a[href*='/events/']"):
         if node.name == "h2":
@@ -796,7 +795,7 @@ def parse_showout_listing_page(soup, source):
                 break
             candidate_text = clean(parent.get_text(" ", strip=True))
             if (title.casefold() in candidate_text.casefold()
-                    and re.search(r"\\b(theater|theatre|comedy)\\b", candidate_text, re.I)
+                    and re.search(r"\b(theater|theatre|comedy)\b", candidate_text, re.I)
                     and time_pattern.search(candidate_text)):
                 card_text = candidate_text
                 break
@@ -812,9 +811,9 @@ def parse_showout_listing_page(soup, source):
             h1 = detail_soup.find("h1")
             detail_title = clean(h1.get_text(" ", strip=True)) if h1 else title
             date_match = re.search(
-                r"(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\\s+"
+                r"(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s+"
                 r"(January|February|March|April|May|June|July|August|September|October|November|December)"
-                r"\\s+(\\d{1,2}),?\\s+(20\\d{2})",
+                r"\s+(\d{1,2}),?\s+(20\d{2})",
                 detail_text, re.I)
             if not date_match:
                 print("SHOWOUT SKIP WITHOUT EXACT DATE:", detail_title, event_url)
@@ -836,7 +835,7 @@ def parse_showout_listing_page(soup, source):
                 if venue_link:
                     venue = clean(venue_link.get_text(" ", strip=True))
             if not venue:
-                venue_match = re.search(r"Venue\\s+(.{3,120}?)\\s+\\d{1,5}\\s+", detail_text, re.I)
+                venue_match = re.search(r"Venue\s+(.{3,120}?)\s+\d{1,5}\s+", detail_text, re.I)
                 venue = clean(venue_match.group(1)) if venue_match else ""
 
             ticket_url = ""
@@ -997,8 +996,7 @@ def extract(source):
                         if isinstance(organizer, list):
                             organizer = organizer[0] if organizer else {}
                         producer = organizer.get("name", "") if isinstance(organizer, dict) else clean(organizer)                        # Aggregator start/end dates describe a production's run,
-                        # not individual showtimes. Keep BroadwayWorld records as
-                        # discovery leads until an independent source provides
+                        # not individual showtimes. Keep BroadwayWorld records as                        # discovery leads until an independent source provides
                         # explicit performance dates.
                         discovery_only = bool(source.get("discovery_only"))
                         event_item = {"title":clean(obj["name"]),
@@ -1497,8 +1495,7 @@ def is_excluded_event(item):
     # Keep this title-scoped so a play mentioning a meeting is not rejected.
     governance_meeting_patterns = [        r"\bboard\s+(?:of\s+directors\s+)?meeting\b",
         r"\b(?:committee|task force|membership|members)\s+meeting\b",
-        r"\bannual\s+(?:general\s+)?meeting\b",
-        r"\b(?:general|special)\s+membership\s+meeting\b",
+        r"\bannual\s+(?:general\s+)?meeting\b",        r"\b(?:general|special)\s+membership\s+meeting\b",
         r"\bpublic\s+meeting\b",
         r"\b(?:town hall|listening session|public hearing)\b",
         r"\b(?:executive|finance|governance)\s+committee\b",
