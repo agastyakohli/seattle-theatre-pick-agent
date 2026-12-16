@@ -110,7 +110,8 @@
       "priority": 2,
       "producer": "Seattle Rep",
       "producer_type": "aggregator",
-      "discovery_only": true
+      "discovery_only": true,
+      "parser": "teentix_venue"
     },
     {
       "name": "Intiman Theatre Official Productions",
@@ -120,7 +121,8 @@
       "priority": 1,
       "producer": "Intiman Theatre",
       "producer_type": "producer",
-      "discovery_only": true
+      "discovery_only": true,
+      "parser": "intiman_home"
     },
     {
       "name": "Seattle Small Theatre Companies Directory",
@@ -129,7 +131,7 @@
       "enabled": true,
       "priority": 3,
       "producer_type": "aggregator",
-      "discovery_only": true
+      "parser": "community_theater"
     },
     {
       "name": "BroadwayWorld Seattle Regional Shows",
