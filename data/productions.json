@@ -7645,7 +7645,7 @@
       "2027-06-06"
     ],
     "run_start_date": "2027-03-23",
-    "run_end_date": "2027-06-06",
+    "run_end_date": "2026-03-08",
     "venue": "",
     "producer": "Village Theatre",
     "description": "",
@@ -10530,7 +10530,7 @@
     "url": "https://www.broadwayworld.com/seattle/regional/Annie-4386913",
     "event_url": "https://www.broadwayworld.com/seattle/regional/Annie-4386913",
     "run_start_date": "2026-11-27",
-    "run_end_date": "2026-12-20",
+    "run_end_date": "2026-12-08",
     "source_priority": 2,
     "producer_type": "aggregator",
     "producer_url": "",
@@ -12863,7 +12863,9 @@
     "sources": [
       "Showout Seattle Daily"
     ],
-    "featured": false
+    "featured": false,
+    "run_end_date": "2026-12-27",
+    "run_end_source": "NWTheatre 2026 Shows directory"
   },
   {
     "title": "Tim Hall Band",
@@ -13470,10 +13472,10 @@
     ],
     "venue": "Taproot Theatre Company's Jewell Mainstage Theatre",
     "producer": "Taproot Theatre",
-    "description": "An adaptation of Little Women where author Louisa May Alcott steps into the story with the March sisters. Jo, Meg, Beth, and Amy navigate first loves,…",
-    "url": "http://taproottheatre.org/",
+    "description": "November 18–December 26 | By Lauren Gunderson. A faithful adaptation of Louisa May Alcott's beloved book where Alcott steps into the story.",
+    "url": "https://taproottheatre.org/2026/little-women/",
     "event_url": "https://showout.ai/events/little-women-taproot-theatre-companys-jewell-mainstage-theatre-2026-12-30-331373",
-    "producer_url": "http://taproottheatre.org/",
+    "producer_url": "https://taproottheatre.org/2026/little-women/",
     "ticket_url": "https://ci.ovationtix.com/37019/production/1283072",
     "producer_type": "producer",
     "source_priority": 2,
@@ -13536,7 +13538,9 @@
       "Showout Seattle Daily",
       "Showout Greenwood (Taproot backup)"
     ],
-    "featured": false
+    "featured": false,
+    "run_end_date": "2026-12-20",
+    "run_end_source": "NWTheatre 2026 Shows directory"
   },
   {
     "title": "Crowd's Quest",
@@ -14576,7 +14580,7 @@
   {
     "title": "FANNIE: The Music and Life of Fannie Lou Hamer",
     "start_date": "2027-01-20",
-    "end_date": "2027-02-19",
+    "end_date": "2027-02-20",
     "performance_dates": [
       "2027-01-20",
       "2027-01-21",
@@ -14597,13 +14601,14 @@
       "2027-02-13",
       "2027-02-17",
       "2027-02-18",
-      "2027-02-19"
+      "2027-02-19",
+      "2027-02-20"
     ],
     "venue": "Taproot Theatre Company's Jewell Mainstage Theatre",
     "producer": "Taproot Theatre",
     "description": "A theatrical show at Taproot Theatre Company's Jewell Mainstage Theatre about Fannie Lou Hamer's life and activism, featuring gospel music and…",
     "url": "http://taproottheatre.org/",
-    "event_url": "https://showout.ai/events/fannie-the-music-and-life-of-fannie-lou-hamer-taproot-theatre-companys-jewell-mainstage-theatre-2027-02-19-186449",
+    "event_url": "https://showout.ai/events/fannie-the-music-and-life-of-fannie-lou-hamer-taproot-theatre-companys-jewell-mainstage-theatre-2027-02-20-186450",
     "producer_url": "http://taproottheatre.org/",
     "ticket_url": "",
     "producer_type": "producer",
@@ -14713,6 +14718,10 @@
       {
         "date": "2027-02-19",
         "event_url": "https://showout.ai/events/fannie-the-music-and-life-of-fannie-lou-hamer-taproot-theatre-companys-jewell-mainstage-theatre-2027-02-19-186449"
+      },
+      {
+        "date": "2027-02-20",
+        "event_url": "https://showout.ai/events/fannie-the-music-and-life-of-fannie-lou-hamer-taproot-theatre-companys-jewell-mainstage-theatre-2027-02-20-186450"
       }
     ],
     "sources": [
@@ -15043,7 +15052,9 @@
     "sources": [
       "Seattle Rep on TeenTix"
     ],
-    "featured": false
+    "featured": false,
+    "run_end_date": "2028-01-03",
+    "run_end_source": "NWTheatre 2026 Shows directory"
   },
   {
     "title": "John Proctor is the Villain",
@@ -15060,7 +15071,9 @@
     "sources": [
       "Seattle Rep on TeenTix"
     ],
-    "featured": false
+    "featured": false,
+    "run_end_date": "2026-02-21",
+    "run_end_source": "NWTheatre 2026 Shows directory"
   },
   {
     "title": "Black Nativity - now at Town Hall",
@@ -15351,7 +15364,9 @@
     "sources": [
       "Seattle Small Theatre Companies Directory"
     ],
-    "featured": false
+    "featured": false,
+    "run_end_date": "2026-12-27",
+    "run_end_source": "NWTheatre 2026 Shows directory"
   },
   {
     "title": "The Muppet Burlesque Christmas Carol",
@@ -15408,7 +15423,9 @@
     "sources": [
       "Seattle Small Theatre Companies Directory"
     ],
-    "featured": false
+    "featured": false,
+    "run_end_date": "2026-02-01",
+    "run_end_source": "NWTheatre 2026 Shows directory"
   },
   {
     "title": "Something Rotten Jr",
@@ -15503,7 +15520,9 @@
     "sources": [
       "Seattle Small Theatre Companies Directory"
     ],
-    "featured": false
+    "featured": false,
+    "run_end_date": "2026-06-07",
+    "run_end_source": "NWTheatre 2026 Shows directory"
   },
   {
     "title": "Company",
@@ -16077,7 +16096,9 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "run_end_date": "2026-10-11",
+    "run_end_source": "NWTheatre 2026 Shows directory"
   },
   {
     "title": "Nanay",
@@ -16175,7 +16196,9 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "run_end_date": "2026-11-14",
+    "run_end_source": "NWTheatre 2026 Shows directory"
   },
   {
     "title": "A Klingon Christmas Carol",
@@ -16461,7 +16484,9 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false
+    "featured": false,
+    "run_end_date": "2026-12-27",
+    "run_end_source": "NWTheatre 2026 Shows directory"
   },
   {
     "title": "THE DUMB WAITER by Harold Pinter",
