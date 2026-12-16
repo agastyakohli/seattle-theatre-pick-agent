@@ -94,6 +94,44 @@
       "producer_type": "presenter"
     },
     {
+      "name": "Seattle Children's Theatre Performance Calendar",
+      "url": "https://www.sct.org/tickets-shows/calendar/",
+      "type": "html",
+      "enabled": true,
+      "priority": 1,
+      "producer": "Seattle Children's Theatre",
+      "producer_type": "producer"
+    },
+    {
+      "name": "Seattle Rep on TeenTix",
+      "url": "https://www.teentix.org/venues/seattle-repertory-theatre/",
+      "type": "html",
+      "enabled": true,
+      "priority": 2,
+      "producer": "Seattle Rep",
+      "producer_type": "aggregator",
+      "discovery_only": true
+    },
+    {
+      "name": "Intiman Theatre Official Productions",
+      "url": "https://www.intiman.org/",
+      "type": "html",
+      "enabled": true,
+      "priority": 1,
+      "producer": "Intiman Theatre",
+      "producer_type": "producer",
+      "discovery_only": true
+    },
+    {
+      "name": "Seattle Small Theatre Companies Directory",
+      "url": "https://communitytheater.net/theaters/wa/seattle/",
+      "type": "html",
+      "enabled": true,
+      "priority": 3,
+      "producer_type": "aggregator",
+      "discovery_only": true
+    },
+    {
       "name": "BroadwayWorld Seattle Regional Shows",
       "url": "https://www.broadwayworld.com/seattle/regionalshows/",
       "type": "html",
