@@ -12901,8 +12901,8 @@
       "2026-12-15"
     ],
     "venue": "Bellevue Presbyterian Church",
-    "producer": "",
-    "description": "Brass Band Northwest performs Christmas pops and classics at Bellevue Presbyterian Church, opening with Anthony DiLorenzo's setting of Hark the Herald…",
+    "producer": "Bellevue Presbyterian Church",
+    "description": "Brass Band Northwest performs Christmas pops and classics at Bellevue Presbyterian Church, opening with Anthony DiLorenzo's setting of Hark the Herald Angels Sing.",
     "url": "https://showout.ai/events/brass-band-northwest-twas-the-night-before-christmas-bellevue-presbyterian-church-2026-12-15-88585",
     "event_url": "https://showout.ai/events/brass-band-northwest-twas-the-night-before-christmas-bellevue-presbyterian-church-2026-12-15-88585",
     "producer_url": "",
@@ -15029,6 +15029,540 @@
     "featured": false
   },
   {
+    "title": "Peter Pan Goes Wrong",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "Seattle Rep",
+    "producer": "Seattle Rep",
+    "description": "Peter Pan Goes Wrong 7:30–9:30pm Wed, Dec 16, 2026 Fri, Dec 18, 2026 Sat, Dec 19, 2026 Tue, Dec 22, 2026 Wed, Dec 23, 2026 …and 1 more",
+    "url": "https://www.teentix.org/calendar/event/peter-pan-goes-wrong/",
+    "event_url": "https://www.teentix.org/calendar/event/peter-pan-goes-wrong/",
+    "id": "76b6881e12a095af",
+    "sources": [
+      "Seattle Rep on TeenTix"
+    ],
+    "featured": false
+  },
+  {
+    "title": "John Proctor is the Villain",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "Seattle Rep",
+    "producer": "Seattle Rep",
+    "description": "John Proctor is the Villain Fri, Feb 12, 2027 7:30pm",
+    "url": "https://www.teentix.org/calendar/event/john-proctor-is-the-villain/",
+    "event_url": "https://www.teentix.org/calendar/event/john-proctor-is-the-villain/",
+    "id": "e534c755ce16b32e",
+    "sources": [
+      "Seattle Rep on TeenTix"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Black Nativity - now at Town Hall",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "run_start_date": "2026-12-20",
+    "run_end_date": "2026-12-26",
+    "venue": "",
+    "producer": "Intiman Theatre",
+    "description": "Black Nativity - now at Town Hall Langston Hughes’ gospel song-play returns! Featuring 30 performers, a live band, powerful vocals, a citywide gospel choir—and a chance to sing along. The magic and joy of the Christmas story is brought to life with vivid colors, dance and music... December 20-26, 2026 Town Hall Seattle Musical / Gospel Choir / Family Buy Tickets",
+    "url": "https://www.intiman.org/",
+    "event_url": "https://www.intiman.org/",
+    "producer_url": "https://www.intiman.org/",
+    "ticket_url": "https://intiman.my.salesforce-sites.com/ticket#/events/a0SUP000002HHbB2AW",
+    "performance_occurrences": [],
+    "id": "81ef86e56418ee53",
+    "sources": [
+      "Intiman Theatre Official Productions"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Galileo",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "run_start_date": "2027-01-13",
+    "run_end_date": "2027-01-30",
+    "venue": "",
+    "producer": "Intiman Theatre",
+    "description": "Galileo In the 16th century, Gaileo knew that the Earth revolved around the Sun, and he could prove it! The Inquisition had other plans. Bertolt Brecht’s landmark play follows the clash between trailblazing physicist, Galileo Galilei, and the Catholic church, in a battle of truth and power. Music, technology, lavish parties, and dark conspiracies fuel this epic new adaptation. January 13 - 30, 2027 Erickson Theatre Buy Tickets",
+    "url": "https://www.intiman.org/",
+    "event_url": "https://www.intiman.org/",
+    "producer_url": "https://www.intiman.org/",
+    "ticket_url": "https://intiman.my.salesforce-sites.com/ticket#/events/a0SUP000002JUAv2AO",
+    "performance_occurrences": [],
+    "id": "683dda66bfe36563",
+    "sources": [
+      "Intiman Theatre Official Productions"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Every Castle, Ranked",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "run_start_date": "2027-03-25",
+    "run_end_date": "2027-03-28",
+    "venue": "",
+    "producer": "Intiman Theatre",
+    "description": "Every Castle, Ranked A castle is the ultimate “expectation vs. reality” meme. Like a lot of kids, Lindy West grew up dreaming of castles and princes, of a magic beyond everyday life. But reality has a way of grinding the fantasy out of you. Pets and parents die, dreams get downsized, and it turns out castles aren’t magical at all—they’re just wet, stinking military installations built to fortify the immoral power of horrible men. Outrageous! In Every Castle, Ranked, a now 40-something Lindy takes us on a hilarious, bittersweet journey through her own disillusionment, finding hope again at 40, and the history of toilets. Mar 25 - Mar 28, 2027 Erickson Theatre Buy Tickets",
+    "url": "https://www.intiman.org/",
+    "event_url": "https://www.intiman.org/",
+    "producer_url": "https://www.intiman.org/",
+    "ticket_url": "https://intiman.my.salesforce-sites.com/ticket#/events/a0SUP000002IXnZ2AW",
+    "performance_occurrences": [],
+    "id": "b0d22751b80fdfa8",
+    "sources": [
+      "Intiman Theatre Official Productions"
+    ],
+    "featured": false
+  },
+  {
+    "title": "An Improvised Christmas Carol",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "Unexpected Productions Market Theater, 1428 Post Alley, Seattle, WA 98101",
+    "producer": "Unexpected Productions",
+    "description": " Unexpected Productions Other Family friendly Dickens's holiday tale retold as an improvised show built from audience suggestions, billed as a family tradition. ",
+    "url": "https://communitytheater.net/theaters/wa/seattle/",
+    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
+    "producer_url": "https://www.unexpectedproductions.org/event/an-improvised-christmas-carol/2026-11-27/",
+    "ticket_url": "https://www.eventbrite.com/e/1984491097293",
+    "id": "8305f429af2dd0e4",
+    "sources": [
+      "Seattle Small Theatre Companies Directory"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Holiday Haus",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "West of Lenin, 203 N 36th St, Seattle",
+    "producer": "Jet City Improv",
+    "description": " Jet City Improv Play Improvised holiday story set in Winterworth, a Bavarian-inspired town where three shop owners compete for Small Business of the Year; every performance is unscripted. ",
+    "url": "https://communitytheater.net/theaters/wa/seattle/",
+    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
+    "producer_url": "",
+    "ticket_url": "https://www.jetcityimprov.org/holidayhaus.html",
+    "id": "19a11642d3f28886",
+    "sources": [
+      "Seattle Small Theatre Companies Directory"
+    ],
+    "featured": false
+  },
+  {
+    "title": "A Klingon Christmas Carol",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "TPS Center Theatre (Seattle Center Armory), 305 Harrison St, First Floor, Seattle, WA 98109",
+    "producer": "Latitude Theatre",
+    "description": " Christopher Kidder-Mostrom and Sasha Warren Latitude Theatre Play Dickens's holiday tale retold as a Klingon warrior-honor story, performed in the original Klingon with English supertitles. ",
+    "url": "https://communitytheater.net/theaters/wa/seattle/",
+    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
+    "producer_url": "https://latitudetheatre.org/a-klingon-christmas-carol----december-2026january-2027.html",
+    "ticket_url": "https://latitudetheatre.ludus.com/index.php",
+    "id": "89e96b2aacfc4af5",
+    "sources": [
+      "Seattle Small Theatre Companies Directory"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Scott Shoemaker's War on Christmas",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "Theatre Off Jackson, 409 7th Ave S, Seattle, WA 98104",
+    "producer": "Shoes and Pants Productions",
+    "description": " Freddy Molitch and Scott Shoemaker Shoes and Pants Productions Other Not for kids The all-star holiday variety show returns with comedy, songs, dance numbers and videos, co-produced with Theatre Off Jackson. ",
+    "url": "https://communitytheater.net/theaters/wa/seattle/",
+    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
+    "producer_url": "https://theatreoffjackson.org/?post_type=event&p=3219",
+    "ticket_url": "https://theatreoffjackson.org/event-calendar/",
+    "id": "d19c55d2c980d2fc",
+    "sources": [
+      "Seattle Small Theatre Companies Directory"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Fellow Passengers",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "12th Avenue Arts, 1620 12th Ave, Seattle, WA 98122",
+    "producer": "Strawberry Theatre Workshop",
+    "description": " Charles Dickens, adapted by Greg Carter Strawberry Theatre Workshop Play A four-actor, every-page narrative theatre adaptation of A Christmas Carol using found objects, clothes and furniture, directed by Greg Carter. ",
+    "url": "https://communitytheater.net/theaters/wa/seattle/",
+    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
+    "producer_url": "https://www.strawshop.org/page/passengers-2026",
+    "ticket_url": "https://buytickets.at/strawberrytheatreworkshop",
+    "id": "25b3100a4a541994",
+    "sources": [
+      "Seattle Small Theatre Companies Directory"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Hot Hot Suggie",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "Fremont Abbey Arts Center Get tickets ↗ About the show ↗ Share Request a correction Checked against the theater's site on Wed Nov 18",
+    "producer": "Bandit Theater",
+    "description": " Bandit Theater Other Staff and student improv mashup showcase featuring players from Bandit's Improv Training Program. ",
+    "url": "https://communitytheater.net/theaters/wa/seattle/",
+    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
+    "producer_url": "https://www.bandittheater.org/hot-hot-suggie",
+    "ticket_url": "https://www.bandittheater.org/tickets",
+    "id": "1dee199983445473",
+    "sources": [
+      "Seattle Small Theatre Companies Directory"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Best Christmas Pageant Ever",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "Leo K. Theater, Seattle Repertory Theatre, 155 Mercer Street, Seattle, WA 98109 Confirm dates and times with the theater before you go. Get tickets ↗ Share Request a correction Checked against the theater's site on Wed Nov 18",
+    "producer": "Seattle Repertory Theatre Education",
+    "description": " Barbara Robinson Seattle Repertory Theatre Education Play Young Rep production intensive with a cast of performers ages 8 to 20 about the Herdman kids who take over the town Christmas pageant. ",
+    "url": "https://communitytheater.net/theaters/wa/seattle/",
+    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
+    "producer_url": "",
+    "ticket_url": "https://www.seattlerep.org/events/special-events/the-best-christmas-pageant-ever",
+    "id": "2a53965ed75d7218",
+    "sources": [
+      "Seattle Small Theatre Companies Directory"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Seattle Theatresports",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "Unexpected Productions Market Theater, 1428 Post Alley, Seattle, WA 98101",
+    "producer": "Unexpected Productions",
+    "description": " Unexpected Productions Other Two teams of improvisers compete in games and scenes built from audience suggestions, with judges scoring each round. ",
+    "url": "https://communitytheater.net/theaters/wa/seattle/",
+    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
+    "producer_url": "https://www.unexpectedproductions.org/event/seattle-theatresports-2026-3/2026-10-10/",
+    "ticket_url": "https://www.eventbrite.com/e/1976760857939",
+    "id": "4ed7fb8ce2fda2e1",
+    "sources": [
+      "Seattle Small Theatre Companies Directory"
+    ],
+    "featured": false
+  },
+  {
+    "title": "A Nutcracker Dream",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "Shorecrest Performing Arts Center Confirm dates and times with the theater before you go. Get tickets ↗ About the show ↗ Share Request a correction Checked against the theater's site on Wed Nov 18",
+    "producer": "Aspire Repertory Theatre",
+    "description": " Aspire Repertory Theatre Other Aspire’s original 1920s take on the holiday classic, with new choreography and costumes and original music by Blush Fox Trio. ",
+    "url": "https://communitytheater.net/theaters/wa/seattle/",
+    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
+    "producer_url": "https://www.aspirerep.org/",
+    "ticket_url": "https://ticketstripe.com/ARTDream26",
+    "id": "ae5d09c36f098935",
+    "sources": [
+      "Seattle Small Theatre Companies Directory"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Dinner Detective: Interactive Murder Mystery Dinner",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "Crowne Plaza Downtown Seattle, 1113 6th Ave, Seattle, WA 98101",
+    "producer": "The Dinner Detective (Seattle)",
+    "description": " The Dinner Detective The Dinner Detective (Seattle) Other Not for kids An interactive murder-mystery dinner where a cast hidden among the guests turns everyone into a suspect, with a multi-course dinner included. ",
+    "url": "https://communitytheater.net/theaters/wa/seattle/",
+    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
+    "producer_url": "",
+    "ticket_url": "https://www.thedinnerdetective.com/seattle/schedule",
+    "id": "b9baf2a764284f5f",
+    "sources": [
+      "Seattle Small Theatre Companies Directory"
+    ],
+    "featured": false
+  },
+  {
+    "title": "In the Dead of Winter (monthly variety reading)",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "Jules Maes Saloon, 5919 Airport Way S, Seattle Confirm dates and times with the theater before you go. Get tickets ↗ About the show ↗ Share Request a correction Checked against the theater's site on Thu Dec 3",
+    "producer": "Drunken Owl Theatre",
+    "description": " Drunken Owl Theatre Revue Readings by Brandy Briones, James Lee, Trish LaGrua, and Sumant Gupta of plays by Rachel Rauch, Dexter Elkin, Thomas Pierce, and Suranjay Patil, with music by Leatherwood & Company. ",
+    "url": "https://communitytheater.net/theaters/wa/seattle/",
+    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
+    "producer_url": "https://drunkenowltheatre.org/",
+    "ticket_url": "https://tickets.venuepilot.com/e/drunken-owl-theatre-2026-12-20-jules-maes-seattle-9f93dc",
+    "id": "ca039fe3b9149eab",
+    "sources": [
+      "Seattle Small Theatre Companies Directory"
+    ],
+    "featured": false
+  },
+  {
+    "title": "A Christmas Carol",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "Aspire Repertory Theatre Confirm dates and times with the theater before you go. Get tickets ↗ About the show ↗ Share Request a correction Checked against the theater's site on Wed Nov 18",
+    "producer": "Aspire Repertory Theatre",
+    "description": " Adapted and performed by Allen Fitzpatrick, from Dickens Aspire Repertory Theatre Play Family friendly One-man adaptation of Dickens' tale, written, directed, and performed by Allen Fitzpatrick, a one act family friendly performance (about 60 minutes). ",
+    "url": "https://communitytheater.net/theaters/wa/seattle/",
+    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
+    "producer_url": "https://www.aspirerep.org/",
+    "ticket_url": "https://ticketstripe.com/ARTCarol26",
+    "id": "878fa5aa831ad05b",
+    "sources": [
+      "Seattle Small Theatre Companies Directory"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Muppet Burlesque Christmas Carol",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "The Chapel Space, Good Shepherd Center (4th floor), 4649 Sunnyside Ave N, Seattle, WA 98103",
+    "producer": "WhatNot Theatrics",
+    "description": " WhatNot Theatrics Other Not for kids A grown-up holiday comedy mixing A Christmas Carol, Muppet-inspired characters, Christmas music and burlesque; a returning favorite whose 2025 shows sold out. ",
+    "url": "https://communitytheater.net/theaters/wa/seattle/",
+    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
+    "producer_url": "https://seattleactor.wixsite.com/cassandramoselle/general-9",
+    "ticket_url": "https://www.strangertickets.com/events/187432380/the-muppet-burlesque-christmas-carol",
+    "id": "079048f02aa1dc5f",
+    "sources": [
+      "Seattle Small Theatre Companies Directory"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Vision Euro Song Contest! (Season 4)",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "Seattle Comedy Theater, 3509 Fremont Ave N, Seattle, WA 98103 Confirm dates and times with the theater before you go. Get tickets ↗ About the show ↗ Share Request a correction Checked against the theater's site on Sat Oct 10",
+    "producer": "Seattle Comedy Theater",
+    "description": " Seattle Comedy Theater Musical A fully improvised Eurovision-style musical competition in which contestants chase pop super-stardom, with songs and stories built from audience suggestions. ",
+    "url": "https://communitytheater.net/theaters/wa/seattle/",
+    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
+    "producer_url": "https://theatrepugetsound.org/auditions/vision-euro-song-contest-musical-improv/",
+    "ticket_url": "https://seattlecomedytheater.com/shows",
+    "id": "848b61b92b169e80",
+    "sources": [
+      "Seattle Small Theatre Companies Directory"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Bohemia",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "The Triple Door, 216 Union St, Seattle, WA 98101",
+    "producer": "Marxiano Productions",
+    "description": " Opal Peachey and Mark Siano Marxiano Productions Revue The cabaret revue returns to the Triple Door for its 12th year. Directed by Katy Tabb. ",
+    "url": "https://communitytheater.net/theaters/wa/seattle/",
+    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
+    "producer_url": "https://www.marxiano.com/",
+    "ticket_url": "https://thetripledoor.net/",
+    "id": "a88a9184e4f2b57a",
+    "sources": [
+      "Seattle Small Theatre Companies Directory"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Something Rotten Jr",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "Broadway Performance Hall, 1625 Broadway, Seattle, WA 98122 Confirm dates and times with the theater before you go. Get tickets ↗ About the show ↗ Share Request a correction Checked against the theater's site on Wed Nov 18",
+    "producer": "Off Book Productions",
+    "description": " Karey Kirkpatrick, Wayne Kirkpatrick and John O'Farrell (original); Jr. edition Off Book Productions Musical Youth cast (ages 10-14, grades 5-9) performs the junior edition of the musical about two brothers who try to invent musical theatre in Renaissance England. ",
+    "url": "https://communitytheater.net/theaters/wa/seattle/",
+    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
+    "producer_url": "https://www.seattleoffbook.com/service-page/something-rotten-jr-production",
+    "ticket_url": "https://www.seattleoffbook.com/tickets",
+    "id": "9ca177311da5a3eb",
+    "sources": [
+      "Seattle Small Theatre Companies Directory"
+    ],
+    "featured": false
+  },
+  {
+    "title": "A Midsummer Night's Dream",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "Cleveland High School Theatre, 5511 15th Ave S, Seattle, WA 98108",
+    "producer": "Young Shakespeare Workshop",
+    "description": " William Shakespeare Young Shakespeare Workshop Play Cleveland High School students perform Shakespeare's comedy with Young Shakespeare Workshop teaching artists; free, funded by 4Culture. ",
+    "url": "https://communitytheater.net/theaters/wa/seattle/",
+    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
+    "producer_url": "https://youngshakespeare.org/event/a-midsummer-nights-dream-2/?instance_id=89",
+    "ticket_url": "https://youngshakespeare.org/events/",
+    "id": "c17c5268b9c3b981",
+    "sources": [
+      "Seattle Small Theatre Companies Directory"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Your Servant, Mephistopheles (staged reading)",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "Jules Maes Saloon, 5919 Airport Way South, Seattle, WA 98108 Confirm dates and times with the theater before you go. Get tickets ↗ Share Request a correction Checked against the theater's site on Thu Dec 3",
+    "producer": "Copious Love Productions",
+    "description": " Else Buckley and Vale McComb Copious Love Productions Play Not for kids Staged reading of a new play by a Pacific Northwest writer in Copious Love's Plays on Tap series, held in a Georgetown bar. ",
+    "url": "https://communitytheater.net/theaters/wa/seattle/",
+    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
+    "producer_url": "",
+    "ticket_url": "https://www.copiouslove.org/playsontap",
+    "id": "9ca7766e830c5435",
+    "sources": [
+      "Seattle Small Theatre Companies Directory"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Judgment at Nuremberg",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "12th Avenue Arts, 1620 12th Ave, Seattle, WA 98122",
+    "producer": "Strawberry Theatre Workshop",
+    "description": " Abby Mann, adapted by Greg Carter Strawberry Theatre Workshop Play Abby Mann's courtroom drama about personal responsibility in times of political atrocity. ",
+    "url": "https://communitytheater.net/theaters/wa/seattle/",
+    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
+    "producer_url": "https://www.strawshop.org/page/nuremberg",
+    "ticket_url": "https://buytickets.at/strawberrytheatreworkshop",
+    "id": "371765bffbfd1f12",
+    "sources": [
+      "Seattle Small Theatre Companies Directory"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Hobbit",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "Wallingford Presbyterian Church, 1414 N 42nd Street, Seattle, WA 98103 Confirm dates and times with the theater before you go. Get tickets ↗ Share Request a correction Checked against the theater's site on Wed Nov 18",
+    "producer": "Stone Soup Theatre",
+    "description": " Stone Soup Theatre Play Youth Conservatory (grades 3 to 9) stages Bilbo Baggins's journey. ",
+    "url": "https://communitytheater.net/theaters/wa/seattle/",
+    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
+    "producer_url": "",
+    "ticket_url": "https://www.stonesouptheatre.org/performance/",
+    "id": "e721d4fd8304421f",
+    "sources": [
+      "Seattle Small Theatre Companies Directory"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Company",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "Center House Theatre, Seattle Center, 305 Harrison St, Seattle, WA 98109 Confirm dates and times with the theater before you go. Get tickets ↗ About the show ↗ Share Request a correction Checked against the theater's site on Sun Dec 13",
+    "producer": "Reboot Theatre Company",
+    "description": " Stephen Sondheim (music and lyrics), George Furth (book) Reboot Theatre Company Musical Not for kids Sondheim's musical about Bobby, a bachelor on his 35th birthday, and his married friends. Directed by Jasmine Joshua. ",
+    "url": "https://communitytheater.net/theaters/wa/seattle/",
+    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
+    "producer_url": "https://reboottheatre.org/auditions",
+    "ticket_url": "https://reboottheatre.org/tickets",
+    "id": "d522defa2e5f1dd8",
+    "sources": [
+      "Seattle Small Theatre Companies Directory"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Peter Pan (an original musical)",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "STG @ Kerry Hall, 710 E. Roy St., Seattle, WA",
+    "producer": "Variety Plus Theater",
+    "description": " Written and directed by Bob Gribas; original music by Angela Rinaldi-Gribas Variety Plus Theater Musical An original family musical. ",
+    "url": "https://communitytheater.net/theaters/wa/seattle/",
+    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
+    "producer_url": "https://www.varietyplus.org/performances",
+    "ticket_url": "https://our.show/vppeterpan",
+    "id": "0b0fb99d4322725f",
+    "sources": [
+      "Seattle Small Theatre Companies Directory"
+    ],
+    "featured": false
+  },
+  {
+    "title": "An Iliad",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "performance_occurrences": [],
+    "venue": "12th Ave Arts, 1620 12th Ave, Seattle, WA 98122 Confirm dates and times with the theater before you go. Get tickets ↗ About the show ↗ Share Request a correction Checked against the theater's site on Sun Dec 13",
+    "producer": "Strawberry Theatre Workshop",
+    "description": " Lisa Peterson and Denis O'Hare Strawberry Theatre Workshop Play A solo performance by Amy Thone as The Poet. ",
+    "url": "https://communitytheater.net/theaters/wa/seattle/",
+    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
+    "producer_url": "https://www.strawshop.org/page/an-iliad",
+    "ticket_url": "https://www.tickettailor.com/events/strawberrytheatreworkshop",
+    "id": "ca339388aa091779",
+    "sources": [
+      "Seattle Small Theatre Companies Directory"
+    ],
+    "featured": false
+  },
+  {
     "title": "Madame Kate’s Holiday Treats (Nicely Naughty)",
     "start_date": "2026-12-10",
     "end_date": "2027-01-03",
@@ -16249,540 +16783,6 @@
     ],
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Peter Pan Goes Wrong",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "Seattle Rep",
-    "producer": "Seattle Rep",
-    "description": "Peter Pan Goes Wrong 7:30–9:30pm Wed, Dec 16, 2026 Fri, Dec 18, 2026 Sat, Dec 19, 2026 Tue, Dec 22, 2026 Wed, Dec 23, 2026 …and 1 more",
-    "url": "https://www.teentix.org/calendar/event/peter-pan-goes-wrong/",
-    "event_url": "https://www.teentix.org/calendar/event/peter-pan-goes-wrong/",
-    "id": "76b6881e12a095af",
-    "sources": [
-      "Seattle Rep on TeenTix"
-    ],
-    "featured": false
-  },
-  {
-    "title": "John Proctor is the Villain",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "Seattle Rep",
-    "producer": "Seattle Rep",
-    "description": "John Proctor is the Villain Fri, Feb 12, 2027 7:30pm",
-    "url": "https://www.teentix.org/calendar/event/john-proctor-is-the-villain/",
-    "event_url": "https://www.teentix.org/calendar/event/john-proctor-is-the-villain/",
-    "id": "e534c755ce16b32e",
-    "sources": [
-      "Seattle Rep on TeenTix"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Black Nativity - now at Town Hall",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "run_start_date": "2026-12-20",
-    "run_end_date": "2026-12-26",
-    "venue": "",
-    "producer": "Intiman Theatre",
-    "description": "Black Nativity - now at Town Hall Langston Hughes’ gospel song-play returns! Featuring 30 performers, a live band, powerful vocals, a citywide gospel choir—and a chance to sing along. The magic and joy of the Christmas story is brought to life with vivid colors, dance and music... December 20-26, 2026 Town Hall Seattle Musical / Gospel Choir / Family Buy Tickets",
-    "url": "https://www.intiman.org/",
-    "event_url": "https://www.intiman.org/",
-    "producer_url": "https://www.intiman.org/",
-    "ticket_url": "https://intiman.my.salesforce-sites.com/ticket#/events/a0SUP000002HHbB2AW",
-    "performance_occurrences": [],
-    "id": "81ef86e56418ee53",
-    "sources": [
-      "Intiman Theatre Official Productions"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Galileo",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "run_start_date": "2027-01-13",
-    "run_end_date": "2027-01-30",
-    "venue": "",
-    "producer": "Intiman Theatre",
-    "description": "Galileo In the 16th century, Gaileo knew that the Earth revolved around the Sun, and he could prove it! The Inquisition had other plans. Bertolt Brecht’s landmark play follows the clash between trailblazing physicist, Galileo Galilei, and the Catholic church, in a battle of truth and power. Music, technology, lavish parties, and dark conspiracies fuel this epic new adaptation. January 13 - 30, 2027 Erickson Theatre Buy Tickets",
-    "url": "https://www.intiman.org/",
-    "event_url": "https://www.intiman.org/",
-    "producer_url": "https://www.intiman.org/",
-    "ticket_url": "https://intiman.my.salesforce-sites.com/ticket#/events/a0SUP000002JUAv2AO",
-    "performance_occurrences": [],
-    "id": "683dda66bfe36563",
-    "sources": [
-      "Intiman Theatre Official Productions"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Every Castle, Ranked",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "run_start_date": "2027-03-25",
-    "run_end_date": "2027-03-28",
-    "venue": "",
-    "producer": "Intiman Theatre",
-    "description": "Every Castle, Ranked A castle is the ultimate “expectation vs. reality” meme. Like a lot of kids, Lindy West grew up dreaming of castles and princes, of a magic beyond everyday life. But reality has a way of grinding the fantasy out of you. Pets and parents die, dreams get downsized, and it turns out castles aren’t magical at all—they’re just wet, stinking military installations built to fortify the immoral power of horrible men. Outrageous! In Every Castle, Ranked, a now 40-something Lindy takes us on a hilarious, bittersweet journey through her own disillusionment, finding hope again at 40, and the history of toilets. Mar 25 - Mar 28, 2027 Erickson Theatre Buy Tickets",
-    "url": "https://www.intiman.org/",
-    "event_url": "https://www.intiman.org/",
-    "producer_url": "https://www.intiman.org/",
-    "ticket_url": "https://intiman.my.salesforce-sites.com/ticket#/events/a0SUP000002IXnZ2AW",
-    "performance_occurrences": [],
-    "id": "b0d22751b80fdfa8",
-    "sources": [
-      "Intiman Theatre Official Productions"
-    ],
-    "featured": false
-  },
-  {
-    "title": "An Improvised Christmas Carol",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "Unexpected Productions Market Theater, 1428 Post Alley, Seattle, WA 98101",
-    "producer": "Unexpected Productions",
-    "description": " Unexpected Productions Other Family friendly Dickens's holiday tale retold as an improvised show built from audience suggestions, billed as a family tradition. ",
-    "url": "https://communitytheater.net/theaters/wa/seattle/",
-    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
-    "producer_url": "https://www.unexpectedproductions.org/event/an-improvised-christmas-carol/2026-11-27/",
-    "ticket_url": "https://www.eventbrite.com/e/1984491097293",
-    "id": "8305f429af2dd0e4",
-    "sources": [
-      "Seattle Small Theatre Companies Directory"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Holiday Haus",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "West of Lenin, 203 N 36th St, Seattle",
-    "producer": "Jet City Improv",
-    "description": " Jet City Improv Play Improvised holiday story set in Winterworth, a Bavarian-inspired town where three shop owners compete for Small Business of the Year; every performance is unscripted. ",
-    "url": "https://communitytheater.net/theaters/wa/seattle/",
-    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
-    "producer_url": "",
-    "ticket_url": "https://www.jetcityimprov.org/holidayhaus.html",
-    "id": "19a11642d3f28886",
-    "sources": [
-      "Seattle Small Theatre Companies Directory"
-    ],
-    "featured": false
-  },
-  {
-    "title": "A Klingon Christmas Carol",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "TPS Center Theatre (Seattle Center Armory), 305 Harrison St, First Floor, Seattle, WA 98109",
-    "producer": "Latitude Theatre",
-    "description": " Christopher Kidder-Mostrom and Sasha Warren Latitude Theatre Play Dickens's holiday tale retold as a Klingon warrior-honor story, performed in the original Klingon with English supertitles. ",
-    "url": "https://communitytheater.net/theaters/wa/seattle/",
-    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
-    "producer_url": "https://latitudetheatre.org/a-klingon-christmas-carol----december-2026january-2027.html",
-    "ticket_url": "https://latitudetheatre.ludus.com/index.php",
-    "id": "89e96b2aacfc4af5",
-    "sources": [
-      "Seattle Small Theatre Companies Directory"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Scott Shoemaker's War on Christmas",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "Theatre Off Jackson, 409 7th Ave S, Seattle, WA 98104",
-    "producer": "Shoes and Pants Productions",
-    "description": " Freddy Molitch and Scott Shoemaker Shoes and Pants Productions Other Not for kids The all-star holiday variety show returns with comedy, songs, dance numbers and videos, co-produced with Theatre Off Jackson. ",
-    "url": "https://communitytheater.net/theaters/wa/seattle/",
-    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
-    "producer_url": "https://theatreoffjackson.org/?post_type=event&p=3219",
-    "ticket_url": "https://theatreoffjackson.org/event-calendar/",
-    "id": "d19c55d2c980d2fc",
-    "sources": [
-      "Seattle Small Theatre Companies Directory"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Fellow Passengers",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "12th Avenue Arts, 1620 12th Ave, Seattle, WA 98122",
-    "producer": "Strawberry Theatre Workshop",
-    "description": " Charles Dickens, adapted by Greg Carter Strawberry Theatre Workshop Play A four-actor, every-page narrative theatre adaptation of A Christmas Carol using found objects, clothes and furniture, directed by Greg Carter. ",
-    "url": "https://communitytheater.net/theaters/wa/seattle/",
-    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
-    "producer_url": "https://www.strawshop.org/page/passengers-2026",
-    "ticket_url": "https://buytickets.at/strawberrytheatreworkshop",
-    "id": "25b3100a4a541994",
-    "sources": [
-      "Seattle Small Theatre Companies Directory"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Hot Hot Suggie",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "Fremont Abbey Arts Center Get tickets ↗ About the show ↗ Share Request a correction Checked against the theater's site on Wed Nov 18",
-    "producer": "Bandit Theater",
-    "description": " Bandit Theater Other Staff and student improv mashup showcase featuring players from Bandit's Improv Training Program. ",
-    "url": "https://communitytheater.net/theaters/wa/seattle/",
-    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
-    "producer_url": "https://www.bandittheater.org/hot-hot-suggie",
-    "ticket_url": "https://www.bandittheater.org/tickets",
-    "id": "1dee199983445473",
-    "sources": [
-      "Seattle Small Theatre Companies Directory"
-    ],
-    "featured": false
-  },
-  {
-    "title": "The Best Christmas Pageant Ever",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "Leo K. Theater, Seattle Repertory Theatre, 155 Mercer Street, Seattle, WA 98109 Confirm dates and times with the theater before you go. Get tickets ↗ Share Request a correction Checked against the theater's site on Wed Nov 18",
-    "producer": "Seattle Repertory Theatre Education",
-    "description": " Barbara Robinson Seattle Repertory Theatre Education Play Young Rep production intensive with a cast of performers ages 8 to 20 about the Herdman kids who take over the town Christmas pageant. ",
-    "url": "https://communitytheater.net/theaters/wa/seattle/",
-    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
-    "producer_url": "",
-    "ticket_url": "https://www.seattlerep.org/events/special-events/the-best-christmas-pageant-ever",
-    "id": "2a53965ed75d7218",
-    "sources": [
-      "Seattle Small Theatre Companies Directory"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Seattle Theatresports",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "Unexpected Productions Market Theater, 1428 Post Alley, Seattle, WA 98101",
-    "producer": "Unexpected Productions",
-    "description": " Unexpected Productions Other Two teams of improvisers compete in games and scenes built from audience suggestions, with judges scoring each round. ",
-    "url": "https://communitytheater.net/theaters/wa/seattle/",
-    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
-    "producer_url": "https://www.unexpectedproductions.org/event/seattle-theatresports-2026-3/2026-10-10/",
-    "ticket_url": "https://www.eventbrite.com/e/1976760857939",
-    "id": "4ed7fb8ce2fda2e1",
-    "sources": [
-      "Seattle Small Theatre Companies Directory"
-    ],
-    "featured": false
-  },
-  {
-    "title": "A Nutcracker Dream",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "Shorecrest Performing Arts Center Confirm dates and times with the theater before you go. Get tickets ↗ About the show ↗ Share Request a correction Checked against the theater's site on Wed Nov 18",
-    "producer": "Aspire Repertory Theatre",
-    "description": " Aspire Repertory Theatre Other Aspire’s original 1920s take on the holiday classic, with new choreography and costumes and original music by Blush Fox Trio. ",
-    "url": "https://communitytheater.net/theaters/wa/seattle/",
-    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
-    "producer_url": "https://www.aspirerep.org/",
-    "ticket_url": "https://ticketstripe.com/ARTDream26",
-    "id": "ae5d09c36f098935",
-    "sources": [
-      "Seattle Small Theatre Companies Directory"
-    ],
-    "featured": false
-  },
-  {
-    "title": "The Dinner Detective: Interactive Murder Mystery Dinner",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "Crowne Plaza Downtown Seattle, 1113 6th Ave, Seattle, WA 98101",
-    "producer": "The Dinner Detective (Seattle)",
-    "description": " The Dinner Detective The Dinner Detective (Seattle) Other Not for kids An interactive murder-mystery dinner where a cast hidden among the guests turns everyone into a suspect, with a multi-course dinner included. ",
-    "url": "https://communitytheater.net/theaters/wa/seattle/",
-    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
-    "producer_url": "",
-    "ticket_url": "https://www.thedinnerdetective.com/seattle/schedule",
-    "id": "b9baf2a764284f5f",
-    "sources": [
-      "Seattle Small Theatre Companies Directory"
-    ],
-    "featured": false
-  },
-  {
-    "title": "In the Dead of Winter (monthly variety reading)",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "Jules Maes Saloon, 5919 Airport Way S, Seattle Confirm dates and times with the theater before you go. Get tickets ↗ About the show ↗ Share Request a correction Checked against the theater's site on Thu Dec 3",
-    "producer": "Drunken Owl Theatre",
-    "description": " Drunken Owl Theatre Revue Readings by Brandy Briones, James Lee, Trish LaGrua, and Sumant Gupta of plays by Rachel Rauch, Dexter Elkin, Thomas Pierce, and Suranjay Patil, with music by Leatherwood & Company. ",
-    "url": "https://communitytheater.net/theaters/wa/seattle/",
-    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
-    "producer_url": "https://drunkenowltheatre.org/",
-    "ticket_url": "https://tickets.venuepilot.com/e/drunken-owl-theatre-2026-12-20-jules-maes-seattle-9f93dc",
-    "id": "ca039fe3b9149eab",
-    "sources": [
-      "Seattle Small Theatre Companies Directory"
-    ],
-    "featured": false
-  },
-  {
-    "title": "A Christmas Carol",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "Aspire Repertory Theatre Confirm dates and times with the theater before you go. Get tickets ↗ About the show ↗ Share Request a correction Checked against the theater's site on Wed Nov 18",
-    "producer": "Aspire Repertory Theatre",
-    "description": " Adapted and performed by Allen Fitzpatrick, from Dickens Aspire Repertory Theatre Play Family friendly One-man adaptation of Dickens' tale, written, directed, and performed by Allen Fitzpatrick, a one act family friendly performance (about 60 minutes). ",
-    "url": "https://communitytheater.net/theaters/wa/seattle/",
-    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
-    "producer_url": "https://www.aspirerep.org/",
-    "ticket_url": "https://ticketstripe.com/ARTCarol26",
-    "id": "878fa5aa831ad05b",
-    "sources": [
-      "Seattle Small Theatre Companies Directory"
-    ],
-    "featured": false
-  },
-  {
-    "title": "The Muppet Burlesque Christmas Carol",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "The Chapel Space, Good Shepherd Center (4th floor), 4649 Sunnyside Ave N, Seattle, WA 98103",
-    "producer": "WhatNot Theatrics",
-    "description": " WhatNot Theatrics Other Not for kids A grown-up holiday comedy mixing A Christmas Carol, Muppet-inspired characters, Christmas music and burlesque; a returning favorite whose 2025 shows sold out. ",
-    "url": "https://communitytheater.net/theaters/wa/seattle/",
-    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
-    "producer_url": "https://seattleactor.wixsite.com/cassandramoselle/general-9",
-    "ticket_url": "https://www.strangertickets.com/events/187432380/the-muppet-burlesque-christmas-carol",
-    "id": "079048f02aa1dc5f",
-    "sources": [
-      "Seattle Small Theatre Companies Directory"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Vision Euro Song Contest! (Season 4)",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "Seattle Comedy Theater, 3509 Fremont Ave N, Seattle, WA 98103 Confirm dates and times with the theater before you go. Get tickets ↗ About the show ↗ Share Request a correction Checked against the theater's site on Sat Oct 10",
-    "producer": "Seattle Comedy Theater",
-    "description": " Seattle Comedy Theater Musical A fully improvised Eurovision-style musical competition in which contestants chase pop super-stardom, with songs and stories built from audience suggestions. ",
-    "url": "https://communitytheater.net/theaters/wa/seattle/",
-    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
-    "producer_url": "https://theatrepugetsound.org/auditions/vision-euro-song-contest-musical-improv/",
-    "ticket_url": "https://seattlecomedytheater.com/shows",
-    "id": "848b61b92b169e80",
-    "sources": [
-      "Seattle Small Theatre Companies Directory"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Bohemia",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "The Triple Door, 216 Union St, Seattle, WA 98101",
-    "producer": "Marxiano Productions",
-    "description": " Opal Peachey and Mark Siano Marxiano Productions Revue The cabaret revue returns to the Triple Door for its 12th year. Directed by Katy Tabb. ",
-    "url": "https://communitytheater.net/theaters/wa/seattle/",
-    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
-    "producer_url": "https://www.marxiano.com/",
-    "ticket_url": "https://thetripledoor.net/",
-    "id": "a88a9184e4f2b57a",
-    "sources": [
-      "Seattle Small Theatre Companies Directory"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Something Rotten Jr",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "Broadway Performance Hall, 1625 Broadway, Seattle, WA 98122 Confirm dates and times with the theater before you go. Get tickets ↗ About the show ↗ Share Request a correction Checked against the theater's site on Wed Nov 18",
-    "producer": "Off Book Productions",
-    "description": " Karey Kirkpatrick, Wayne Kirkpatrick and John O'Farrell (original); Jr. edition Off Book Productions Musical Youth cast (ages 10-14, grades 5-9) performs the junior edition of the musical about two brothers who try to invent musical theatre in Renaissance England. ",
-    "url": "https://communitytheater.net/theaters/wa/seattle/",
-    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
-    "producer_url": "https://www.seattleoffbook.com/service-page/something-rotten-jr-production",
-    "ticket_url": "https://www.seattleoffbook.com/tickets",
-    "id": "9ca177311da5a3eb",
-    "sources": [
-      "Seattle Small Theatre Companies Directory"
-    ],
-    "featured": false
-  },
-  {
-    "title": "A Midsummer Night's Dream",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "Cleveland High School Theatre, 5511 15th Ave S, Seattle, WA 98108",
-    "producer": "Young Shakespeare Workshop",
-    "description": " William Shakespeare Young Shakespeare Workshop Play Cleveland High School students perform Shakespeare's comedy with Young Shakespeare Workshop teaching artists; free, funded by 4Culture. ",
-    "url": "https://communitytheater.net/theaters/wa/seattle/",
-    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
-    "producer_url": "https://youngshakespeare.org/event/a-midsummer-nights-dream-2/?instance_id=89",
-    "ticket_url": "https://youngshakespeare.org/events/",
-    "id": "c17c5268b9c3b981",
-    "sources": [
-      "Seattle Small Theatre Companies Directory"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Your Servant, Mephistopheles (staged reading)",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "Jules Maes Saloon, 5919 Airport Way South, Seattle, WA 98108 Confirm dates and times with the theater before you go. Get tickets ↗ Share Request a correction Checked against the theater's site on Thu Dec 3",
-    "producer": "Copious Love Productions",
-    "description": " Else Buckley and Vale McComb Copious Love Productions Play Not for kids Staged reading of a new play by a Pacific Northwest writer in Copious Love's Plays on Tap series, held in a Georgetown bar. ",
-    "url": "https://communitytheater.net/theaters/wa/seattle/",
-    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
-    "producer_url": "",
-    "ticket_url": "https://www.copiouslove.org/playsontap",
-    "id": "9ca7766e830c5435",
-    "sources": [
-      "Seattle Small Theatre Companies Directory"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Judgment at Nuremberg",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "12th Avenue Arts, 1620 12th Ave, Seattle, WA 98122",
-    "producer": "Strawberry Theatre Workshop",
-    "description": " Abby Mann, adapted by Greg Carter Strawberry Theatre Workshop Play Abby Mann's courtroom drama about personal responsibility in times of political atrocity. ",
-    "url": "https://communitytheater.net/theaters/wa/seattle/",
-    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
-    "producer_url": "https://www.strawshop.org/page/nuremberg",
-    "ticket_url": "https://buytickets.at/strawberrytheatreworkshop",
-    "id": "371765bffbfd1f12",
-    "sources": [
-      "Seattle Small Theatre Companies Directory"
-    ],
-    "featured": false
-  },
-  {
-    "title": "The Hobbit",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "Wallingford Presbyterian Church, 1414 N 42nd Street, Seattle, WA 98103 Confirm dates and times with the theater before you go. Get tickets ↗ Share Request a correction Checked against the theater's site on Wed Nov 18",
-    "producer": "Stone Soup Theatre",
-    "description": " Stone Soup Theatre Play Youth Conservatory (grades 3 to 9) stages Bilbo Baggins's journey. ",
-    "url": "https://communitytheater.net/theaters/wa/seattle/",
-    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
-    "producer_url": "",
-    "ticket_url": "https://www.stonesouptheatre.org/performance/",
-    "id": "e721d4fd8304421f",
-    "sources": [
-      "Seattle Small Theatre Companies Directory"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Company",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "Center House Theatre, Seattle Center, 305 Harrison St, Seattle, WA 98109 Confirm dates and times with the theater before you go. Get tickets ↗ About the show ↗ Share Request a correction Checked against the theater's site on Sun Dec 13",
-    "producer": "Reboot Theatre Company",
-    "description": " Stephen Sondheim (music and lyrics), George Furth (book) Reboot Theatre Company Musical Not for kids Sondheim's musical about Bobby, a bachelor on his 35th birthday, and his married friends. Directed by Jasmine Joshua. ",
-    "url": "https://communitytheater.net/theaters/wa/seattle/",
-    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
-    "producer_url": "https://reboottheatre.org/auditions",
-    "ticket_url": "https://reboottheatre.org/tickets",
-    "id": "d522defa2e5f1dd8",
-    "sources": [
-      "Seattle Small Theatre Companies Directory"
-    ],
-    "featured": false
-  },
-  {
-    "title": "Peter Pan (an original musical)",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "STG @ Kerry Hall, 710 E. Roy St., Seattle, WA",
-    "producer": "Variety Plus Theater",
-    "description": " Written and directed by Bob Gribas; original music by Angela Rinaldi-Gribas Variety Plus Theater Musical An original family musical. ",
-    "url": "https://communitytheater.net/theaters/wa/seattle/",
-    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
-    "producer_url": "https://www.varietyplus.org/performances",
-    "ticket_url": "https://our.show/vppeterpan",
-    "id": "0b0fb99d4322725f",
-    "sources": [
-      "Seattle Small Theatre Companies Directory"
-    ],
-    "featured": false
-  },
-  {
-    "title": "An Iliad",
-    "start_date": null,
-    "end_date": null,
-    "performance_dates": [],
-    "performance_occurrences": [],
-    "venue": "12th Ave Arts, 1620 12th Ave, Seattle, WA 98122 Confirm dates and times with the theater before you go. Get tickets ↗ About the show ↗ Share Request a correction Checked against the theater's site on Sun Dec 13",
-    "producer": "Strawberry Theatre Workshop",
-    "description": " Lisa Peterson and Denis O'Hare Strawberry Theatre Workshop Play A solo performance by Amy Thone as The Poet. ",
-    "url": "https://communitytheater.net/theaters/wa/seattle/",
-    "event_url": "https://communitytheater.net/theaters/wa/seattle/",
-    "producer_url": "https://www.strawshop.org/page/an-iliad",
-    "ticket_url": "https://www.tickettailor.com/events/strawberrytheatreworkshop",
-    "id": "ca339388aa091779",
-    "sources": [
-      "Seattle Small Theatre Companies Directory"
     ],
     "featured": false
   }
