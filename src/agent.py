@@ -497,8 +497,7 @@ def parse_seattle_public_theater_page(soup, source):
                 value = clean(str(node))
                 if value:
                     section_text.append(value)
-        card_text = clean(" ".join(section_text))
-        # Movie-night screenings and unrelated SPT presentations are not theatre productions.
+        card_text = clean(" ".join(section_text))        # Movie-night screenings and unrelated SPT presentations are not theatre productions.
         if re.search(r"\bmovie night\b|\bfilm screening\b|\bfilmmaker\b|\bfilm\b", card_text, re.I):            continue
         ticket_url = ticket_urls[0] if ticket_urls else ""
         if not ticket_url:
@@ -997,8 +996,7 @@ def extract(source):
                         organizer = obj.get("organizer") or obj.get("producer") or {}
                         if isinstance(organizer, list):
                             organizer = organizer[0] if organizer else {}
-                        producer = organizer.get("name", "") if isinstance(organizer, dict) else clean(organizer)
-                        # Aggregator start/end dates describe a production's run,
+                        producer = organizer.get("name", "") if isinstance(organizer, dict) else clean(organizer)                        # Aggregator start/end dates describe a production's run,
                         # not individual showtimes. Keep BroadwayWorld records as
                         # discovery leads until an independent source provides
                         # explicit performance dates.
@@ -1497,8 +1495,7 @@ def is_excluded_event(item):
 
     # Governance and administrative meetings are calendar events, not productions.
     # Keep this title-scoped so a play mentioning a meeting is not rejected.
-    governance_meeting_patterns = [
-        r"\bboard\s+(?:of\s+directors\s+)?meeting\b",
+    governance_meeting_patterns = [        r"\bboard\s+(?:of\s+directors\s+)?meeting\b",
         r"\b(?:committee|task force|membership|members)\s+meeting\b",
         r"\bannual\s+(?:general\s+)?meeting\b",
         r"\b(?:general|special)\s+membership\s+meeting\b",
@@ -1898,7 +1895,7 @@ def main():
         except Exception as exc:
             print("SOURCE ERROR", source["name"], str(exc), file=sys.stderr)
     # Resolve aggregator leads against official show/ticket calendars before selection.
-    discovery_sources = {"BroadwayWorld Seattle Regional Shows", "Village Theatre See a Show"}
+    discovery_sources = {"BroadwayWorld Seattle Regional Shows", "Village Theatre See a Show", "ArtsWest All Events"}
     discovery_leads = [item for item in found if item.get("source") in discovery_sources]
     verified_leads = 0
     discovery_leads.sort(key=lambda item: (
