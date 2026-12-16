@@ -497,7 +497,11 @@ def parse_seattle_public_theater_page(soup, source):
                 value = clean(str(node))
                 if value:
                     section_text.append(value)
-        card_text = clean(" ".join(section_text))        # Movie-night screenings and unrelated SPT presentations are not theatre productions.        if re.search(r"\bmovie night\b|\bfilm screening\b|\bfilmmaker\b|\bfilm\b", card_text, re.I):            continue        ticket_url = ticket_urls[0] if ticket_urls else ""        if not ticket_url:            print("SPT DISCOVERY WITHOUT TICKET LINK:", title, "|", card_text[:180])            continue
+        card_text = clean(" ".join(section_text))
+        # Movie-night screenings and unrelated SPT presentations are not theatre productions.
+        if re.search(r"\bmovie night\b|\bfilm screening\b|\bfilmmaker\b|\bfilm\b", card_text, re.I):
+            continue
+        ticket_url = ticket_urls[0] if ticket_urls else ""        if not ticket_url:            print("SPT DISCOVERY WITHOUT TICKET LINK:", title, "|", card_text[:180])            continue
         key = (title.casefold(), ticket_url)
         if key in seen:
             continue
@@ -996,15 +1000,19 @@ def extract(source):
                 if any("Event" in t for t in types):
                     location = obj.get("location") or {}
                     venue = location.get("name", "") if isinstance(location, dict) else clean(location)
-                    start = parse_date(obj.get("startDate"))                    end = parse_date(obj.get("endDate")) or start
+                    start = parse_date(obj.get("startDate"))
+                    end = parse_date(obj.get("endDate")) or start
                     link = urljoin(source["url"], obj.get("url") or source["url"])
                     if obj.get("name") and start:
                         organizer = obj.get("organizer") or obj.get("producer") or {}
                         if isinstance(organizer, list):
                             organizer = organizer[0] if organizer else {}
-                        producer = organizer.get("name", "") if isinstance(organizer, dict) else clean(organizer)                        # Aggregator start/end dates describe a production's run,
-                        # not individual showtimes. Keep BroadwayWorld records as                        # discovery leads until an independent source provides
-                        # explicit performance dates.                        discovery_only = bool(source.get("discovery_only"))
+                        producer = organizer.get("name", "") if isinstance(organizer, dict) else clean(organizer)
+                        # Aggregator start/end dates describe a production's run,
+                        # not individual showtimes. Keep BroadwayWorld records as
+                        # discovery leads until an independent source provides
+                        # explicit performance dates.
+                        discovery_only = bool(source.get("discovery_only"))
                         event_item = {"title":clean(obj["name"]),                          "start_date":None if discovery_only else start,
                           "end_date":None if discovery_only else end,                          "performance_dates":[] if discovery_only else [start],
                           "venue":clean(venue), "producer":clean(producer),
@@ -1823,7 +1831,8 @@ def music_event_exclusion_reason(item):
             if re.search(r"\bGenres\s+Music\b", page_text, re.IGNORECASE):
                 return "event page explicitly lists Genres: Music"
 
-            # Also inspect structured event metadata where publishers expose            # genre/category/keywords rather than a visible genre label.
+            # Also inspect structured event metadata where publishers expose
+            # genre/category/keywords rather than a visible genre label.
             scripts = soup.select('script[type="application/ld+json"]')
             stack = []
             for script in scripts:
@@ -1994,7 +2003,8 @@ def main():
         token = os.environ.get("FB_PAGE_ACCESS_TOKEN")
         if not page_id or not token:
             raise RuntimeError("Missing FB_PAGE_ID or FB_PAGE_ACCESS_TOKEN secrets")
-        version = os.environ.get("META_GRAPH_VERSION", "v27.0")        response = requests.get("https://graph.facebook.com/" + version + "/" + page_id,
+        version = os.environ.get("META_GRAPH_VERSION", "v27.0")
+        response = requests.get("https://graph.facebook.com/" + version + "/" + page_id,
             params={"fields": "id,name", "access_token": token}, timeout=30)
         response.raise_for_status()
         page = response.json()
@@ -2188,7 +2198,8 @@ def main():
         if excluded_occurrence:            print("SKIPPED INVALIDATED CALENDAR OCCURRENCE:", p.get("title"), "-", today)
             continue
         # Reject stale calendar occurrences only when an independent directory
-        # explicitly confirms that the production closed before today.        if p.get("run_end_source") == "NWTheatre 2026 Shows directory" and p.get("run_end_date") and p["run_end_date"] < today:
+        # explicitly confirms that the production closed before today.
+        if p.get("run_end_source") == "NWTheatre 2026 Shows directory" and p.get("run_end_date") and p["run_end_date"] < today:
             print("SKIPPED CLOSED PRODUCTION:", p.get("title"), "- run ended", p["run_end_date"])
             continue
         if is_excluded_event(p):
