@@ -497,8 +497,7 @@ def parse_seattle_public_theater_page(soup, source):
                 value = clean(str(node))
                 if value:
                     section_text.append(value)
-        card_text = clean(" ".join(section_text))        # Movie-night screenings and unrelated SPT presentations are not theatre productions.        if re.search(r"\bmovie night\b|\bfilm screening\b|\bfilmmaker\b|\bfilm\b", card_text, re.I):            continue
-        ticket_url = ticket_urls[0] if ticket_urls else ""
+        card_text = clean(" ".join(section_text))        # Movie-night screenings and unrelated SPT presentations are not theatre productions.        if re.search(r"\bmovie night\b|\bfilm screening\b|\bfilmmaker\b|\bfilm\b", card_text, re.I):            continue        ticket_url = ticket_urls[0] if ticket_urls else ""
         if not ticket_url:
             print("SPT DISCOVERY WITHOUT TICKET LINK:", title, "|", card_text[:180])
             continue
@@ -771,10 +770,10 @@ def parse_showout_listing_page(soup, source):
             heading = clean(node.get_text(" ", strip=True))
             match = date_pattern.search(heading)
             if match:
-                year = int(match.group(3) or today.year)
+                month_number = datetime.strptime(match.group(1), "%B").month
+                year = int(match.group(3) or (today.year + (1 if month_number < today.month else 0)))
                 try:
-                    current_day = date(year, datetime.strptime(match.group(1), "%B").month,
-                                       int(match.group(2)))
+                    current_day = date(year, month_number, int(match.group(2)))
                 except ValueError:
                     current_day = None
             continue
@@ -997,8 +996,7 @@ def extract(source):
                             organizer = organizer[0] if organizer else {}
                         producer = organizer.get("name", "") if isinstance(organizer, dict) else clean(organizer)                        # Aggregator start/end dates describe a production's run,
                         # not individual showtimes. Keep BroadwayWorld records as                        # discovery leads until an independent source provides
-                        # explicit performance dates.
-                        discovery_only = bool(source.get("discovery_only"))
+                        # explicit performance dates.                        discovery_only = bool(source.get("discovery_only"))
                         event_item = {"title":clean(obj["name"]),
                           "start_date":None if discovery_only else start,
                           "end_date":None if discovery_only else end,
@@ -1497,8 +1495,7 @@ def is_excluded_event(item):
         r"\b(?:committee|task force|membership|members)\s+meeting\b",
         r"\bannual\s+(?:general\s+)?meeting\b",        r"\b(?:general|special)\s+membership\s+meeting\b",
         r"\bpublic\s+meeting\b",
-        r"\b(?:town hall|listening session|public hearing)\b",
-        r"\b(?:executive|finance|governance)\s+committee\b",
+        r"\b(?:town hall|listening session|public hearing)\b",        r"\b(?:executive|finance|governance)\s+committee\b",
     ]
     if any(re.search(pattern, title, re.IGNORECASE) for pattern in governance_meeting_patterns):
         return True
