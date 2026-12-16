@@ -166,14 +166,16 @@ def is_ticketing_host(host):
     return any(domain in host for domain in (
         "eventbrite.", "ticketmaster.", "showclix.", "brownpapertickets.",
         "ticketweb.", "tickettailor.com", "ticketleap.com", "tixr.", "universe.com",
-        "etix.com", "seetickets.", "ludus.com", "evvnt.com"
+        "etix.com", "seetickets.", "ludus.com", "evvnt.com", "ovationtix.com"
     ))
 
 
 def event_links(event_url, fallback=None, item=None):
     """Enrich the selected calendar pick; prefer producer page, ticketing page, then calendar listing."""
     fallback = fallback or event_url
-    producer_url = ""
+    producer_url = clean(item.get("producer_url")) if item is not None else ""
+    if producer_url and not urlparse(producer_url).netloc:
+        producer_url = ""
     # Preserve a production-specific ticket destination discovered by a parser.
     ticket_url = clean(item.get("ticket_url")) if item is not None else ""
     if ticket_url and not urlparse(ticket_url).netloc:
@@ -497,8 +499,7 @@ def parse_seattle_public_theater_page(soup, source):
                     section_text.append(value)
         card_text = clean(" ".join(section_text))
         # Movie-night screenings and unrelated SPT presentations are not theatre productions.
-        if re.search(r"\bmovie night\b|\bfilm screening\b|\bfilmmaker\b|\bfilm\b", card_text, re.I):
-            continue
+        if re.search(r"\bmovie night\b|\bfilm screening\b|\bfilmmaker\b|\bfilm\b", card_text, re.I):            continue
         ticket_url = ticket_urls[0] if ticket_urls else ""
         if not ticket_url:
             print("SPT DISCOVERY WITHOUT TICKET LINK:", title, "|", card_text[:180])
@@ -744,7 +745,149 @@ def parse_taproot_theatre_page(soup, source):
         print("TAPROOT FIRST-PARTY:", title, "| dates:", ", ".join(dates))
     return results
 
+
+def parse_showout_listing_page(soup, source):
+    """Read exact-dated theatre/comedy events from Showout listing pages.
+
+    Showout is a secondary discovery source. Each candidate is followed to its
+    event detail page, where the exact occurrence date and ticket/producer links
+    are extracted. A run range or undated listing is never promoted to a show date.
+    """
+    today = datetime.now(TZ).date()
+    results = []
+    current_day = None
+    seen = set()
+    category_labels = {
+        "theater", "theatre", "comedy", "performing arts",
+        "live music", "visual arts", "concert", "dance",
+    }
+    date_pattern = re.compile(
+        r"(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\\s+"
+        r"(January|February|March|April|May|June|July|August|September|October|November|December)"
+        r"\\s+(\\d{1,2})(?:,\\s*(20\\d{2}))?",
+        re.I)
+    time_pattern = re.compile(r"\\b(?:\\d{1,2}:\\d{2}\\s*(?:AM|PM)|\\d{1,2}\\s*(?:AM|PM))\\b", re.I)
+
+    for node in soup.select("h2, a[href*='/events/']"):
+        if node.name == "h2":
+            heading = clean(node.get_text(" ", strip=True))
+            match = date_pattern.search(heading)
+            if match:
+                year = int(match.group(3) or today.year)
+                try:
+                    current_day = date(year, datetime.strptime(match.group(1), "%B").month,
+                                       int(match.group(2)))
+                except ValueError:
+                    current_day = None
+            continue
+
+        title = clean(node.get_text(" ", strip=True))
+        if not title or title.casefold() in category_labels or not current_day:
+            continue
+        event_url = urljoin(source["url"], node.get("href", ""))
+        if event_url in seen:
+            continue
+
+        # Require the event card to identify theatre/comedy and an actual time.
+        card_text = ""
+        parent = node
+        for _ in range(5):
+            parent = parent.parent
+            if not parent:
+                break
+            candidate_text = clean(parent.get_text(" ", strip=True))
+            if (title.casefold() in candidate_text.casefold()
+                    and re.search(r"\\b(theater|theatre|comedy)\\b", candidate_text, re.I)
+                    and time_pattern.search(candidate_text)):
+                card_text = candidate_text
+                break
+        if not card_text:
+            continue
+        seen.add(event_url)
+
+        try:
+            detail = requests.get(event_url, headers=HEADERS, timeout=12)
+            detail.raise_for_status()
+            detail_soup = BeautifulSoup(detail.text, "html.parser")
+            detail_text = clean(detail_soup.get_text(" ", strip=True))
+            h1 = detail_soup.find("h1")
+            detail_title = clean(h1.get_text(" ", strip=True)) if h1 else title
+            date_match = re.search(
+                r"(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\\s+"
+                r"(January|February|March|April|May|June|July|August|September|October|November|December)"
+                r"\\s+(\\d{1,2}),?\\s+(20\\d{2})",
+                detail_text, re.I)
+            if not date_match:
+                print("SHOWOUT SKIP WITHOUT EXACT DATE:", detail_title, event_url)
+                continue
+            raw_date = " ".join(date_match.groups())
+            try:
+                occurrence_day = datetime.strptime(raw_date.title(), "%A %B %d %Y").date()
+            except ValueError:
+                continue
+            if occurrence_day != current_day:
+                print("SHOWOUT DATE MISMATCH:", detail_title, current_day, occurrence_day)
+                continue
+
+            venue = ""
+            venue_heading = next((h for h in detail_soup.find_all(["h2", "h3"])
+                                  if clean(h.get_text(" ", strip=True)).casefold() == "venue"), None)
+            if venue_heading:
+                venue_link = venue_heading.find_next("a", href=True)
+                if venue_link:
+                    venue = clean(venue_link.get_text(" ", strip=True))
+            if not venue:
+                venue_match = re.search(r"Venue\\s+(.{3,120}?)\\s+\\d{1,5}\\s+", detail_text, re.I)
+                venue = clean(venue_match.group(1)) if venue_match else ""
+
+            ticket_url = ""
+            producer_url = ""
+            for anchor in detail_soup.select("a[href]"):
+                href = urljoin(detail.url, anchor.get("href", ""))
+                label = clean(anchor.get_text(" ", strip=True)).casefold()
+                host = urlparse(href).netloc.casefold().removeprefix("www.")
+                if not href.startswith(("http://", "https://")):
+                    continue
+                if not ticket_url and ("get tickets" in label or "buy tickets" in label
+                                       or is_ticketing_host(host)):
+                    ticket_url = href
+                if (not producer_url and host.endswith("taproottheatre.org")
+                        and href != event_url):
+                    producer_url = href
+
+            # Showout's exact-date page is a fallback, not authority for a
+            # different producer. Preserve Taproot's identity when identifiable.
+            producer = "Taproot Theatre" if "taproot" in (venue + " " + detail_text[:700]).casefold() else ""
+            description_node = detail_soup.select_one('meta[property="og:description"], meta[name="description"]')
+            description = clean(description_node.get("content")) if description_node else ""
+            results.append({
+                "title": detail_title,
+                "start_date": occurrence_day.isoformat(),
+                "end_date": occurrence_day.isoformat(),
+                "performance_dates": [occurrence_day.isoformat()],
+                "venue": venue,
+                "producer": producer,
+                "description": description[:MAX_DESCRIPTION_CHARS],
+                "url": producer_url or ticket_url or event_url,
+                "event_url": event_url,
+                "producer_url": producer_url,
+                "ticket_url": ticket_url,
+                "source": source["name"],
+                "producer_type": "producer" if producer else "aggregator",
+                "source_priority": source.get("priority", 2),
+            })
+            print("SHOWOUT VERIFIED OCCURRENCE:", detail_title, "|", occurrence_day.isoformat(),
+                  "| venue:", venue or "(not parsed)", "| producer:", producer_url or "(none)",
+                  "| ticket:", ticket_url or "(none)")
+        except Exception as exc:
+            print("SHOWOUT EVENT DETAIL WARNING:", title, event_url, str(exc)[:160])
+    return results
+
+
 def extract(source):
+    source = dict(source)
+    if "{today}" in source["url"]:
+        source["url"] = source["url"].replace("{today}", datetime.now(TZ).date().isoformat())
     response = requests.get(source["url"], headers=HEADERS, timeout=15)
     response.raise_for_status()
     soup = BeautifulSoup(response.text, "html.parser")
@@ -802,6 +945,10 @@ def extract(source):
     if source.get("parser") == "taproot_theatre":
         results = parse_taproot_theatre_page(soup, source)
         diagnostic["taproot_discoveries"] = len(results)
+        return {"productions": results, "diagnostic": diagnostic}
+    if source.get("parser") == "showout":
+        results = parse_showout_listing_page(soup, source)
+        diagnostic["showout_discoveries"] = len(results)
         return {"productions": results, "diagnostic": diagnostic}
     if source["name"] == "NWTheatre Calendar":
         feed_url = "https://www.nwtheatre.org/"
@@ -997,8 +1144,7 @@ def village_official_show_url(title, soup, card, source_url):
 def parse_village_theatre_discovery_page(soup, source):
     """Discover current Village Theatre productions; run ranges are not performance dates."""
     allowed_sections = {
-        "mainstage theater", "village theatre presents", "student-performed productions"}
-    section = ""
+        "mainstage theater", "village theatre presents", "student-performed productions"}    section = ""
     results = []
     seen = set()
     today = datetime.now(TZ).date()
@@ -1497,8 +1643,7 @@ def music_event_exclusion_reason(item):
             if re.search(r"\bGenres\s+Music\b", page_text, re.IGNORECASE):
                 return "event page explicitly lists Genres: Music"
 
-            # Also inspect structured event metadata where publishers expose
-            # genre/category/keywords rather than a visible genre label.
+            # Also inspect structured event metadata where publishers expose            # genre/category/keywords rather than a visible genre label.
             scripts = soup.select('script[type="application/ld+json"]')
             stack = []
             for script in scripts:
