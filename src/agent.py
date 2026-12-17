@@ -376,6 +376,16 @@ def event_links(event_url, fallback=None, item=None):
                     producer_url = ""
         except Exception as exc:
             print("PRODUCER PAGE LOOKUP WARNING:", str(exc))
+    # A season landing page is not a show-specific producer destination.
+    # Prefer a direct ticket link when no individual show page was found.
+    if producer_url:
+        producer_path = urlparse(producer_url).path.rstrip("/").casefold()
+        generic_producer_paths = {
+            "", "/", "/current-season", "/performances", "/calendar",
+            "/shows", "/productions", "/events", "/season", "/whatson",
+        }
+        if producer_path in generic_producer_paths:
+            producer_url = ""
     if item is not None:
         for override in CFG.get("production_overrides", []):
             if clean(item.get("title")).casefold() == clean(override.get("title")).casefold():
@@ -1065,9 +1075,19 @@ def extract(source):
               "source":source["name"]})
     for item in results:
         # Aggregator organization names are not the producing company.
-        if (source.get("producer_type") == "aggregator"
-                and clean(item.get("producer")).casefold() == clean(source.get("name")).casefold()):
-            item["producer"] = ""
+        if source.get("producer_type") == "aggregator":
+            # Aggregator calendar names/brands are not the producing company.
+            # Some event pages expose the calendar operator as organizer.
+            discovered_producer = clean(item.get("producer")).casefold()
+            source_name = clean(source.get("name")).casefold()
+            source_brand = re.sub(
+                r"\b(?:community events calendar|calendar|events calendar)\b", "",
+                source_name).strip()
+            if (discovered_producer
+                    and (discovered_producer == source_name
+                         or discovered_producer in source_name
+                         or (source_brand and discovered_producer in source_brand))):
+                item["producer"] = ""
         event_url = item.get("event_url") or item.get("url") or source["url"]
         item["source_priority"] = source.get("priority", 3)
         if source.get("producer") and not item.get("producer"):
@@ -1932,8 +1952,9 @@ def producer_is_presenter(item):
 
 
 def producer_key(item):
-    # Prefer explicit producer/organizer; venue is a fallback where unavailable.
-    value = clean(item.get("producer") or item.get("venue") or item.get("source") or "")
+    # Never use a calendar/source name as a producing company. Venue is only a
+    # last-resort diversity key when no producer identity is known.
+    value = clean(item.get("producer") or item.get("venue") or "")
     return re.sub(r"\s+", " ", value).casefold()
 
 
