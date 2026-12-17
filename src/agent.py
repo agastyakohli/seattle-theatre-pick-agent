@@ -1997,6 +1997,26 @@ def merge(existing, incoming):
             if item.get("event_url") or item.get("url")
         ]
         prior = records.get(pid)
+        if not prior:
+            # Cross-source calendars sometimes attach their own operator or a
+            # venue to a production that the producing company's calendar names
+            # directly. Coalesce same-title records only when at least one side
+            # lacks a trusted producer identity; do not merge two known companies.
+            title_key = featured_title_key(item.get("title"))
+            for existing_id, existing in records.items():
+                if featured_title_key(existing.get("title")) != title_key:
+                    continue
+                existing_sources = set(existing.get("sources") or [])
+                incoming_is_aggregator = item.get("producer_type") == "aggregator"
+                existing_is_aggregator = existing.get("producer_type") == "aggregator"
+                if (not clean(existing.get("producer")) or not clean(item.get("producer"))
+                        or existing_is_aggregator or incoming_is_aggregator):
+                    prior = existing
+                    pid = existing_id
+                    item["id"] = pid
+                    print("MERGED CROSS-SOURCE PRODUCTION:", clean(item.get("title")),
+                          "| producer:", clean(item.get("producer") or existing.get("producer")) or "(unconfirmed)")
+                    break
         if prior:
             # Preserve exact listed dates; never infer that a production runs daily.
             known = set(prior.get("performance_dates") or [])
