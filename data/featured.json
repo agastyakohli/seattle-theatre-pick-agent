@@ -192,5 +192,13 @@
     "venue": "Seattle Public Theater",
     "published_at": "2026-12-16T07:51:57.563992-08:00",
     "url": "https://www.seattlepublictheater.org/current-season"
+  },
+  {
+    "production_id": "7f5853a9dca6ab59",
+    "title": "Atomic Wild",
+    "producer": "Annex Theatre",
+    "venue": "Annex Theatre",
+    "published_at": "2026-12-17T07:51:13.952253-08:00",
+    "url": "https://showout.ai/events/atomic-wild-annex-theatre-2026-12-17-152742"
   }
 ]
