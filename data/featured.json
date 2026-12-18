@@ -200,5 +200,13 @@
     "venue": "Annex Theatre",
     "published_at": "2026-12-17T07:51:13.952253-08:00",
     "url": "https://showout.ai/events/atomic-wild-annex-theatre-2026-12-17-152742"
+  },
+  {
+    "production_id": "eebe4013a375befe",
+    "title": "Little Women",
+    "producer": "Taproot Theatre",
+    "venue": "Taproot Theatre Company's Jewell Mainstage Theatre",
+    "published_at": "2026-12-18T07:49:32.341568-08:00",
+    "url": "https://taproottheatre.org/2026/little-women/"
   }
 ]
