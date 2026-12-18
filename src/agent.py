@@ -1998,23 +1998,34 @@ def merge(existing, incoming):
         ]
         prior = records.get(pid)
         if not prior:
-            # Cross-source calendars sometimes attach their own operator or a
-            # venue to a production that the producing company's calendar names
-            # directly. Coalesce same-title records only when at least one side
-            # lacks a trusted producer identity; do not merge two known companies.
+            # Cross-source identity must be corroborated; title-only matching
+            # merges unrelated works (for example, a play and a music act with
+            # the same title). Require an explicit overlapping performance date
+            # plus either the same known producer or the same known venue.
             title_key = featured_title_key(item.get("title"))
+            incoming_producer = re.sub(r"[^a-z0-9]+", " ", clean(item.get("producer")).casefold()).strip()
+            incoming_venue = re.sub(r"[^a-z0-9]+", " ", clean(item.get("venue")).casefold()).strip()
+            incoming_dates = set(item_dates)
             for existing_id, existing in records.items():
                 if featured_title_key(existing.get("title")) != title_key:
                     continue
-                existing_sources = set(existing.get("sources") or [])
-                incoming_is_aggregator = item.get("producer_type") == "aggregator"
-                existing_is_aggregator = existing.get("producer_type") == "aggregator"
-                if (not clean(existing.get("producer")) or not clean(item.get("producer"))
-                        or existing_is_aggregator or incoming_is_aggregator):
+                existing_dates = set(existing.get("performance_dates") or [])
+                if existing.get("start_date"):
+                    existing_dates.add(existing["start_date"])
+                if not incoming_dates.intersection(existing_dates):
+                    continue
+                existing_producer = re.sub(r"[^a-z0-9]+", " ", clean(existing.get("producer")).casefold()).strip()
+                existing_venue = re.sub(r"[^a-z0-9]+", " ", clean(existing.get("venue")).casefold()).strip()
+                same_producer = bool(incoming_producer and existing_producer
+                                     and incoming_producer == existing_producer)
+                same_venue = bool(incoming_venue and existing_venue
+                                  and incoming_venue == existing_venue)
+                if same_producer or same_venue:
                     prior = existing
                     pid = existing_id
                     item["id"] = pid
                     print("MERGED CROSS-SOURCE PRODUCTION:", clean(item.get("title")),
+                          "| corroboration:", "producer" if same_producer else "venue",
                           "| producer:", clean(item.get("producer") or existing.get("producer")) or "(unconfirmed)")
                     break
         if prior:
@@ -2046,6 +2057,15 @@ def merge(existing, incoming):
                 prior["event_url"] = item["event_url"]
                 if not prior.get("producer_url") and not prior.get("ticket_url"):
                     prior["url"] = item["event_url"]
+            # Keep a verified show-specific producer destination discovered
+            # from another source, even when today's occurrence came from an
+            # aggregator's dated event page.
+            if item.get("producer_url"):
+                prior["producer_url"] = item["producer_url"]
+                prior["url"] = item["producer_url"]
+            if item.get("ticket_url") and not prior.get("producer_url"):
+                prior["ticket_url"] = item["ticket_url"]
+                prior["url"] = item["ticket_url"]
             if item.get("url") and (item.get("producer_url") or item.get("ticket_url")):
                 prior["url"] = item["url"]
             prior.setdefault("sources", [])
