@@ -208,5 +208,13 @@
     "venue": "Taproot Theatre Company's Jewell Mainstage Theatre",
     "published_at": "2026-12-18T07:49:32.341568-08:00",
     "url": "https://taproottheatre.org/2026/little-women/"
+  },
+  {
+    "production_id": "dc0c15e8eaecb960",
+    "title": "Where Blooming Flowers Meet The Sky",
+    "producer": "Lakewood Playhouse",
+    "venue": "Lakewood Playhouse",
+    "published_at": "2026-12-19T07:45:03.748072-08:00",
+    "url": "https://lakewoodplayhouse.csstix.com/tickets.php?type=interactive-chart&step=1&c=1769&e=447&d=1684"
   }
 ]
