@@ -170,6 +170,76 @@ def is_ticketing_host(host):
     ))
 
 
+def discover_official_show_page(item):
+    """Find and verify a production-specific page when a calendar exposes only tickets."""
+    if not item:
+        return ""
+    title = clean(item.get("title"))
+    venue = clean(item.get("venue"))
+    producer = clean(item.get("producer"))
+    title_words = {w for w in re.findall(r"[a-z0-9]+", title.casefold())
+                   if len(w) > 2 and w not in {"the", "and", "for", "from"}}
+    if len(title_words) < 2:
+        return ""
+    context = venue or producer
+    query = '"' + title + '"' + ((' "' + context + '"') if context else "") + " official"
+    try:
+        from urllib.parse import quote_plus
+        search = requests.get(
+            "https://html.duckduckgo.com/html/?q=" + quote_plus(query),
+            headers=HEADERS, timeout=10)
+        search.raise_for_status()
+        search_soup = BeautifulSoup(search.text, "html.parser")
+    except Exception as exc:
+        print("OFFICIAL SHOW SEARCH WARNING:", title, str(exc)[:160])
+        return ""
+    calendar_hosts = {
+        urlparse(source.get("url", "")).netloc.casefold().removeprefix("www.")
+        for source in CFG.get("sources", [])
+    }
+    context_words = {w for w in re.findall(r"[a-z0-9]+", context.casefold()) if len(w) > 2}
+    candidates = []
+    for anchor in search_soup.select("a.result__a, a[data-testid='result-title-a']"):
+        href = anchor.get("href", "")
+        parsed = urlparse(href)
+        host = parsed.netloc.casefold().removeprefix("www.")
+        if (parsed.scheme not in ("http", "https") or not host
+                or host in calendar_hosts or is_ticketing_host(host)):
+            continue
+        candidates.append((href, clean(anchor.get_text(" ", strip=True))))
+    for href, result_title in candidates[:8]:
+        try:
+            page = requests.get(href, headers=HEADERS, timeout=10)
+            page.raise_for_status()
+            final = page.url
+            host = urlparse(final).netloc.casefold().removeprefix("www.")
+            if host in calendar_hosts or is_ticketing_host(host):
+                continue
+            soup = BeautifulSoup(page.text, "html.parser")
+            page_title = clean(soup.title.get_text(" ", strip=True) if soup.title else "")
+            headings = " ".join(clean(node.get_text(" ", strip=True))
+                                for node in soup.select("h1, h2")[:5])
+            visible = clean((page_title + " " + headings + " " +
+                             soup.get_text(" ", strip=True))[:30000]).casefold()
+            page_words = set(re.findall(r"[a-z0-9]+", visible))
+            title_overlap = len(title_words & page_words) / max(1, len(title_words))
+            title_phrase = re.sub(r"[^a-z0-9]+", " ", title.casefold()).strip()
+            title_in_heading = title_phrase in re.sub(r"[^a-z0-9]+", " ", (page_title + " " + headings).casefold())
+            if title_overlap < 0.8 and not title_in_heading:
+                continue
+            if context_words:
+                context_overlap = len(context_words & page_words) / max(1, min(3, len(context_words)))
+                if context_overlap < 0.5:
+                    continue
+            print("OFFICIAL SHOW PAGE DISCOVERED:", title, "|", final,
+                  "| title overlap:", round(title_overlap, 2))
+            return final
+        except Exception:
+            continue
+    print("OFFICIAL SHOW SEARCH: no verified production page found for", title)
+    return ""
+
+
 def event_links(event_url, fallback=None, item=None):
     """Enrich the selected calendar pick; prefer producer page, ticketing page, then calendar listing."""
     fallback = fallback or event_url
@@ -395,6 +465,12 @@ def event_links(event_url, fallback=None, item=None):
                 if override.get("venue"):
                     item["venue"] = override["venue"]
                 break
+    # If the calendar exposed only a ticketing or aggregator destination, search
+    # for the production's own page and verify its title plus venue/producer context.
+    if not producer_url and item is not None:
+        discovered = discover_official_show_page(item)
+        if discovered:
+            producer_url = discovered
     # Read show-specific descriptive metadata from the official producer page,
     # but only after this dated calendar occurrence has already been selected.
     if producer_url and producer_url != event_url and item is not None:
