@@ -216,5 +216,13 @@
     "venue": "Lakewood Playhouse",
     "published_at": "2026-12-19T07:45:03.748072-08:00",
     "url": "https://lakewoodplayhouse.csstix.com/tickets.php?type=interactive-chart&step=1&c=1769&e=447&d=1684"
+  },
+  {
+    "production_id": "5644ef740bb425dc",
+    "title": "Oy Vey in a Manger",
+    "producer": "Village Theatre",
+    "venue": "",
+    "published_at": "2026-12-20T07:48:02.834274-08:00",
+    "url": "https://villagetheatre.org/villagetheatrepresents/dragapella-oy-vey/"
   }
 ]
