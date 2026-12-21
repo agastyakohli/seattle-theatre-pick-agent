@@ -14660,7 +14660,7 @@
       "Showout Greenwood (Taproot backup)",
       "Showout Seattle Daily"
     ],
-    "featured": false
+    "featured": true
   },
   {
     "title": "Guided Práctica w/ Gabriela Condrea & Special Guest David Huh",
@@ -47278,6 +47278,50 @@
     "ticket_url": "",
     "performance_occurrences": [],
     "id": "6732c784dbaf220e",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Disney's Beauty and the Beast (Sensory-Friendly Performance)",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "The Paramount Theatre",
+    "producer": "The Paramount Theatre",
+    "description": "Seattle Theatre Group presents a Sensory-Friendly performance of the touring Broadway production of Disney's Beauty and the Beast, the first North American touring production of the musical in over 25 years. The Oscar-winning and Tony-nominated score by Alan Menken and Tim Rice includes Be Our Guest and Beauty and the Beast, with direction and choreography by Matt West. The performance offers a supportive, judgment-free environment with ASL interpretation, open captioning, lower sound levels...",
+    "url": "https://www.broadwayworld.com/seattle/regional/Disney-s-Beauty-and-the-Beast--Sensory-Friendly-Performance-",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/Disney-s-Beauty-and-the-Beast--Sensory-Friendly-Performance-",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "d3cf9ec09a65fee9",
+    "performance_occurrences": [],
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Black Nativity",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "The Great Hall at Town Hall Seattle",
+    "producer": "The Great Hall at Town Hall Seattle",
+    "description": "Intiman Theatre, in partnership with The Hansberry Project, presents Langston Hughes' Black Nativity, directed by Valerie Curtis-Newton. The celebrated holiday tradition combines the Nativity story with gospel music, dance, and community. A cast of more than 30 artists brings the work to life, complete with an audience sing-along. The production relocates to the historic Great Hall at Town Hall Seattle for a limited engagement.",
+    "url": "https://www.broadwayworld.com/seattle/regional/Black-Nativity-4429375",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/Black-Nativity-4429375",
+    "run_start_date": "2026-12-20",
+    "run_end_date": "2026-12-26",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "6ff05cd9c79d42ba",
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
