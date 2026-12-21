@@ -156,10 +156,25 @@ def title_tokens(value):
 def featured_title_key(value):
     """Normalize occurrence labels so one production cannot be featured twice."""
     title = clean(value).casefold()
-    # Calendar feeds append venue and occurrence labels to the production title.
+    # Calendar feeds append venue, presenter, and occurrence labels to titles.
     title = re.split(r"\s+@\s+", title, maxsplit=1)[0]
+    title = re.sub(r"\s+(?:presented|produced|performed|hosted)\s+by\s+.+$", "", title)
     title = re.sub(r"\([^)]*\)", " ", title)
     return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9]+", " ", title)).strip()
+
+
+def cross_source_venue_key(item):
+    """Normalize venue labels, including a trailing producing-company annotation."""
+    venue = clean(item.get("venue")).casefold()
+    producer_words = set(re.findall(r"[a-z0-9]+", clean(item.get("producer")).casefold()))
+    # Some calendars append the company after the venue, e.g. 'Studio — Company'.
+    parts = re.split(r"\s+(?:[-–—|:])\s+", venue)
+    if len(parts) > 1 and producer_words:
+        suffix_words = set(re.findall(r"[a-z0-9]+", parts[-1]))
+        meaningful = producer_words - {"the", "company", "theatre"}
+        if meaningful and meaningful.issubset(suffix_words):
+            venue = " ".join(parts[:-1])
+    return re.sub(r"[^a-z0-9]+", " ", venue).strip()
 
 def is_ticketing_host(host):
     host = (host or "").casefold().removeprefix("www.")
@@ -2128,7 +2143,7 @@ def merge(existing, incoming):
             # plus either the same known producer or the same known venue.
             title_key = featured_title_key(item.get("title"))
             incoming_producer = re.sub(r"[^a-z0-9]+", " ", clean(item.get("producer")).casefold()).strip()
-            incoming_venue = re.sub(r"[^a-z0-9]+", " ", clean(item.get("venue")).casefold()).strip()
+            incoming_venue = cross_source_venue_key(item)
             incoming_dates = set(item_dates)
             for existing_id, existing in records.items():
                 if featured_title_key(existing.get("title")) != title_key:
@@ -2139,7 +2154,7 @@ def merge(existing, incoming):
                 if not incoming_dates.intersection(existing_dates):
                     continue
                 existing_producer = re.sub(r"[^a-z0-9]+", " ", clean(existing.get("producer")).casefold()).strip()
-                existing_venue = re.sub(r"[^a-z0-9]+", " ", clean(existing.get("venue")).casefold()).strip()
+                existing_venue = cross_source_venue_key(existing)
                 same_producer = bool(incoming_producer and existing_producer
                                      and incoming_producer == existing_producer)
                 same_venue = bool(incoming_venue and existing_venue
