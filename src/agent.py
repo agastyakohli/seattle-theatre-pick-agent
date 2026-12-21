@@ -1771,7 +1771,19 @@ def is_excluded_event(item):
     """Reject listings outside the page's editorial scope."""
     title = clean(item.get("title", "")).casefold()
     description = clean(item.get("description", "")).casefold()
-    combined = title + " " + description
+    # Directory cards sometimes include producer and venue labels inside the
+    # extracted description. Do not mistake words in an organization's name
+    # (for example, "Strawberry Theatre Workshop") for the event format.
+    # Remove exact metadata phrases before applying activity/format heuristics;
+    # keep the original description for cancellation checks and diagnostics.
+    classification_description = description
+    for metadata_value in (item.get("producer", ""), item.get("venue", ""), item.get("source", "")):
+        metadata_value = clean(metadata_value).casefold()
+        if len(metadata_value) >= 5:
+            classification_description = re.sub(
+                re.escape(metadata_value), " ", classification_description,
+                flags=re.IGNORECASE)
+    combined = title + " " + classification_description
 
     # Cancellation/postponement status overrides every other eligibility
     # signal. Calendar pages may retain a dated listing after the event is off.
@@ -1880,8 +1892,8 @@ def is_excluded_event(item):
     # Outdoor light displays are commonly listed under short branded names
     # ("Clam Lights", for example). Require both a lights title and a
     # non-theatre outdoor-attraction venue to avoid matching a play title alone.
-    if (re.search(r"\\blights?\\b", title, re.IGNORECASE)
-            and re.search(r"\\b(?:park|beach|waterfront|garden|zoo|arboretum)\\b", venue_context)):
+    if (re.search(r"\blights?\b", title, re.IGNORECASE)
+            and re.search(r"\b(?:park|beach|waterfront|garden|zoo|arboretum)\b", venue_context)):
         return True
 
     # Explicit source taxonomy can identify non-performing activities even
