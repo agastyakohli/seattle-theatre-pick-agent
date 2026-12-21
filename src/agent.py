@@ -1876,6 +1876,14 @@ def is_excluded_event(item):
     if any(re.search(pattern, combined, re.IGNORECASE) for pattern in non_theatre_format_patterns):
         return True
 
+    venue_context = clean(item.get("venue", "")).casefold()
+    # Outdoor light displays are commonly listed under short branded names
+    # ("Clam Lights", for example). Require both a lights title and a
+    # non-theatre outdoor-attraction venue to avoid matching a play title alone.
+    if (re.search(r"\\blights?\\b", title, re.IGNORECASE)
+            and re.search(r"\\b(?:park|beach|waterfront|garden|zoo|arboretum)\\b", venue_context)):
+        return True
+
     # Explicit source taxonomy can identify non-performing activities even
     # when a listing title is vague. Avoid broad "arts and entertainment" tags.
     taxonomy = " ".join((
