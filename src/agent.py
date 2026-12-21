@@ -1860,6 +1860,32 @@ def is_excluded_event(item):
     if any(re.search(pattern, combined, re.IGNORECASE) for pattern in nonproduction_gathering_patterns):
         return True
 
+    # Seasonal attractions and civic/community event formats are not staged
+    # theatre productions. Keep this contextual so theatre festivals and
+    # immersive plays are not excluded merely for mentioning a holiday or venue.
+    non_theatre_format_patterns = [
+        r"\b(?:holiday|christmas|winter|summer)\s+(?:light displays?|lights? tours?|light trails?)\b",
+        r"\b(?:drive[- ]through|walk[- ]through)\s+(?:light displays?|holiday lights?|christmas lights?)\b",
+        r"\b(?:tree lighting|tree[- ]lighting ceremony|menorah lighting|lighting ceremony)\b",
+        r"\b(?:parades?|fireworks displays?|fireworks shows?|fireworks celebrations?)\b",
+        r"\b(?:farmers? markets?|craft fairs?|street fairs?|food festivals?|beer festivals?|wine festivals?)\b",
+        r"\b(?:guided|walking|boat|bus|historical|ghost) tours?\b",
+        r"\b(?:haunted houses?|corn mazes?|pumpkin patches?|ice skating|carousel rides?)\b",
+        r"\b(?:fun runs?|road races?|marathons?|sporting events?|athletic competitions?)\b",
+    ]
+    if any(re.search(pattern, combined, re.IGNORECASE) for pattern in non_theatre_format_patterns):
+        return True
+
+    # Explicit source taxonomy can identify non-performing activities even
+    # when a listing title is vague. Avoid broad "arts and entertainment" tags.
+    taxonomy = " ".join((
+        clean(item.get("categories", "")),
+        clean(item.get("genres", "")),
+        clean(item.get("event_type", "")),
+    )).casefold()
+    if re.search(r"\b(?:fair|market|tourism|recreation|sports?|outdoors?|holiday attraction)\b", taxonomy):
+        return True
+
     # Generic archive/index pages are not individual productions, even if
     # their publisher attaches a date to the page. Do not reject productions
     # merely because their title contains words such as "archive" in a story title.
@@ -2369,7 +2395,8 @@ def main():
             print("SKIPPED CLOSED PRODUCTION:", p.get("title"), "- run ended", p["run_end_date"])
             continue
         if is_excluded_event(p):
-            print("SKIPPED NON-PRODUCTION EVENT:", p.get("title", "(untitled)"))
+            print("SKIPPED NON-PRODUCTION EVENT:", p.get("title", "(untitled)"),
+                  "| format/category/description indicates this is not a staged theatre production")
             continue
         music_reason = music_event_exclusion_reason(p)
         if music_reason:
@@ -2390,6 +2417,16 @@ def main():
         print("No validated future production found. No post will be published.")
     else:
         pick = candidates[0]
+        # Last-chance publication guard: selection and publishing must share
+        # the same theatre-scope rules, even if a future code path adds a
+        # candidate without passing through the normal inventory filter.
+        if is_excluded_event(pick):
+            print("FINAL PUBLICATION GUARD: rejected non-theatre event:", pick.get("title", "(untitled)"))
+            print("No post will be published.")
+            pick = None
+        if pick is None:
+            productions_path.write_text(json.dumps(productions, indent=2, ensure_ascii=False) + "\n")
+            return
         # Report and use the exact occurrence URL associated with today's listed date.
         todays_occurrences = [
             occurrence for occurrence in (pick.get("performance_occurrences") or [])
