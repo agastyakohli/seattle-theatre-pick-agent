@@ -240,5 +240,13 @@
     "venue": "Isaac Studio Theatre",
     "published_at": "2026-12-21T11:22:00.009526-08:00",
     "url": "https://ci.ovationtix.com/37019/production/1291936"
+  },
+  {
+    "production_id": "c44eb5b592eb61a1",
+    "title": "The Dina Martina Christmas Show",
+    "producer": "Union Arts Center",
+    "venue": "Union Arts Center",
+    "published_at": "2026-12-22T09:41:26.332654-08:00",
+    "url": "https://www.unionartscenter.org/the-dina-martina-christmas-show-2026/"
   }
 ]
