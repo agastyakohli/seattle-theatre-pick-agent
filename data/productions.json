@@ -13710,7 +13710,7 @@
     "producer": "",
     "description": "Lily Verlaine directs this burlesque revue at Triple Door, where Tchaikovsky's music meets jazz-age style with original songs by Jasper McCann, a…",
     "url": "https://tickets.thetripledoor.net/eventperformances.asp?evt=606",
-    "event_url": "https://showout.ai/events/land-of-the-sweets-the-burlesque-nutcracker-mainstage-theatre-2026-12-22-353202",
+    "event_url": "https://showout.ai/events/land-of-the-sweets-the-burlesque-nutcracker-the-triple-door-2026-12-22-179640",
     "producer_url": "",
     "ticket_url": "https://tickets.thetripledoor.net/eventperformances.asp?evt=606",
     "producer_type": "aggregator",
@@ -47358,7 +47358,7 @@
     ],
     "venue": "Key City Public Theatre",
     "producer": "Key City Public Theatre",
-    "description": "What happens to Ebenezer Scrooge's mean, sour, pruney old business partner after the original story ends? Chained and shackled, Jacob Marley is condemned to a hellish eternity and must redeem Scrooge to free himself. A journey of laughter, terror, redemption and renewal follows.",
+    "description": "What happens to Ebenezer Scrooge’s mean, sour, pruney old business partner after the original story ends? Chained and shackled, Jacob Marley is condemned to a hellish eternity, including his own private tormentor: a malicious little hell-sprite who thoroughly enjoys his work. Desperate, Marley accep",
     "url": "https://keycitypublictheatre.org/events/jacob-marleys-christmas-carol",
     "event_url": "https://keycitypublictheatre.org/events/jacob-marleys-christmas-carol",
     "run_start_date": "2026-12-22",
@@ -47366,7 +47366,7 @@
     "source_priority": 2,
     "producer_type": "aggregator",
     "producer_url": "https://keycitypublictheatre.org/events/jacob-marleys-christmas-carol",
-    "ticket_url": "",
+    "ticket_url": "https://ci.ovationtix.com/35382/production/1283150",
     "verified_schedule_url": "https://keycitypublictheatre.org/events/jacob-marleys-christmas-carol",
     "performance_occurrences": [
       {
@@ -47414,7 +47414,7 @@
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
-    "featured": false
+    "featured": true
   },
   {
     "title": "HALLMARKED at Tacoma Little Theatre",
