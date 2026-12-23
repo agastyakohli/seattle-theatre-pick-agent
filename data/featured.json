@@ -256,5 +256,13 @@
     "venue": "Key City Public Theatre",
     "published_at": "2026-12-22T12:54:12.923097-08:00",
     "url": "https://keycitypublictheatre.org/events/jacob-marleys-christmas-carol"
+  },
+  {
+    "production_id": "ea5be1d510c4c278",
+    "title": "Hallmarked",
+    "producer": "Tacoma Little Theatre",
+    "venue": "Tacoma Little Theatre",
+    "published_at": "2026-12-23T12:43:16.791035-08:00",
+    "url": "https://tacomalittletheatre.com/shows/hallmarked/"
   }
 ]
