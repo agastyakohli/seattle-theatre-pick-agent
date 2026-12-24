@@ -264,5 +264,13 @@
     "venue": "Tacoma Little Theatre",
     "published_at": "2026-12-23T12:43:16.791035-08:00",
     "url": "https://tacomalittletheatre.com/shows/hallmarked/"
+  },
+  {
+    "production_id": "6052f61233238ec0",
+    "title": "The Wizard of Oz",
+    "producer": "The 5th Avenue Theatre",
+    "venue": "The 5th Avenue Theatre",
+    "published_at": "2026-12-24T12:41:38.978419-08:00",
+    "url": "https://www.5thavenue.org/shows/2026-27/the-wizard-of-oz/"
   }
 ]
