@@ -272,5 +272,13 @@
     "venue": "The 5th Avenue Theatre",
     "published_at": "2026-12-24T12:41:38.978419-08:00",
     "url": "https://www.5thavenue.org/shows/2026-27/the-wizard-of-oz/"
+  },
+  {
+    "production_id": "12d0653079a1d050",
+    "title": "Poe Unexpected: Edgar Allan Poe Improvised",
+    "producer": "",
+    "venue": "Unexpected Productions Improv",
+    "published_at": "2026-12-25T12:35:57.215916-08:00",
+    "url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-12-25/"
   }
 ]

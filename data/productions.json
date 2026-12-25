@@ -655,7 +655,7 @@
     "producer": "Union Arts Center",
     "description": "december 4 – december 24, 2025 the falls theatre at union arts center This winter, Dina Martina returns with her annual Christmas extravaganza! A beloved tradition for over 25 years",
     "url": "https://www.unionartscenter.org/the-dina-martina-christmas-show-2026/",
-    "event_url": "https://www.unionartscenter.org/the-dina-martina-christmas-show-2026/",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/The-Dina-Martina-Christmas-Show-4401920",
     "source_priority": 2,
     "producer_url": "https://www.unionartscenter.org/the-dina-martina-christmas-show-2026/",
     "ticket_url": "https://order.unionartscenter.org/overview/13278",
@@ -1037,7 +1037,7 @@
     "venue": "Unexpected Productions Improv",
     "producer": "",
     "description": "A hauntingly hilarious Edgar Allan Poe-inspired improv comedy show where gothic mystery, audience suggestions, and Seattle laughs collide. Step into the shadows and uncover the lost tales of Edgar Allan […] \\n",
-    "url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-12-04/",
+    "url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-12-25/",
     "event_url": "https://theatrepugetsound.org/event/poe-unexpected-edgar-allan-poe-improvised/2026-12-04/",
     "source_priority": 1,
     "producer_url": "",
@@ -1128,7 +1128,7 @@
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
     ],
-    "featured": false,
+    "featured": true,
     "producer_type": "aggregator"
   },
   {
@@ -9724,11 +9724,11 @@
     "producer": "Seattle Public Theater",
     "description": "A comedy about travelers stuck in an airport on Christmas Eve, dealing with delays, family chaos, and a missing cat. Seattle Public Theater presents this…",
     "url": "https://app.arts-people.com/?show=326698",
-    "event_url": "https://showout.ai/events/the-flight-before-xmas-seattle-public-theater-2026-12-24-25183",
+    "event_url": "https://www.seattlepublictheater.org/current-season",
     "producer_url": "https://www.seattlepublictheater.org/current-season",
     "ticket_url": "https://app.arts-people.com/?show=326698",
-    "producer_type": "aggregator",
-    "source_priority": 2,
+    "producer_type": "producer",
+    "source_priority": 1,
     "id": "635d6c9b9726d4d5",
     "performance_occurrences": [
       {
@@ -12434,7 +12434,7 @@
   {
     "title": "The Nightcap Before Christmas Pop-up Bars",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-24",
+    "end_date": "2026-12-25",
     "performance_dates": [
       "2026-12-15",
       "2026-12-16",
@@ -12445,13 +12445,14 @@
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ],
     "venue": "McMenamins Anderson School",
     "producer": "",
     "description": "McMenamins Anderson School hosts The Nightcap Before Christmas, a holiday pop-up bar with festive drinks like the Silk Top Hat and Old St. Fashioned,…",
-    "url": "https://showout.ai/events/the-nightcap-before-christmas-pop-up-bars-mcmenamins-anderson-school-2026-12-24-359104",
-    "event_url": "https://showout.ai/events/the-nightcap-before-christmas-pop-up-bars-mcmenamins-anderson-school-2026-12-24-359104",
+    "url": "https://showout.ai/events/the-nightcap-before-christmas-pop-up-bars-mcmenamins-anderson-school-2026-12-25-362542",
+    "event_url": "https://showout.ai/events/the-nightcap-before-christmas-pop-up-bars-mcmenamins-anderson-school-2026-12-25-362542",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -12497,6 +12498,10 @@
       {
         "date": "2026-12-24",
         "event_url": "https://showout.ai/events/the-nightcap-before-christmas-pop-up-bars-mcmenamins-anderson-school-2026-12-24-359104"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/the-nightcap-before-christmas-pop-up-bars-mcmenamins-anderson-school-2026-12-25-362542"
       }
     ],
     "sources": [
@@ -12563,7 +12568,7 @@
   {
     "title": "Winterfest Campus Lighting",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-24",
+    "end_date": "2026-12-25",
     "performance_dates": [
       "2026-12-15",
       "2026-12-16",
@@ -12574,13 +12579,14 @@
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ],
     "venue": "Seattle Center",
     "producer": "",
     "description": "Seattle Center's campus is decorated with twinkling lights in the trees and other light features. You can visit after dark to see the illuminated grounds.",
     "url": "https://seattlecenter.com/events/featured-events/winterfest",
-    "event_url": "https://showout.ai/events/winterfest-campus-lighting-seattle-center-2026-12-24-300778",
+    "event_url": "https://showout.ai/events/winterfest-campus-lighting-seattle-center-2026-12-25-300796",
     "producer_url": "",
     "ticket_url": "https://seattlecenter.com/events/featured-events/winterfest",
     "producer_type": "aggregator",
@@ -12626,6 +12632,10 @@
       {
         "date": "2026-12-24",
         "event_url": "https://showout.ai/events/winterfest-campus-lighting-seattle-center-2026-12-24-300778"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/winterfest-campus-lighting-seattle-center-2026-12-25-300796"
       }
     ],
     "sources": [
@@ -12859,7 +12869,7 @@
   {
     "title": "Fantasy Lights",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-24",
+    "end_date": "2026-12-25",
     "performance_dates": [
       "2026-12-15",
       "2026-12-16",
@@ -12870,13 +12880,14 @@
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ],
     "venue": "Spanaway Park",
     "producer": "",
     "description": "Fantasy Lights at Spanaway Park is a holiday drive-through display with nearly 300 elaborate displays and thousands of lights along a 2-mile route by…",
     "url": "https://www.co.pierce.wa.us/1253/Fantasy-Lights",
-    "event_url": "https://showout.ai/events/fantasy-lights-spanaway-park-2026-12-24-207036",
+    "event_url": "https://showout.ai/events/fantasy-lights-spanaway-park-2026-12-25-207037",
     "producer_url": "",
     "ticket_url": "https://www.co.pierce.wa.us/1253/Fantasy-Lights",
     "producer_type": "aggregator",
@@ -12922,6 +12933,10 @@
       {
         "date": "2026-12-24",
         "event_url": "https://showout.ai/events/fantasy-lights-spanaway-park-2026-12-24-207036"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/fantasy-lights-spanaway-park-2026-12-25-207037"
       }
     ],
     "sources": [
@@ -13223,7 +13238,7 @@
   {
     "title": "Holiday on the Docks",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-24",
+    "end_date": "2026-12-25",
     "performance_dates": [
       "2026-12-15",
       "2026-12-16",
@@ -13234,13 +13249,14 @@
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ],
     "venue": "Port of Edmonds",
     "producer": "",
     "description": "Boats decorated with holiday lights and decorations are on display at the Port of Edmonds Marina for visitors to enjoy.",
     "url": "https://www.edmondsholidays.com/holidaycalendar/holiday-on-the-docks",
-    "event_url": "https://showout.ai/events/holiday-on-the-docks-port-of-edmonds-2026-12-24-240152",
+    "event_url": "https://showout.ai/events/holiday-on-the-docks-port-of-edmonds-2026-12-25-240153",
     "producer_url": "",
     "ticket_url": "https://www.edmondsholidays.com/holidaycalendar/holiday-on-the-docks",
     "producer_type": "aggregator",
@@ -13286,6 +13302,10 @@
       {
         "date": "2026-12-24",
         "event_url": "https://showout.ai/events/holiday-on-the-docks-port-of-edmonds-2026-12-24-240152"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/holiday-on-the-docks-port-of-edmonds-2026-12-25-240153"
       }
     ],
     "sources": [
@@ -15045,17 +15065,18 @@
   {
     "title": "Pancakes with Penguins: Winter Waddle",
     "start_date": "2026-12-19",
-    "end_date": "2027-01-02",
+    "end_date": "2027-01-03",
     "performance_dates": [
       "2026-12-19",
       "2026-12-20",
-      "2027-01-02"
+      "2027-01-02",
+      "2027-01-03"
     ],
     "venue": "Woodland Park Zoo",
     "producer": "",
     "description": "At Woodland Park Zoo, guests enter early for pancakes, fruit, and coffee at Skyline Pavilion, then visit the Humboldt Penguin habitat for a keeper talk…",
     "url": "https://zoo.org/event/pancakes-with-penguins-winter-waddle/",
-    "event_url": "https://showout.ai/events/pancakes-with-penguins-woodland-park-zoo-2027-01-02-321939",
+    "event_url": "https://showout.ai/events/pancakes-with-penguins-woodland-park-zoo-2027-01-03-321962",
     "producer_url": "",
     "ticket_url": "https://zoo.org/event/pancakes-with-penguins-winter-waddle/",
     "producer_type": "aggregator",
@@ -15073,6 +15094,10 @@
       {
         "date": "2027-01-02",
         "event_url": "https://showout.ai/events/pancakes-with-penguins-woodland-park-zoo-2027-01-02-321939"
+      },
+      {
+        "date": "2027-01-03",
+        "event_url": "https://showout.ai/events/pancakes-with-penguins-woodland-park-zoo-2027-01-03-321962"
       }
     ],
     "sources": [
@@ -24754,15 +24779,16 @@
   {
     "title": "Sri Mahalakshmi Abhishekam",
     "start_date": "2026-12-18",
-    "end_date": "2026-12-18",
+    "end_date": "2026-12-25",
     "performance_dates": [
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-25"
     ],
     "venue": "Hindu Temple & Cultural Center",
     "producer": "",
     "description": "Sri Mahalakshmi Abhishekam — Community & Social, Hindu Temple & Cultural Center, Friday, December 18, 2026.",
-    "url": "https://showout.ai/events/sri-mahalakshmi-abhishekam-hindu-temple-and-cultural-center-2026-12-18-338197",
-    "event_url": "https://showout.ai/events/sri-mahalakshmi-abhishekam-hindu-temple-and-cultural-center-2026-12-18-338197",
+    "url": "https://showout.ai/events/sri-mahalakshmi-abhishekam-hindu-temple-and-cultural-center-2026-12-25-358740",
+    "event_url": "https://showout.ai/events/sri-mahalakshmi-abhishekam-hindu-temple-and-cultural-center-2026-12-25-358740",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -24772,6 +24798,10 @@
       {
         "date": "2026-12-18",
         "event_url": "https://showout.ai/events/sri-mahalakshmi-abhishekam-hindu-temple-and-cultural-center-2026-12-18-338197"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/sri-mahalakshmi-abhishekam-hindu-temple-and-cultural-center-2026-12-25-358740"
       }
     ],
     "sources": [
@@ -25656,17 +25686,18 @@
   {
     "title": "Christmas Candlelight Yoga Experience",
     "start_date": "2026-12-18",
-    "end_date": "2026-12-18",
+    "end_date": "2026-12-25",
     "performance_dates": [
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-25"
     ],
     "venue": "Whim W'Him Contemporary Dance Center",
     "producer": "",
     "description": "A candlelit yoga session with gentle movement and meditation at Whim W'Him Contemporary Dance Center, open to all levels for a cozy holiday atmosphere.",
-    "url": "https://www.eventbrite.com/e/christmas-candlelight-yoga-experience-tickets-2004468981683",
-    "event_url": "https://showout.ai/events/christmas-candlelight-yoga-experience-whim-whim-contemporary-dance-center-2026-12-18-324434",
+    "url": "https://www.eventbrite.com/e/christmas-candlelight-yoga-experience-tickets-2004468982686",
+    "event_url": "https://showout.ai/events/christmas-candlelight-yoga-experience-whim-whim-contemporary-dance-center-2026-12-25-347028",
     "producer_url": "",
-    "ticket_url": "https://www.eventbrite.com/e/christmas-candlelight-yoga-experience-tickets-2004468981683",
+    "ticket_url": "https://www.eventbrite.com/e/christmas-candlelight-yoga-experience-tickets-2004468982686",
     "producer_type": "aggregator",
     "source_priority": 2,
     "id": "0ade75b9278cf70d",
@@ -25674,6 +25705,10 @@
       {
         "date": "2026-12-18",
         "event_url": "https://showout.ai/events/christmas-candlelight-yoga-experience-whim-whim-contemporary-dance-center-2026-12-18-324434"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/christmas-candlelight-yoga-experience-whim-whim-contemporary-dance-center-2026-12-25-347028"
       }
     ],
     "sources": [
@@ -26985,15 +27020,16 @@
   {
     "title": "Barbie World Y2K Drag Show",
     "start_date": "2026-12-18",
-    "end_date": "2026-12-18",
+    "end_date": "2026-12-25",
     "performance_dates": [
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-25"
     ],
     "venue": "Julia's on Broadway - Le Faux Seattle",
     "producer": "",
     "description": "Barbie World Y2K Drag Show — Nightlife, Julia's on Broadway - Le Faux Seattle, Friday, December 18, 2026.",
     "url": "https://www.eventbrite.com/e/barbie-world-y2k-seattle-drag-show-tickets-2002713911220",
-    "event_url": "https://showout.ai/events/barbie-world-y2k-drag-show-julias-on-broadway-le-faux-seattle-2026-12-18-318366",
+    "event_url": "https://showout.ai/events/barbie-world-y2k-drag-show-julias-on-broadway-le-faux-seattle-2026-12-25-318367",
     "producer_url": "",
     "ticket_url": "https://www.eventbrite.com/e/barbie-world-y2k-seattle-drag-show-tickets-2002713911220",
     "producer_type": "aggregator",
@@ -27007,6 +27043,10 @@
       {
         "date": "2026-12-18",
         "event_url": "https://showout.ai/events/barbie-world-y2k-drag-show-julias-on-broadway-le-faux-seattle-2026-12-18-318366"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/barbie-world-y2k-drag-show-julias-on-broadway-le-faux-seattle-2026-12-25-318367"
       }
     ],
     "sources": [
@@ -28727,17 +28767,18 @@
   {
     "title": "Illusions The Drag Queen Show: Drag Queen Dinner Show",
     "start_date": "2026-12-18",
-    "end_date": "2026-12-18",
+    "end_date": "2026-12-25",
     "performance_dates": [
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-25"
     ],
     "venue": "Illusions The Drag Queen Show Seattle",
     "producer": "",
     "description": "Illusions the Drag Queen Show Seattle combines burlesque and comedy with celebrity impersonators and drag queen hosts, performing tributes to classic and…",
-    "url": "https://www.eventbrite.com/e/illusions-the-drag-queen-show-seattle-drag-queen-dinner-show-seattle-wa-tickets-1252237087839",
-    "event_url": "https://showout.ai/events/illusions-the-drag-queen-show-drag-queen-dinner-show-illusions-the-drag-queen-show-seattle-2026-12-18-311349",
+    "url": "https://www.eventbrite.com/e/illusions-the-drag-queen-show-seattle-drag-queen-dinner-show-seattle-wa-tickets-1252237107899",
+    "event_url": "https://showout.ai/events/illusions-the-drag-queen-show-drag-queen-dinner-show-illusions-the-drag-queen-show-seattle-2026-12-25-336705",
     "producer_url": "",
-    "ticket_url": "https://www.eventbrite.com/e/illusions-the-drag-queen-show-seattle-drag-queen-dinner-show-seattle-wa-tickets-1252237087839",
+    "ticket_url": "https://www.eventbrite.com/e/illusions-the-drag-queen-show-seattle-drag-queen-dinner-show-seattle-wa-tickets-1252237107899",
     "producer_type": "aggregator",
     "source_priority": 2,
     "id": "cecece60017e7d49",
@@ -28745,6 +28786,10 @@
       {
         "date": "2026-12-18",
         "event_url": "https://showout.ai/events/illusions-the-drag-queen-show-drag-queen-dinner-show-illusions-the-drag-queen-show-seattle-2026-12-18-311349"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/illusions-the-drag-queen-show-drag-queen-dinner-show-illusions-the-drag-queen-show-seattle-2026-12-25-336705"
       }
     ],
     "sources": [
@@ -30699,17 +30744,18 @@
   {
     "title": "Savage Men Male Revue",
     "start_date": "2026-12-18",
-    "end_date": "2026-12-18",
+    "end_date": "2026-12-25",
     "performance_dates": [
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-25"
     ],
     "venue": "Savage Men Male Strip Club",
     "producer": "",
     "description": "Savage Men Male Revue — Nightlife, Savage Men Male Strip Club, Friday, December 18, 2026.",
-    "url": "https://www.eventbrite.com/e/savage-men-male-revue-seattle-wa-tickets-1251830271039",
-    "event_url": "https://showout.ai/events/savage-men-male-revue-savage-men-male-strip-club-2026-12-18-311347",
+    "url": "https://www.eventbrite.com/e/savage-men-male-revue-seattle-wa-tickets-1251830301129",
+    "event_url": "https://showout.ai/events/savage-men-male-revue-savage-men-male-strip-club-2026-12-25-336743",
     "producer_url": "",
-    "ticket_url": "https://www.eventbrite.com/e/savage-men-male-revue-seattle-wa-tickets-1251830271039",
+    "ticket_url": "https://www.eventbrite.com/e/savage-men-male-revue-seattle-wa-tickets-1251830301129",
     "producer_type": "aggregator",
     "source_priority": 2,
     "id": "71fcf2edac317149",
@@ -30717,6 +30763,10 @@
       {
         "date": "2026-12-18",
         "event_url": "https://showout.ai/events/savage-men-male-revue-savage-men-male-strip-club-2026-12-18-311347"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/savage-men-male-revue-savage-men-male-strip-club-2026-12-25-336743"
       }
     ],
     "sources": [
@@ -31007,15 +31057,16 @@
   {
     "title": "Salsa and Bachata Dance Party and Classes",
     "start_date": "2026-12-18",
-    "end_date": "2026-12-18",
+    "end_date": "2026-12-25",
     "performance_dates": [
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-25"
     ],
     "venue": "LaVida Dance Studio",
     "producer": "",
     "description": "Bachata classes for absolute, advanced beginner, and intermediate levels are followed by salsa classes at the same levels, then a social dance party with…",
-    "url": "https://showout.ai/events/salsa-and-bachata-dance-party-and-classes-lavida-dance-studio-2026-12-18-189267",
-    "event_url": "https://showout.ai/events/salsa-and-bachata-dance-party-and-classes-lavida-dance-studio-2026-12-18-189267",
+    "url": "https://showout.ai/events/salsa-and-bachata-dance-party-and-classes-lavida-dance-studio-2026-12-25-207433",
+    "event_url": "https://showout.ai/events/salsa-and-bachata-dance-party-and-classes-lavida-dance-studio-2026-12-25-207433",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -31025,6 +31076,10 @@
       {
         "date": "2026-12-18",
         "event_url": "https://showout.ai/events/salsa-and-bachata-dance-party-and-classes-lavida-dance-studio-2026-12-18-189267"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/salsa-and-bachata-dance-party-and-classes-lavida-dance-studio-2026-12-25-207433"
       }
     ],
     "sources": [
@@ -31259,15 +31314,16 @@
   {
     "title": "Latin Night",
     "start_date": "2026-12-18",
-    "end_date": "2026-12-18",
+    "end_date": "2026-12-25",
     "performance_dates": [
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-25"
     ],
     "venue": "Seattle Harbor Restaurant",
     "producer": "",
     "description": "Latin music and dancing at Seattle Harbor Restaurant, with dance lessons followed by social dancing to practice what was taught.",
-    "url": "https://showout.ai/events/latin-night-seattle-harbor-restaurant-2026-12-18-191555",
-    "event_url": "https://showout.ai/events/latin-night-seattle-harbor-restaurant-2026-12-18-191555",
+    "url": "https://showout.ai/events/latin-night-seattle-harbor-restaurant-2026-12-25-211930",
+    "event_url": "https://showout.ai/events/latin-night-seattle-harbor-restaurant-2026-12-25-211930",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -31277,6 +31333,10 @@
       {
         "date": "2026-12-18",
         "event_url": "https://showout.ai/events/latin-night-seattle-harbor-restaurant-2026-12-18-191555"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/latin-night-seattle-harbor-restaurant-2026-12-25-211930"
       }
     ],
     "sources": [
@@ -36659,19 +36719,20 @@
   {
     "title": "2026 Clam Lights - Sponsored by Ivar's",
     "start_date": "2026-12-19",
-    "end_date": "2026-12-24",
+    "end_date": "2026-12-25",
     "performance_dates": [
       "2026-12-19",
       "2026-12-20",
       "2026-12-21",
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ],
     "venue": "Gene Coulon Memorial Beach Park",
     "producer": "Gene Coulon Memorial Beach Park",
     "description": "The holiday season kicks off with lights, music, Santa, and a tree lighting at Gene Coulon Memorial Beach Park. The park becomes a glowing winter…",
     "url": "https://www.rentonwa.gov/Government/Departments-and-Offices/Parks-and-Recreation/Parks-and-Recreation-Events/Events-Calendar/Clam-Lights",
-    "event_url": "https://showout.ai/events/clam-lights-gene-coulon-memorial-beach-park-2026-12-24-352754",
+    "event_url": "https://showout.ai/events/clam-lights-gene-coulon-memorial-beach-park-2026-12-25-352755",
     "producer_url": "https://www.rentonwa.gov/Activities-Events/Parks-and-Trails/Gene-Coulon-Memorial-Beach-Park",
     "ticket_url": "https://www.rentonwa.gov/Government/Departments-and-Offices/Parks-and-Recreation/Parks-and-Recreation-Events/Events-Calendar/Clam-Lights",
     "producer_type": "aggregator",
@@ -36701,6 +36762,10 @@
       {
         "date": "2026-12-24",
         "event_url": "https://showout.ai/events/clam-lights-gene-coulon-memorial-beach-park-2026-12-24-352754"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/clam-lights-gene-coulon-memorial-beach-park-2026-12-25-352755"
       }
     ],
     "sources": [
@@ -39357,17 +39422,18 @@
   {
     "title": "The Dressing Room’s Mistletoe Manor",
     "start_date": "2026-12-19",
-    "end_date": "2026-12-24",
+    "end_date": "2026-12-25",
     "performance_dates": [
       "2026-12-19",
       "2026-12-20",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ],
     "venue": "Can Can Seattle: A Culinary Cabaret",
     "producer": "",
     "description": "The Dressing Room’s Mistletoe Manor is a festive hideaway above Pike Place Market with vintage Christmas decor, twinkling lights, and velvet bows. Can…",
     "url": "https://www.pikeplacemarket.org/events-calendar/the-dressing-rooms-mistletoe-manor/",
-    "event_url": "https://showout.ai/events/the-dressing-rooms-mistletoe-manor-can-can-seattle-a-culinary-cabaret-2026-12-24-353188",
+    "event_url": "https://showout.ai/events/the-dressing-rooms-mistletoe-manor-can-can-seattle-a-culinary-cabaret-2026-12-25-356740",
     "producer_url": "",
     "ticket_url": "https://www.pikeplacemarket.org/events-calendar/the-dressing-rooms-mistletoe-manor/",
     "producer_type": "aggregator",
@@ -39385,6 +39451,10 @@
       {
         "date": "2026-12-24",
         "event_url": "https://showout.ai/events/the-dressing-rooms-mistletoe-manor-can-can-seattle-a-culinary-cabaret-2026-12-24-353188"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/the-dressing-rooms-mistletoe-manor-can-can-seattle-a-culinary-cabaret-2026-12-25-356740"
       }
     ],
     "sources": [
@@ -46004,18 +46074,19 @@
   {
     "title": "Dhanurmasa-Margazhi Utsavam",
     "start_date": "2026-12-21",
-    "end_date": "2026-12-24",
+    "end_date": "2026-12-25",
     "performance_dates": [
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ],
     "venue": "SVETA LV Temple",
     "producer": "",
     "description": "Dhanurmasa-Margazhi Utsavam — Festivals & Parades, SVETA LV Temple, Monday, December 21, 2026.",
-    "url": "https://showout.ai/events/dhanurmasa-margazhi-utsavam-sveta-lv-temple-2026-12-24-349300",
-    "event_url": "https://showout.ai/events/dhanurmasa-margazhi-utsavam-sveta-lv-temple-2026-12-24-349300",
+    "url": "https://showout.ai/events/dhanurmasa-margazhi-utsavam-sveta-lv-temple-2026-12-25-349301",
+    "event_url": "https://showout.ai/events/dhanurmasa-margazhi-utsavam-sveta-lv-temple-2026-12-25-349301",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -46037,6 +46108,10 @@
       {
         "date": "2026-12-24",
         "event_url": "https://showout.ai/events/dhanurmasa-margazhi-utsavam-sveta-lv-temple-2026-12-24-349300"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/dhanurmasa-margazhi-utsavam-sveta-lv-temple-2026-12-25-349301"
       }
     ],
     "sources": [
@@ -46382,16 +46457,17 @@
   {
     "title": "Razor clam dig: Twin Harbors",
     "start_date": "2026-12-21",
-    "end_date": "2026-12-24",
+    "end_date": "2026-12-25",
     "performance_dates": [
       "2026-12-21",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ],
     "venue": "Twin Harbors State Park",
     "producer": "",
     "description": "Low tide 4:13 PM (−0.6 ft). Confirmed by WDFW on Dec 16, after marine toxin tests.",
-    "url": "https://showout.ai/events/razor-clam-dig-twin-harbors-twin-harbors-state-park-2026-12-24-87823",
-    "event_url": "https://showout.ai/events/razor-clam-dig-twin-harbors-twin-harbors-state-park-2026-12-24-87823",
+    "url": "https://showout.ai/events/razor-clam-dig-twin-harbors-twin-harbors-state-park-2026-12-25-87824",
+    "event_url": "https://showout.ai/events/razor-clam-dig-twin-harbors-twin-harbors-state-park-2026-12-25-87824",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -46405,6 +46481,10 @@
       {
         "date": "2026-12-24",
         "event_url": "https://showout.ai/events/razor-clam-dig-twin-harbors-twin-harbors-state-park-2026-12-24-87823"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/razor-clam-dig-twin-harbors-twin-harbors-state-park-2026-12-25-87824"
       }
     ],
     "sources": [
@@ -48313,17 +48393,18 @@
   {
     "title": "The Toy Room Holiday Pop-Up",
     "start_date": "2026-12-22",
-    "end_date": "2026-12-24",
+    "end_date": "2026-12-25",
     "performance_dates": [
       "2026-12-22",
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ],
     "venue": "Fog Room",
     "producer": "",
     "description": "Fog Room Rooftop Lounge becomes a vintage toy shop-inspired holiday pop-up with nostalgic décor, festive cocktails, seasonal bites, and views of downtown…",
-    "url": "https://showout.ai/events/the-toy-room-holiday-pop-up-fog-room-2026-12-24-352815",
-    "event_url": "https://showout.ai/events/the-toy-room-holiday-pop-up-fog-room-2026-12-24-352815",
+    "url": "https://showout.ai/events/the-toy-room-holiday-pop-up-fog-room-2026-12-25-352816",
+    "event_url": "https://showout.ai/events/the-toy-room-holiday-pop-up-fog-room-2026-12-25-352816",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -48341,6 +48422,10 @@
       {
         "date": "2026-12-24",
         "event_url": "https://showout.ai/events/the-toy-room-holiday-pop-up-fog-room-2026-12-24-352815"
+      },
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/the-toy-room-holiday-pop-up-fog-room-2026-12-25-352816"
       }
     ],
     "sources": [
@@ -52410,6 +52495,678 @@
     "id": "1ff47f498806aea5",
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Sri Rama Parivar Abhishekam",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "Hindu Temple & Cultural Center",
+    "producer": "",
+    "description": "Sri Rama Parivar Abhishekam — Community & Social, Hindu Temple & Cultural Center, Friday, December 25, 2026.",
+    "url": "https://showout.ai/events/sri-rama-parivar-abhishekam-hindu-temple-and-cultural-center-2026-12-25-357186",
+    "event_url": "https://showout.ai/events/sri-rama-parivar-abhishekam-hindu-temple-and-cultural-center-2026-12-25-357186",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "7aaa3fc6dc9c1c4a",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/sri-rama-parivar-abhishekam-hindu-temple-and-cultural-center-2026-12-25-357186"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Holiday Favorites: Fiddler on the Roof Sing-along",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "SIFF Cinema Uptown",
+    "producer": "",
+    "description": "Sing along to Fiddler on the Roof at SIFF Cinema Uptown, with live klezmer music by Orkestyr Farfeleh and vegetarian noodle take-out from Leah’s Kosher…",
+    "url": "https://showout.ai/events/holiday-favorites-fiddler-on-the-roof-sing-along-siff-cinema-uptown-2026-12-25-129732",
+    "event_url": "https://showout.ai/events/holiday-favorites-fiddler-on-the-roof-sing-along-siff-cinema-uptown-2026-12-25-129732",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "a21ca1522f14ea64",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/holiday-favorites-fiddler-on-the-roof-sing-along-siff-cinema-uptown-2026-12-25-129732"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Seattle Downtown Art Walk",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "WeRise Wines",
+    "producer": "",
+    "description": "Seattle Downtown Art Walk — Visual Arts, WeRise Wines, Friday, December 25, 2026.",
+    "url": "https://showout.ai/events/seattle-downtown-art-walk-werise-wines-2026-12-25-82462",
+    "event_url": "https://showout.ai/events/seattle-downtown-art-walk-werise-wines-2026-12-25-82462",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "dcc7a36769e40de2",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/seattle-downtown-art-walk-werise-wines-2026-12-25-82462"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "A Furry Little Christmas Potluck",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "SouthEnd Public House - A Slightly Furry Taproom",
+    "producer": "",
+    "description": "The Slightly Furry taproom at SouthEnd Public House is open on Christmas for a potluck feast. Bring a dish ready to serve, as there is no oven available.",
+    "url": "https://showout.ai/events/a-furry-little-christmas-potluck-southend-public-house-a-slightly-furry-taproom-2026-12-25-360310",
+    "event_url": "https://showout.ai/events/a-furry-little-christmas-potluck-southend-public-house-a-slightly-furry-taproom-2026-12-25-360310",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "ff59c9a79af1684c",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/a-furry-little-christmas-potluck-southend-public-house-a-slightly-furry-taproom-2026-12-25-360310"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Seattle Seahawks vs. Los Angeles Rams",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "Lumen Field",
+    "producer": "",
+    "description": "The Seattle Seahawks face the Los Angeles Rams at Lumen Field during the 2026 NFL season. Join the 12s and experience one of the loudest atmospheres in…",
+    "url": "https://www.ticketmaster.com/event/0F006482E69A74E0?brand=seahawks&artistid=806020&landing=c&wt.mc_id=NFL_TEAM_SEA_BASE_HOME_2&utm_source=web-app&utm_medium=button&utm_campaign=4415546923_sr26&utm_content=sgt-lf-rams",
+    "event_url": "https://showout.ai/events/seattle-seahawks-vs-los-angeles-rams-2026-lumen-field-2026-12-25-14324",
+    "producer_url": "",
+    "ticket_url": "https://www.ticketmaster.com/event/0F006482E69A74E0?brand=seahawks&artistid=806020&landing=c&wt.mc_id=NFL_TEAM_SEA_BASE_HOME_2&utm_source=web-app&utm_medium=button&utm_campaign=4415546923_sr26&utm_content=sgt-lf-rams",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "7b28620be21e302e",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/seattle-seahawks-vs-los-angeles-rams-2026-lumen-field-2026-12-25-14324"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "FOOTBALL: LAR at Seattle",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "Quil Ceda Creek Casino — The Stage",
+    "producer": "",
+    "description": "FOOTBALL: LAR at Seattle — Pro / Spectator Sports, Quil Ceda Creek Casino — The Stage, Friday, December 25, 2026.",
+    "url": "https://showout.ai/events/football-lar-at-seattle-quil-ceda-creek-casino-2026-12-25-331576",
+    "event_url": "https://showout.ai/events/football-lar-at-seattle-quil-ceda-creek-casino-2026-12-25-331576",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "6046c9a11af2aaa8",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/football-lar-at-seattle-quil-ceda-creek-casino-2026-12-25-331576"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Die Hard (because the weather outside is frightful)",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "The Egyptian Theater",
+    "producer": "",
+    "description": "A New York City cop tries to save his wife and others taken hostage by terrorists during a Christmas party in a Los Angeles skyscraper, at The Egyptian…",
+    "url": "https://showout.ai/events/die-hard-because-the-weather-outside-is-frightful-the-egyptian-theater-2026-12-25-305021",
+    "event_url": "https://showout.ai/events/die-hard-because-the-weather-outside-is-frightful-the-egyptian-theater-2026-12-25-305021",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "c313fdfe63ca1adc",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/die-hard-because-the-weather-outside-is-frightful-the-egyptian-theater-2026-12-25-305021"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Improv Holiday Happy Hour",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "Unexpected Productions Improv Comedy at Pike Place Market",
+    "producer": "",
+    "description": "Unexpected Productions at Pike Place Market hosts an improv show on Christmas, with comedy inspired by audience suggestions.",
+    "url": "https://www.eventbrite.com/e/1988289840436?aff=oddtdtcreator",
+    "event_url": "https://showout.ai/events/improv-holiday-happy-hour-12-26-unexpected-productions-improv-comedy-at-pike-place-market-2026-12-25-84356",
+    "producer_url": "",
+    "ticket_url": "https://www.eventbrite.com/e/1988289840436?aff=oddtdtcreator",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "7a9c796a5f1748ee",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/improv-holiday-happy-hour-12-26-unexpected-productions-improv-comedy-at-pike-place-market-2026-12-25-84356"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Will Friend",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "Tulalip Resort — Destinations Whiskey Lounge",
+    "producer": "",
+    "description": "Will Friend, a singer and keyboardist from Kirkland, performs at Tulalip Resort. His music blends rock, pop, soul, folk, and country.",
+    "url": "https://showout.ai/events/will-friend-tulalip-resort-2026-12-25-350850",
+    "event_url": "https://showout.ai/events/will-friend-tulalip-resort-2026-12-25-350850",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "b6b39799036b33a7",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/will-friend-tulalip-resort-2026-12-25-350850"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Washed in Black: Tribute to Pearl Jam",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "Canoes Cabaret at Tulalip Resort Casino",
+    "producer": "",
+    "description": "Washed in Black, a group of Pacific Northwest musicians, performs Pearl Jam's music at Canoes Cabaret at Tulalip Resort Casino.",
+    "url": "https://showout.ai/events/washed-in-black-tribute-to-pearl-jam-canoes-cabaret-at-tulalip-resort-casino-2026-12-25-350851",
+    "event_url": "https://showout.ai/events/washed-in-black-tribute-to-pearl-jam-canoes-cabaret-at-tulalip-resort-casino-2026-12-25-350851",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "6640c680420441c8",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/washed-in-black-tribute-to-pearl-jam-canoes-cabaret-at-tulalip-resort-casino-2026-12-25-350851"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Country Dave Harmonson",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "Conor Byrne Pub (Cooperative)",
+    "producer": "",
+    "description": "Country Dave Harmonson — Concert, Conor Byrne Pub (Cooperative), Friday, December 25, 2026.",
+    "url": "https://app.opendate.io/e/christmas-misfits-with-country-dave-family-friends-december-25-2026-812273?utm_source=jambase",
+    "event_url": "https://showout.ai/events/country-dave-harmonson-conor-byrne-pub-cooperative-2026-12-25-334695",
+    "producer_url": "",
+    "ticket_url": "https://app.opendate.io/e/christmas-misfits-with-country-dave-family-friends-december-25-2026-812273?utm_source=jambase",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "1e51ba2f155ac97d",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/country-dave-harmonson-conor-byrne-pub-cooperative-2026-12-25-334695"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Latin Fire Fridays",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "Azteca Mexican Restaurant",
+    "producer": "",
+    "description": "Weekly salsa and bachata social at Azteca Mexican Restaurant with DJ Juanchata and DJ Maracas, plus cumbia, merengue, and social dancing.",
+    "url": "https://showout.ai/events/latin-fire-fridays-azteca-mexican-restaurant-2026-12-25-350495",
+    "event_url": "https://showout.ai/events/latin-fire-fridays-azteca-mexican-restaurant-2026-12-25-350495",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "17ffc83343e49cfd",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/latin-fire-fridays-azteca-mexican-restaurant-2026-12-25-350495"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "La Sonora Dinamita",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "El Parral",
+    "producer": "",
+    "description": "La Sonora Dinamita performs at El Parral. La Sonora Dinamita is a Mexican musical group that plays cumbia.",
+    "url": "https://prf.hn/click/camref:1100l5NQCT/pubref:/tsource:Display/ar:%3A1ZMdars7YCA2ECuBbh4rWE/eventid:1ZMdars7YCA2ECuBbh4rWE/destination:https%3A%2F%2Fticketon.com%2Fevents%2Fsonora-dinamita--los-gallitos-del-viejon-kent-wa-2026-12-25-uni4zwttwvxh%3FafflCode%3Dspotify",
+    "event_url": "https://showout.ai/events/la-sonora-dinamita-el-parral-2026-12-25-351304",
+    "producer_url": "",
+    "ticket_url": "https://prf.hn/click/camref:1100l5NQCT/pubref:/tsource:Display/ar:%3A1ZMdars7YCA2ECuBbh4rWE/eventid:1ZMdars7YCA2ECuBbh4rWE/destination:https%3A%2F%2Fticketon.com%2Fevents%2Fsonora-dinamita--los-gallitos-del-viejon-kent-wa-2026-12-25-uni4zwttwvxh%3FafflCode%3Dspotify",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "d40cf61d92d93736",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/la-sonora-dinamita-el-parral-2026-12-25-351304"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Nhatty MAN",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "Cafe Ibex",
+    "producer": "",
+    "description": "Nhatty MAN — Concert, Cafe Ibex, Friday, December 25, 2026.",
+    "url": "https://www.eventbrite.com/e/nhatty-man-tickets-2005309638109?aff=ebdssbdestsearch",
+    "event_url": "https://showout.ai/events/nhatty-man-cafe-ibex-2026-12-25-254903",
+    "producer_url": "",
+    "ticket_url": "https://www.eventbrite.com/e/nhatty-man-tickets-2005309638109?aff=ebdssbdestsearch",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "d35acfe5b07adf7e",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/nhatty-man-cafe-ibex-2026-12-25-254903"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Miracle on 1st Ave - A Christmas Day Gathering and Dance Party",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "Monkey Loft",
+    "producer": "",
+    "description": "Spectral Storm and Anthony Henderson host a Christmas Day gathering and dance party at Monkey Loft, with beats provided for attendees.",
+    "url": "https://showout.ai/events/miracle-on-1st-ave-a-christmas-day-gathering-and-dance-party-monkey-loft-2026-12-25-263160",
+    "event_url": "https://showout.ai/events/miracle-on-1st-ave-a-christmas-day-gathering-and-dance-party-monkey-loft-2026-12-25-263160",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "58b3de2f9af06d02",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/miracle-on-1st-ave-a-christmas-day-gathering-and-dance-party-monkey-loft-2026-12-25-263160"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Ronny’s Christmas Night with Jeff Johnson & Brad Gibson",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "Sea Monster Lounge",
+    "producer": "",
+    "description": "Ronny hosts a Christmas night at Sea Monster Lounge with Jeff Johnson and Brad Gibson, featuring holiday songs and drinks.",
+    "url": "https://showout.ai/events/ronnys-christmas-show-with-jeff-johnson-and-brad-gibson-sea-monster-lounge-2026-12-25-270039",
+    "event_url": "https://showout.ai/events/ronnys-christmas-show-with-jeff-johnson-and-brad-gibson-sea-monster-lounge-2026-12-25-270039",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "cbcd7fc0f6cc2efd",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/ronnys-christmas-show-with-jeff-johnson-and-brad-gibson-sea-monster-lounge-2026-12-25-270039"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "K-pop Night!",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "Time Warp",
+    "producer": "",
+    "description": "K-pop Night! — DJ Night, Time Warp, Friday, December 25, 2026.",
+    "url": "https://showout.ai/events/k-pop-night-time-warp-2026-12-25-277267",
+    "event_url": "https://showout.ai/events/k-pop-night-time-warp-2026-12-25-277267",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "b3fbb7500e6e3b12",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/k-pop-night-time-warp-2026-12-25-277267"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Retrograde DJ Night",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "Time Warp",
+    "producer": "",
+    "description": "Retrograde DJ Night — DJ Night, Time Warp, Friday, December 25, 2026.",
+    "url": "https://showout.ai/events/retrograde-dj-night-time-warp-2026-12-25-277268",
+    "event_url": "https://showout.ai/events/retrograde-dj-night-time-warp-2026-12-25-277268",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "28e42aa20973f493",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/retrograde-dj-night-time-warp-2026-12-25-277268"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "SALSA CUMBIANDO - Ultima Posada",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "Club Sur",
+    "producer": "",
+    "description": "SALSA CUMBIANDO - Ultima Posada — Dance, Club Sur, Friday, December 25, 2026.",
+    "url": "https://www.eventbrite.com/e/salsa-cumbiando-ultima-posada-tickets-2006227454322",
+    "event_url": "https://showout.ai/events/salsa-cumbiando-ultima-posada-club-sur-2026-12-25-310329",
+    "producer_url": "",
+    "ticket_url": "https://www.eventbrite.com/e/salsa-cumbiando-ultima-posada-tickets-2006227454322",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "19c46aec806e5659",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/salsa-cumbiando-ultima-posada-club-sur-2026-12-25-310329"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Off The Clock DJ Night",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "Time Warp",
+    "producer": "",
+    "description": "Off The Clock DJ Night — DJ Night, Time Warp, Friday, December 25, 2026.",
+    "url": "https://showout.ai/events/off-the-clock-dj-night-time-warp-2026-12-25-277266",
+    "event_url": "https://showout.ai/events/off-the-clock-dj-night-time-warp-2026-12-25-277266",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "b343007e067eb39a",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/off-the-clock-dj-night-time-warp-2026-12-25-277266"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "DJ Tamms",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "Quil Ceda Creek Casino — The Stage",
+    "producer": "",
+    "description": "DJ Tamms spins top 40 hits, old school tracks from the 70s to the 2000s, pop, dance, and electronic dance music at the Draft Bar in Quil Ceda Creek Casino.",
+    "url": "https://showout.ai/events/dj-tamm-quil-ceda-creek-casino-2026-12-25-339075",
+    "event_url": "https://showout.ai/events/dj-tamm-quil-ceda-creek-casino-2026-12-25-339075",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "117bc6df18315117",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/dj-tamm-quil-ceda-creek-casino-2026-12-25-339075"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "DJ Big Rez",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "Canoes Cabaret at Tulalip Resort Casino",
+    "producer": "",
+    "description": "DJ Big Rez, from the Lummi Nation, performs at Canoes Cabaret at Tulalip Resort Casino. His sets blend his cultural heritage with the Northwest music…",
+    "url": "https://showout.ai/events/dj-big-rez-canoes-cabaret-at-tulalip-resort-casino-2026-12-25-359211",
+    "event_url": "https://showout.ai/events/dj-big-rez-canoes-cabaret-at-tulalip-resort-casino-2026-12-25-359211",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "0d8d26b3b10c8adb",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/dj-big-rez-canoes-cabaret-at-tulalip-resort-casino-2026-12-25-359211"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "North Pole",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "Massive",
+    "producer": "",
+    "description": "North Pole — Nightlife, Massive, Friday, December 25, 2026.",
+    "url": "https://tixr.com/e/219253",
+    "event_url": "https://showout.ai/events/north-pole-massive-2026-12-25-339547",
+    "producer_url": "",
+    "ticket_url": "https://tixr.com/e/219253",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "668e949890124e71",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/north-pole-massive-2026-12-25-339547"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "LATIN NIGHT ON CHRISTMAS",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "performance_dates": [
+      "2026-12-25"
+    ],
+    "venue": "Sarajevo Nightclub",
+    "producer": "",
+    "description": "LATIN NIGHT ON CHRISTMAS — Nightlife, Sarajevo Nightclub, Friday, December 25, 2026.",
+    "url": "https://www.eventbrite.com/e/latin-night-on-christmas-at-sarajevo-nightclub-tickets-2007891272848",
+    "event_url": "https://showout.ai/events/sarajevo-friday-latin-night-sarajevo-nightclub-2026-12-25-350457",
+    "producer_url": "",
+    "ticket_url": "https://www.eventbrite.com/e/latin-night-on-christmas-at-sarajevo-nightclub-tickets-2007891272848",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "3974b496ed16615e",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-25",
+        "event_url": "https://showout.ai/events/sarajevo-friday-latin-night-sarajevo-nightclub-2026-12-25-350457"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
     ],
     "featured": false
   }
