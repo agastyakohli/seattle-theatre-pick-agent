@@ -7828,7 +7828,7 @@
       "2027-06-06"
     ],
     "run_start_date": "2027-03-23",
-    "run_end_date": "2027-06-06",
+    "run_end_date": "2026-03-08",
     "venue": "",
     "producer": "Village Theatre",
     "description": "",
@@ -48004,7 +48004,7 @@
       "BroadwayWorld Seattle Regional Shows",
       "Showout Seattle Daily"
     ],
-    "featured": false
+    "featured": true
   },
   {
     "title": "A Tsunami Named Democracy: A Stage Left Blue Wave Celebration",
@@ -51624,7 +51624,9 @@
     "sources": [
       "Showout Seattle Daily"
     ],
-    "featured": false
+    "featured": false,
+    "run_end_date": "2028-01-03",
+    "run_end_source": "NWTheatre 2026 Shows directory"
   },
   {
     "title": "Jingle Bell Run Tacoma",
@@ -56853,6 +56855,34 @@
     "id": "ef920c5416462393",
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Issaquah Reindeer Festival",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-26",
+    "performance_dates": [
+      "2026-12-26"
+    ],
+    "venue": "Cougar Mountain Zoo",
+    "producer": "",
+    "description": "Visit Santa, Rudolph, and other reindeer at Cougar Mountain Zoo for a holiday experience.",
+    "url": "https://pos.cougarmountainzoo.org/cougarmountainzoo/checkout/donations/addtocart/add/662",
+    "event_url": "https://showout.ai/events/issaquah-reindeer-festival-cougar-mountain-zoo-2026-11-27-300473",
+    "producer_url": "",
+    "ticket_url": "https://pos.cougarmountainzoo.org/cougarmountainzoo/checkout/donations/addtocart/add/662",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "aae92529eec929f0",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-26",
+        "event_url": "https://showout.ai/events/issaquah-reindeer-festival-cougar-mountain-zoo-2026-11-27-300473"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
     ],
     "featured": false
   }
