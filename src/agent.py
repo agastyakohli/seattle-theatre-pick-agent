@@ -2481,71 +2481,67 @@ def main():
       p["title"].casefold(), p.get("venue","").casefold()))
     if not candidates:
         print("No validated future production found. No post will be published.")
-    else:
+    if candidates:
         for pick in candidates:
-        pick = candidates[0]
-        # Last-chance publication guard: selection and publishing must share
-        # the same theatre-scope rules, even if a future code path adds a
-        # candidate without passing through the normal inventory filter.
-        if is_excluded_event(pick):
-            print("FINAL PUBLICATION GUARD: rejected non-theatre event:", pick.get("title", "(untitled)"))
-            print("No post will be published.")
-            pick = None
-        if pick is None:
-            continue
-        # Report and use the exact occurrence URL associated with today's listed date.
-        todays_occurrences = [
-            occurrence for occurrence in (pick.get("performance_occurrences") or [])
-            if occurrence.get("date") == today and occurrence.get("event_url")
-        ]
-        # Prefer the producing company's own domain for the matching date;
-        # use a ticketing/calendar URL only when no producer event page exists.
-        preferred_hosts = {
-            urlparse(source.get("url", "")).netloc.casefold().removeprefix("www.")
-            for source in CFG.get("sources", [])
-            if source.get("producer") and clean(source.get("producer")).casefold() == clean(pick.get("producer")).casefold()
-        }
-        calendar_hosts = {
-            urlparse(source.get("url", "")).netloc.casefold().removeprefix("www.")
-            for source in CFG.get("sources", [])
-        }
-        def occurrence_rank(occurrence):
-            host = urlparse(occurrence.get("event_url", "")).netloc.casefold().removeprefix("www.")
-            is_calendar = host in calendar_hosts
-            is_ticket = is_ticketing_host(host)
-            is_known_producer = host in preferred_hosts
-            # Prefer a producer's dated event page over a ticketing URL or aggregator listing.
-            return (0 if is_known_producer or (not is_calendar and not is_ticket) else 1,
-                    1 if is_ticket else 0, occurrence.get("event_url", ""))
-        ranked_occurrences = sorted(todays_occurrences, key=occurrence_rank)
-        event_url = (ranked_occurrences[0].get("event_url") if ranked_occurrences
-                     else pick.get("event_url") or pick.get("url"))
-        print("CONFIRMED PERFORMANCE DATE:", today)
-        print("MATCHING EVENT LISTING:", event_url)
-        resolved = []
-        for occurrence in ranked_occurrences or [{"event_url": event_url}]:
-            occurrence_url = occurrence.get("event_url")
-            if not occurrence_url:
+            # Last-chance publication guard: selection and publishing must share
+            # the same theatre-scope rules, even if a future code path adds a
+            # candidate without passing through the normal inventory filter.
+            if is_excluded_event(pick):
+                print("FINAL PUBLICATION GUARD: rejected non-theatre event:", pick.get("title", "(untitled)"))
                 continue
-            preferred, producer_url, ticket_url = event_links(occurrence_url, pick.get("url"), pick)
-            for destination in (producer_url, ticket_url, occurrence_url):
-                if destination and destination not in resolved:
-                    resolved.append(destination)
-        discovered = discover_official_show_page(pick)
-        if discovered and discovered not in resolved:
-            resolved.insert(0, discovered)
-        pick["url"] = next((url for url in resolved if publication_link_ok(url, pick)), "")
-        if not pick["url"]:
-            print("FINAL PUBLICATION GUARD: no verified destination:", pick.get("title"))
-            continue
-        pick["producer_url"] = ""
-        pick["ticket_url"] = pick["url"] if is_ticketing_host(urlparse(pick["url"]).netloc) else ""
-        print("LINK RESOLUTION: verified destination=", pick["url"])
-        break
-    else:
-        print("No candidate has a verified publication link. No post will be published.")
-        productions_path.write_text(json.dumps(productions, indent=2, ensure_ascii=False) + "\n")
-        return
+            # Report and use the exact occurrence URL associated with today's listed date.
+            todays_occurrences = [
+                occurrence for occurrence in (pick.get("performance_occurrences") or [])
+                if occurrence.get("date") == today and occurrence.get("event_url")
+            ]
+            # Prefer the producing company's own domain for the matching date;
+            # use a ticketing/calendar URL only when no producer event page exists.
+            preferred_hosts = {
+                urlparse(source.get("url", "")).netloc.casefold().removeprefix("www.")
+                for source in CFG.get("sources", [])
+                if source.get("producer") and clean(source.get("producer")).casefold() == clean(pick.get("producer")).casefold()
+            }
+            calendar_hosts = {
+                urlparse(source.get("url", "")).netloc.casefold().removeprefix("www.")
+                for source in CFG.get("sources", [])
+            }
+            def occurrence_rank(occurrence):
+                host = urlparse(occurrence.get("event_url", "")).netloc.casefold().removeprefix("www.")
+                is_calendar = host in calendar_hosts
+                is_ticket = is_ticketing_host(host)
+                is_known_producer = host in preferred_hosts
+                # Prefer a producer's dated event page over a ticketing URL or aggregator listing.
+                return (0 if is_known_producer or (not is_calendar and not is_ticket) else 1,
+                        1 if is_ticket else 0, occurrence.get("event_url", ""))
+            ranked_occurrences = sorted(todays_occurrences, key=occurrence_rank)
+            event_url = (ranked_occurrences[0].get("event_url") if ranked_occurrences
+                         else pick.get("event_url") or pick.get("url"))
+            print("CONFIRMED PERFORMANCE DATE:", today)
+            print("MATCHING EVENT LISTING:", event_url)
+            resolved = []
+            for occurrence in ranked_occurrences or [{"event_url": event_url}]:
+                occurrence_url = occurrence.get("event_url")
+                if not occurrence_url:
+                    continue
+                preferred, producer_url, ticket_url = event_links(occurrence_url, pick.get("url"), pick)
+                for destination in (producer_url, ticket_url, occurrence_url):
+                    if destination and destination not in resolved:
+                        resolved.append(destination)
+            discovered = discover_official_show_page(pick)
+            if discovered and discovered not in resolved:
+                resolved.insert(0, discovered)
+            pick["url"] = next((url for url in resolved if publication_link_ok(url, pick)), "")
+            if not pick["url"]:
+                print("FINAL PUBLICATION GUARD: no verified destination:", pick.get("title"))
+                continue
+            pick["producer_url"] = ""
+            pick["ticket_url"] = pick["url"] if is_ticketing_host(urlparse(pick["url"]).netloc) else ""
+            print("LINK RESOLUTION: verified destination=", pick["url"])
+            break
+        else:
+            print("No candidate has a verified publication link. No post will be published.")
+            productions_path.write_text(json.dumps(productions, indent=2, ensure_ascii=False) + "\n")
+            return
         description = clean(pick.get("description")) or ("A live theatre production from " + clean(pick.get("producer") or "a local theatre company") + ".")
         # Eventbrite-generated snippets can describe an unrelated dated occurrence.
         # Never publish that ticketing-platform boilerplate as the show's description.
