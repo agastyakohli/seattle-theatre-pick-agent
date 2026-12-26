@@ -255,6 +255,35 @@ def discover_official_show_page(item):
     return ""
 
 
+def publication_link_ok(url, item):
+    """Fail closed on HTTP errors, generic destinations, and unrelated pages."""
+    if not url or urlparse(url).scheme not in ("http", "https"):
+        return False
+    try:
+        response = requests.get(url, headers=HEADERS, timeout=15)
+        response.raise_for_status()
+        final = urlparse(response.url)
+        generic = {"", "/", "/events", "/shows", "/calendar", "/productions",
+                   "/performances", "/current-season", "/season", "/whatson", "/search",
+                   "/experiences", "/work", "/404", "/not-found"}
+        if final.scheme not in ("http", "https") or not final.netloc or final.path.rstrip("/").casefold() in generic:
+            return False
+        soup = BeautifulSoup(response.text, "html.parser")
+        headings = " ".join(clean(x.get_text(" ", strip=True)) for x in soup.select("title, h1, h2")[:12])
+        heading_text = clean(headings).casefold()
+        if re.search(r"\b(?:404|page not found|event not found|event unavailable)\b", heading_text):
+            return False
+        title = clean(item.get("title"))
+        words = {w for w in re.findall(r"[a-z0-9]+", title.casefold()) if len(w) > 2 and w not in {"the", "and", "for", "from"}}
+        page = re.sub(r"[^a-z0-9]+", " ", heading_text)
+        phrase = re.sub(r"[^a-z0-9]+", " ", title.casefold()).strip()
+        overlap = len(words & set(page.split())) / max(1, len(words))
+        return bool(phrase and (phrase in page or overlap >= 0.65))
+    except Exception as exc:
+        print("PUBLICATION LINK REJECTED:", url, str(exc)[:180])
+        return False
+
+
 def event_links(event_url, fallback=None, item=None):
     """Enrich the selected calendar pick; prefer producer page, ticketing page, then calendar listing."""
     fallback = fallback or event_url
@@ -2453,6 +2482,7 @@ def main():
     if not candidates:
         print("No validated future production found. No post will be published.")
     else:
+        for pick in candidates:
         pick = candidates[0]
         # Last-chance publication guard: selection and publishing must share
         # the same theatre-scope rules, even if a future code path adds a
@@ -2462,8 +2492,7 @@ def main():
             print("No post will be published.")
             pick = None
         if pick is None:
-            productions_path.write_text(json.dumps(productions, indent=2, ensure_ascii=False) + "\n")
-            return
+            continue
         # Report and use the exact occurrence URL associated with today's listed date.
         todays_occurrences = [
             occurrence for occurrence in (pick.get("performance_occurrences") or [])
@@ -2488,17 +2517,35 @@ def main():
             # Prefer a producer's dated event page over a ticketing URL or aggregator listing.
             return (0 if is_known_producer or (not is_calendar and not is_ticket) else 1,
                     1 if is_ticket else 0, occurrence.get("event_url", ""))
-        event_url = (sorted(todays_occurrences, key=occurrence_rank)[0].get("event_url") if todays_occurrences
+        ranked_occurrences = sorted(todays_occurrences, key=occurrence_rank)
+        event_url = (ranked_occurrences[0].get("event_url") if ranked_occurrences
                      else pick.get("event_url") or pick.get("url"))
         print("CONFIRMED PERFORMANCE DATE:", today)
         print("MATCHING EVENT LISTING:", event_url)
-        preferred, producer_url, ticket_url = event_links(event_url, pick.get("url"), pick)
-        # Use only destinations verified from this event page on this run.
-        # Never let stale saved producer/ticket URLs override fresh resolution.
-        pick["producer_url"] = producer_url
-        pick["ticket_url"] = ticket_url
-        pick["url"] = preferred
-        print("LINK RESOLUTION:", "producer=", producer_url or "(none)", "ticket=", ticket_url or "(none)", "event=", event_url)
+        resolved = []
+        for occurrence in ranked_occurrences or [{"event_url": event_url}]:
+            occurrence_url = occurrence.get("event_url")
+            if not occurrence_url:
+                continue
+            preferred, producer_url, ticket_url = event_links(occurrence_url, pick.get("url"), pick)
+            for destination in (producer_url, ticket_url, occurrence_url):
+                if destination and destination not in resolved:
+                    resolved.append(destination)
+        discovered = discover_official_show_page(pick)
+        if discovered and discovered not in resolved:
+            resolved.insert(0, discovered)
+        pick["url"] = next((url for url in resolved if publication_link_ok(url, pick)), "")
+        if not pick["url"]:
+            print("FINAL PUBLICATION GUARD: no verified destination:", pick.get("title"))
+            continue
+        pick["producer_url"] = ""
+        pick["ticket_url"] = pick["url"] if is_ticketing_host(urlparse(pick["url"]).netloc) else ""
+        print("LINK RESOLUTION: verified destination=", pick["url"])
+        break
+    else:
+        print("No candidate has a verified publication link. No post will be published.")
+        productions_path.write_text(json.dumps(productions, indent=2, ensure_ascii=False) + "\n")
+        return
         description = clean(pick.get("description")) or ("A live theatre production from " + clean(pick.get("producer") or "a local theatre company") + ".")
         # Eventbrite-generated snippets can describe an unrelated dated occurrence.
         # Never publish that ticketing-platform boilerplate as the show's description.
@@ -2516,6 +2563,9 @@ def main():
             if not page_id or not token:
                 raise RuntimeError("Missing FB_PAGE_ID or FB_PAGE_ACCESS_TOKEN secrets")
             version = __import__("os").environ.get("META_GRAPH_VERSION", "v27.0")
+            if not publication_link_ok(pick["url"], pick):
+                print("FINAL PUBLICATION GUARD: link failed recheck; no post published.")
+                return
             response = requests.post("https://graph.facebook.com/" + version + "/" + page_id + "/feed",
               data={"message":message, "link":pick["url"], "access_token":token}, timeout=30)
             response.raise_for_status()
