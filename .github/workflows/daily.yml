@@ -39,6 +39,7 @@ jobs:
         run: |
           set -euo pipefail
           python -m py_compile src/agent.py
+          python -m unittest discover -s tests
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.test_facebook }}" = "true" ]; then
             python -m src.agent --test-facebook
           elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
