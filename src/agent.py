@@ -284,7 +284,7 @@ def publication_link_ok(url, item):
         return False
 
 
-def official_schedule_dates(url, item, today):
+def official_schedule_dates(url, item, today, follow_schedule=True):
     """Return exact dates and an explicit range verdict from a show-specific page."""
     if not publication_link_ok(url, item):
         return set(), None
@@ -336,10 +336,26 @@ def official_schedule_dates(url, item, today):
                 continue
         for node in root.select("time[datetime]"):
             raw = node.get("datetime", "")
+            context = clean((node.parent or node).get_text(" ", strip=True))
+            if not re.search(r"\\b(?:performance|showtime|matinee|curtain|tickets|[1-9]\\d?:[0-5]\\d|[1-9]\\d?\\s*(?:a\\.?m\\.?|p\\.?m\\.?))\\b", context, re.I):
+                continue
             try:
                 dates.add(date.fromisoformat(raw[:10]).isoformat())
             except ValueError:
                 pass
+        if follow_schedule and not dates:
+            host = urlparse(response.url).netloc.casefold().removeprefix("www.")
+            schedule_terms = re.compile(r"\\b(?:performance dates|showtimes|schedule|calendar|view dates|select a date|tickets|book now)\\b", re.I)
+            for label, href in links_from(root, response.url):
+                target = urlparse(href)
+                if target.netloc.casefold().removeprefix("www.") != host or not schedule_terms.search(label):
+                    continue
+                if href == response.url:
+                    continue
+                linked_dates, _ = official_schedule_dates(href, item, today, False)
+                dates.update(linked_dates)
+                if dates:
+                    break
         range_ok = any(start <= today <= end for start, end in ranges) if ranges else None
         print("OFFICIAL SCHEDULE CHECK:", clean(item.get("title")), "|", url,
               "| exact dates:", ", ".join(sorted(dates)) or "(none)",
@@ -2609,6 +2625,7 @@ def main():
             official_urls = [url for url in resolved if official_host(url)]
             schedule_ok = False
             schedule_url = ""
+            official_evidence = []
             for official in official_urls:
                 if "villagetheatre.org" in urlparse(official).netloc.casefold():
                     checked = dict(pick, event_url=official, producer_url=official)
@@ -2616,13 +2633,19 @@ def main():
                     range_ok = None
                 else:
                     dates, range_ok = official_schedule_dates(official, pick, datetime.now(TZ).date())
+                official_evidence.append((official, dates, range_ok))
                 if range_ok is False:
                     print("FINAL SCHEDULE GUARD: official run excludes today:", pick.get("title"), official)
-                    continue
-                if today in dates:
-                    schedule_ok = True
-                    schedule_url = official
-                    break
+            # A contradictory production-specific schedule vetoes stale aggregator
+            # occurrences even if another page appears to confirm the date.
+            conflict = any(range_ok is False for _, _, range_ok in official_evidence)
+            confirmations = [url for url, dates, range_ok in official_evidence
+                             if today in dates and range_ok is not False]
+            if confirmations and not conflict:
+                schedule_ok = True
+                schedule_url = confirmations[0]
+            if conflict:
+                print("FINAL SCHEDULE GUARD: contradictory official evidence:", pick.get("title"))
             if not schedule_ok:
                 print("FINAL SCHEDULE GUARD: no independent exact performance for", pick.get("title"), today)
                 continue
