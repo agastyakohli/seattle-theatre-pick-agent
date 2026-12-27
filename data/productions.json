@@ -19418,8 +19418,8 @@
       "2026-12-27"
     ],
     "venue": "Bagley Wright Theater",
-    "producer": "",
-    "description": "The Cornley Drama Society attempts to stage Peter Pan at the Bagley Wright Theater, with a series of mishaps and mayhem unfolding. A joyfully escalating…",
+    "producer": "Bagley Wright Theater",
+    "description": "The Cornley Drama Society attempts to stage Peter Pan at the Bagley Wright Theater, with a series of mishaps and mayhem unfolding. A joyfully escalating catastrophe for the whole family.",
     "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong/performances",
     "event_url": "https://showout.ai/events/peter-pan-goes-wrong-bagley-wright-theater-2026-12-27-193452",
     "producer_url": "",
@@ -48457,7 +48457,7 @@
     "venue": "Intiman Theatre",
     "producer": "Intiman Theatre",
     "description": "Black Nativity — Theater, Intiman Theatre, Sunday, December 27, 2026.",
-    "url": "https://showout.ai/events/black-nativity-intiman-theatre-2026-12-27-367746",
+    "url": "https://www.broadwayworld.com/seattle/regional/Black-Nativity-4399920",
     "event_url": "https://www.broadwayworld.com/seattle/regional/Black-Nativity-4399920",
     "run_start_date": "2026-12-09",
     "run_end_date": "2026-12-27",
@@ -57381,7 +57381,7 @@
       "2026-12-27"
     ],
     "venue": "Friend Museum",
-    "producer": "",
+    "producer": "Friend Museum",
     "description": "All Dressed Up for NYE Fashion Popup — Markets & Shopping, Friend Museum, Sunday, December 27, 2026.",
     "url": "https://showout.ai/events/all-dressed-up-for-nye-fashion-popup-friend-museum-2026-12-27-354539",
     "event_url": "https://showout.ai/events/all-dressed-up-for-nye-fashion-popup-friend-museum-2026-12-27-354539",
@@ -57409,8 +57409,8 @@
       "2026-12-27"
     ],
     "venue": "Charlotte Martin Theatre",
-    "producer": "",
-    "description": "Chicka Chicka Boom Boom: The Holiday Show at Charlotte Martin Theatre puts a holiday spin on the alphabet production as letters decorate a giant…",
+    "producer": "Charlotte Martin Theatre",
+    "description": "Chicka Chicka Boom Boom: The Holiday Show at Charlotte Martin Theatre puts a holiday spin on the alphabet production as letters decorate a giant Christmas tree with songs, comedy, and audience participation.",
     "url": "https://showout.ai/events/chicka-chicka-boom-boom-the-holiday-show-seattle-childrens-theatre-2026-12-27-169418",
     "event_url": "https://showout.ai/events/chicka-chicka-boom-boom-the-holiday-show-seattle-childrens-theatre-2026-12-27-169418",
     "producer_url": "",
@@ -57499,8 +57499,8 @@
       "2026-12-27"
     ],
     "venue": "Kirkland Performance Center",
-    "producer": "",
-    "description": "Louis Pearl demonstrates bubble tricks like square bubbles, fog-filled bubbles, and people inside bubbles at Kirkland Performance Center.…",
+    "producer": "Kirkland Performance Center",
+    "description": "Louis Pearl demonstrates bubble tricks like square bubbles, fog-filled bubbles, and people inside bubbles at Kirkland Performance Center. Multi-instrumentalist Jet Black Pearl accompanies with music.",
     "url": "https://showout.ai/events/amazing-bubble-man-kirkland-performance-center-2026-12-27-169178",
     "event_url": "https://showout.ai/events/amazing-bubble-man-kirkland-performance-center-2026-12-27-169178",
     "producer_url": "",
@@ -57587,7 +57587,7 @@
       "2026-12-27"
     ],
     "venue": "Marion Oliver McCaw Hall",
-    "producer": "",
+    "producer": "Marion Oliver McCaw Hall",
     "description": "George Balanchine’s The Nutcracker at McCaw Hall features dance performances by the PNB Orchestra with sets and costumes.",
     "url": "https://showout.ai/events/george-balanchines-the-nutcracker-mccaw-hall-2026-12-27-33815",
     "event_url": "https://showout.ai/events/george-balanchines-the-nutcracker-mccaw-hall-2026-12-27-33815",
@@ -58625,12 +58625,12 @@
       "2026-12-27"
     ],
     "venue": "The Rabbit Box",
-    "producer": "",
-    "description": "Babylon Burlesque presents Hard Candy: A Kinky Christmas Spectacular at The Rabbit Box, a burlesque production that uses strip tease, song, and dance to…",
+    "producer": "The Rabbit Box",
+    "description": "Babylon Burlesque presents Hard Candy: A Kinky Christmas Spectacular at The Rabbit Box, a burlesque production that uses strip tease, song, and dance to explore chosen family, biological family, and religion.",
     "url": "https://tickets.venuepilot.com/e/babylon-burlesque-hard-candy-a-kinky-christmas-spectacular-2026-12-27-the-rabbit-box-theatre-seattle-64a452",
     "event_url": "https://showout.ai/events/babylon-burlesque-presents-hard-candy-a-kinky-christmas-spectacular-the-rabbit-box-2026-12-27-188536",
-    "producer_url": "",
-    "ticket_url": "https://tickets.venuepilot.com/e/babylon-burlesque-hard-candy-a-kinky-christmas-spectacular-2026-12-27-the-rabbit-box-theatre-seattle-64a452",
+    "producer_url": "https://tickets.venuepilot.com/e/babylon-burlesque-hard-candy-a-kinky-christmas-spectacular-2026-12-27-the-rabbit-box-theatre-seattle-64a452",
+    "ticket_url": "",
     "producer_type": "aggregator",
     "source_priority": 2,
     "id": "8b44488b48eff129",
@@ -58961,7 +58961,7 @@
       "2026-12-27"
     ],
     "venue": "Tacoma Armory",
-    "producer": "",
+    "producer": "Tacoma Armory",
     "description": "An adults-only skate session at Tacoma Armory, with music and a welcoming community for skaters of all levels.",
     "url": "https://www.tacomaartslive.org/events/adult-late-skate/",
     "event_url": "https://showout.ai/events/adult-late-skate-18-tacoma-armory-2026-12-27-230306",
@@ -59118,6 +59118,122 @@
     ],
     "sources": [
       "Theatre Puget Sound Community Events Calendar"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Come From Away",
+    "start_date": "2026-12-27",
+    "end_date": "2027-01-24",
+    "performance_dates": [
+      "2026-12-27",
+      "2027-01-02",
+      "2027-01-03",
+      "2027-01-06",
+      "2027-01-07",
+      "2027-01-08",
+      "2027-01-09",
+      "2027-01-10",
+      "2027-01-13",
+      "2027-01-14",
+      "2027-01-15",
+      "2027-01-16",
+      "2027-01-17",
+      "2027-01-20",
+      "2027-01-21",
+      "2027-01-22",
+      "2027-01-23",
+      "2027-01-24"
+    ],
+    "venue": "Francis J. Gaudette Theatre",
+    "producer": "Francis J. Gaudette Theatre",
+    "description": "Come From Away at Francis J. Gaudette Theatre",
+    "url": "https://villagetheatre.org/",
+    "event_url": "https://villagetheatre.org/",
+    "run_start_date": "2026-11-10",
+    "run_end_date": "2027-01-24",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "https://villagetheatre.org/",
+    "ticket_url": "",
+    "verified_schedule_url": "https://ticketing.villagetheatre.org/villagetheatre/website/EventList.aspx?MonthSelect=202612&SortBy=Name",
+    "performance_occurrences": [
+      {
+        "date": "2026-12-27",
+        "event_url": "https://villagetheatre.org/"
+      },
+      {
+        "date": "2027-01-02",
+        "event_url": "https://villagetheatre.org/"
+      },
+      {
+        "date": "2027-01-03",
+        "event_url": "https://villagetheatre.org/"
+      },
+      {
+        "date": "2027-01-06",
+        "event_url": "https://villagetheatre.org/"
+      },
+      {
+        "date": "2027-01-07",
+        "event_url": "https://villagetheatre.org/"
+      },
+      {
+        "date": "2027-01-08",
+        "event_url": "https://villagetheatre.org/"
+      },
+      {
+        "date": "2027-01-09",
+        "event_url": "https://villagetheatre.org/"
+      },
+      {
+        "date": "2027-01-10",
+        "event_url": "https://villagetheatre.org/"
+      },
+      {
+        "date": "2027-01-13",
+        "event_url": "https://villagetheatre.org/"
+      },
+      {
+        "date": "2027-01-14",
+        "event_url": "https://villagetheatre.org/"
+      },
+      {
+        "date": "2027-01-15",
+        "event_url": "https://villagetheatre.org/"
+      },
+      {
+        "date": "2027-01-16",
+        "event_url": "https://villagetheatre.org/"
+      },
+      {
+        "date": "2027-01-17",
+        "event_url": "https://villagetheatre.org/"
+      },
+      {
+        "date": "2027-01-20",
+        "event_url": "https://villagetheatre.org/"
+      },
+      {
+        "date": "2027-01-21",
+        "event_url": "https://villagetheatre.org/"
+      },
+      {
+        "date": "2027-01-22",
+        "event_url": "https://villagetheatre.org/"
+      },
+      {
+        "date": "2027-01-23",
+        "event_url": "https://villagetheatre.org/"
+      },
+      {
+        "date": "2027-01-24",
+        "event_url": "https://villagetheatre.org/"
+      }
+    ],
+    "id": "3ca51532111b9fac",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
     ],
     "featured": false
   }
