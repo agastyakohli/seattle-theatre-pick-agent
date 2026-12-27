@@ -296,7 +296,7 @@ def official_schedule_dates(url, item, today):
         visible = clean(root.get_text(" ", strip=True))
         month = r"(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)"
         range_re = re.compile(
-            rf"\\b({month})\\s+(\\d{{1,2}})(?:,?\\s+(20\\d{{2}}))?\\s*[-–—]\\s*({month})?\\s*(\\d{{1,2}})(?:,?\\s+(20\\d{{2}}))?\\b", re.I)
+            rf"\b({month})\s+(\d{{1,2}})(?:,?\s+(20\d{{2}}))?\s*[-–—]\s*({month})?\s*(\d{{1,2}})(?:,?\s+(20\d{{2}}))?\b", re.I)
         default = datetime(today.year, 1, 1)
         spans, ranges = [], []
         for match in range_re.finditer(visible):
@@ -319,14 +319,14 @@ def official_schedule_dates(url, item, today):
             masked[a:b] = " " * (b - a)
         masked = "".join(masked)
         exact_re = re.compile(
-            rf"\\b(?:Mon(?:day)?|Tue(?:sday)?|Wed(?:nesday)?|Thu(?:rsday)?|Fri(?:day)?|Sat(?:urday)?|Sun(?:day)?)?\\s*({month})\\s+(\\d{{1,2}})(?:,?\\s+(20\\d{{2}}))?\\b", re.I)
+            rf"\b({month})\s+(\d{{1,2}})(?:,?\s+(20\d{{2}}))?\b", re.I)
         dates = set()
         for match in exact_re.finditer(masked):
             before = masked[max(0, match.start()-35):match.start()]
             after = masked[match.end():match.end()+35]
-            has_weekday = bool(re.search(r"\\b(?:Mon(?:day)?|Tue(?:sday)?|Wed(?:nesday)?|Thu(?:rsday)?|Fri(?:day)?|Sat(?:urday)?|Sun(?:day)?)\\s*$", before, re.I))
-            has_time = bool(re.match(r"\\s*(?:at\\s*)?\\d{1,2}(?::\\d{2})?\\s*(?:a\\.?m\\.?|p\\.?m\\.?)", after, re.I))
-            has_label = bool(re.search(r"(?:performance|showtime|date|matinee|evening)\\s*:?\\s*$", before, re.I))
+            has_weekday = bool(re.search(r"\b(?:Mon(?:day)?|Tue(?:sday)?|Wed(?:nesday)?|Thu(?:rsday)?|Fri(?:day)?|Sat(?:urday)?|Sun(?:day)?)\s*$", before, re.I))
+            has_time = bool(re.match(r"\s*(?:at\s*)?\d{1,2}(?::\d{2})?\s*(?:a\.?m\.?|p\.?m\.?)", after, re.I))
+            has_label = bool(re.search(r"(?:performance|showtime|date|matinee|evening)\s*:?\s*$", before, re.I))
             if not (has_weekday or has_time or has_label):
                 continue
             try:
