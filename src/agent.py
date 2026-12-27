@@ -284,6 +284,72 @@ def publication_link_ok(url, item):
         return False
 
 
+def official_schedule_dates(url, item, today):
+    """Return exact dates and an explicit range verdict from a show-specific page."""
+    if not publication_link_ok(url, item):
+        return set(), None
+    try:
+        response = requests.get(url, headers=HEADERS, timeout=12)
+        response.raise_for_status()
+        soup = BeautifulSoup(response.text, "html.parser")
+        root = soup.select_one("main, article, [role=main]") or soup
+        visible = clean(root.get_text(" ", strip=True))
+        month = r"(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)"
+        range_re = re.compile(
+            rf"\\b({month})\\s+(\\d{{1,2}})(?:,?\\s+(20\\d{{2}}))?\\s*[-–—]\\s*({month})?\\s*(\\d{{1,2}})(?:,?\\s+(20\\d{{2}}))?\\b", re.I)
+        default = datetime(today.year, 1, 1)
+        spans, ranges = [], []
+        for match in range_re.finditer(visible):
+            m1, d1, y1, m2, d2, y2 = match.groups()
+            try:
+                end = dateparser.parse(f"{m2 or m1} {d2} {y2 or y1 or today.year}").date()
+                start = dateparser.parse(f"{m1} {d1} {y1 or y2 or today.year}").date()
+                if not y1 and not y2 and start > end:
+                    end = end.replace(year=end.year + 1)
+                elif start > end and not y1:
+                    start = start.replace(year=start.year - 1)
+                if start <= end:
+                    ranges.append((start, end))
+                    spans.append(match.span())
+            except (ValueError, OverflowError):
+                continue
+        # Mask run ranges: a run does not prove performances every day.
+        masked = list(visible)
+        for a, b in spans:
+            masked[a:b] = " " * (b - a)
+        masked = "".join(masked)
+        exact_re = re.compile(
+            rf"\\b(?:Mon(?:day)?|Tue(?:sday)?|Wed(?:nesday)?|Thu(?:rsday)?|Fri(?:day)?|Sat(?:urday)?|Sun(?:day)?)?\\s*({month})\\s+(\\d{{1,2}})(?:,?\\s+(20\\d{{2}}))?\\b", re.I)
+        dates = set()
+        for match in exact_re.finditer(masked):
+            before = masked[max(0, match.start()-35):match.start()]
+            after = masked[match.end():match.end()+35]
+            has_weekday = bool(re.search(r"\\b(?:Mon(?:day)?|Tue(?:sday)?|Wed(?:nesday)?|Thu(?:rsday)?|Fri(?:day)?|Sat(?:urday)?|Sun(?:day)?)\\s*$", before, re.I))
+            has_time = bool(re.match(r"\\s*(?:at\\s*)?\\d{1,2}(?::\\d{2})?\\s*(?:a\\.?m\\.?|p\\.?m\\.?)", after, re.I))
+            has_label = bool(re.search(r"(?:performance|showtime|date|matinee|evening)\\s*:?\\s*$", before, re.I))
+            if not (has_weekday or has_time or has_label):
+                continue
+            try:
+                day = dateparser.parse(f"{match.group(1)} {match.group(2)} {match.group(3) or today.year}", default=default).date()
+                dates.add(day.isoformat())
+            except ValueError:
+                continue
+        for node in root.select("time[datetime]"):
+            raw = node.get("datetime", "")
+            try:
+                dates.add(date.fromisoformat(raw[:10]).isoformat())
+            except ValueError:
+                pass
+        range_ok = any(start <= today <= end for start, end in ranges) if ranges else None
+        print("OFFICIAL SCHEDULE CHECK:", clean(item.get("title")), "|", url,
+              "| exact dates:", ", ".join(sorted(dates)) or "(none)",
+              "| range:", range_ok)
+        return dates, range_ok
+    except Exception as exc:
+        print("OFFICIAL SCHEDULE CHECK WARNING:", url, str(exc)[:180])
+        return set(), None
+
+
 def event_links(event_url, fallback=None, item=None):
     """Enrich the selected calendar pick; prefer producer page, ticketing page, then calendar listing."""
     fallback = fallback or event_url
@@ -2530,11 +2596,45 @@ def main():
             discovered = discover_official_show_page(pick)
             if discovered and discovered not in resolved:
                 resolved.insert(0, discovered)
-            pick["url"] = next((url for url in resolved if publication_link_ok(url, pick)), "")
+            # An aggregator occurrence is only a lead.  A production-specific
+            # producer page must independently confirm today's exact performance.
+            aggregator_hosts = calendar_hosts | {
+                "showout.ai", "theatrepugetsound.org", "nwtheatre.org",
+                "broadwayworld.com", "teentix.org", "eventbrite.com",
+            }
+            def official_host(url):
+                host = urlparse(url).netloc.casefold().removeprefix("www.")
+                return bool(host and host not in aggregator_hosts and
+                            not is_ticketing_host(host))
+            official_urls = [url for url in resolved if official_host(url)]
+            schedule_ok = False
+            schedule_url = ""
+            for official in official_urls:
+                if "villagetheatre.org" in urlparse(official).netloc.casefold():
+                    checked = dict(pick, event_url=official, producer_url=official)
+                    dates = {entry["date"] for entry in verify_village_theatre_schedule(checked, official)}
+                    range_ok = None
+                else:
+                    dates, range_ok = official_schedule_dates(official, pick, datetime.now(TZ).date())
+                if range_ok is False:
+                    print("FINAL SCHEDULE GUARD: official run excludes today:", pick.get("title"), official)
+                    continue
+                if today in dates:
+                    schedule_ok = True
+                    schedule_url = official
+                    break
+            if not schedule_ok:
+                print("FINAL SCHEDULE GUARD: no independent exact performance for", pick.get("title"), today)
+                continue
+            # Prefer the schedule-confirming official page, then other official
+            # pages, then ticketing/calendar pages only if the official schedule
+            # independently confirmed the same performance date.
+            ordered = [schedule_url] + [url for url in resolved if official_host(url)] + [url for url in resolved if not official_host(url)]
+            pick["url"] = next((url for url in dict.fromkeys(ordered) if publication_link_ok(url, pick)), "")
             if not pick["url"]:
                 print("FINAL PUBLICATION GUARD: no verified destination:", pick.get("title"))
                 continue
-            pick["producer_url"] = ""
+            pick["producer_url"] = schedule_url
             pick["ticket_url"] = pick["url"] if is_ticketing_host(urlparse(pick["url"]).netloc) else ""
             print("LINK RESOLUTION: verified destination=", pick["url"])
             break
