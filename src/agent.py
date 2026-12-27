@@ -324,7 +324,7 @@ def official_schedule_dates(url, item, today):
         for match in exact_re.finditer(masked):
             before = masked[max(0, match.start()-35):match.start()]
             after = masked[match.end():match.end()+35]
-            has_weekday = bool(re.search(r"\b(?:Mon(?:day)?|Tue(?:sday)?|Wed(?:nesday)?|Thu(?:rsday)?|Fri(?:day)?|Sat(?:urday)?|Sun(?:day)?)\s*$", before, re.I))
+            has_weekday = bool(re.search(r"\b(?:Mon(?:day)?|Tue(?:sday)?|Wed(?:nesday)?|Thu(?:rsday)?|Fri(?:day)?|Sat(?:urday)?|Sun(?:day)?),?\s*$", before, re.I))
             has_time = bool(re.match(r"\s*(?:at\s*)?\d{1,2}(?::\d{2})?\s*(?:a\.?m\.?|p\.?m\.?)", after, re.I))
             has_label = bool(re.search(r"(?:performance|showtime|date|matinee|evening)\s*:?\s*$", before, re.I))
             if not (has_weekday or has_time or has_label):
