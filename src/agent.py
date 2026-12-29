@@ -346,7 +346,7 @@ def official_schedule_dates(url, item, today, follow_schedule=True):
         if follow_schedule and not dates:
             base_url = response.url if isinstance(response.url, str) else url
             host = urlparse(base_url).netloc.casefold().removeprefix("www.")
-            schedule_terms = re.compile(r"\\b(?:performance dates|showtimes|schedule|calendar|view dates|select a date|tickets|book now)\\b", re.I)
+            schedule_terms = re.compile(r"\b(?:performance dates|showtimes|schedule|calendar|view dates|select a date|tickets|book now)\b", re.I)
             for anchor in root.select("a[href]"):
                 label = clean(anchor.get_text(" ", strip=True))
                 href = urljoin(base_url, anchor.get("href", ""))
