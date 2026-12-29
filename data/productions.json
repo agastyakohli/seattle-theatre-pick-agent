@@ -55257,12 +55257,12 @@
       "2026-12-28"
     ],
     "venue": "Dimitriou's Jazz Alley",
-    "producer": "",
-    "description": "Grammy-winning saxophonist Kenny G plays holiday hits, jazz standards and more at Dimitriou's Jazz Alley, joined by Robert Damper, John Raymond, Daniel…",
+    "producer": "Dimitriou's Jazz Alley",
+    "description": "Dimitriou's Jazz Alley welcomes Seattle's own, Franklin High School and University of Washington graduate, GRAMMY® and American music award winning saxophonist, Kenny G, playing a mix of holiday hits, jazz standards and more for New Year's Eve. Showtimes at 7:30PM and 10:30PM. See Three NYE options below. Band members include: Robert Damper (piano and keys), John Raymond (guitar), Daniel Bejarano (drums), Ron Powell (percussion) and Vail Johnson (bass). 1ST SHOW OPTIONS: Doors open at 5:30PM and the music starts 7:30PM. 1st Show Dinner - Admission to the first show, a four-course dinner (see menu below). - Cost = $263.00 per person includes a four-course dinner tax & tip. 1st Show Non-Dinner - Admission to the first show - Cost = $154.00 per person. 2ND SHOW: Doors open at 10:00PM and the music starts 10:30PM. Celebrate New Years Eve with Kenny G! - Cost = $213.00 per person. 1ST SHOW DINNER MENU: Soup - Curried winter squash soup Salad - Arcadian field greens, red wine vinaigrette, Reggiano Parmesan and toasted almonds with Artisan dinner rolls and butter Entrees - Angus Prime Rib au jus, seasoned and slow roasted with horseradish crème fraîche, whipped potatoes, broccolini and cherry tomatoes -or- Seared Wild Alaska King Salmon with our special house made Lemon Hollandaise sauce, served with lemon-turmeric jasmine rice pilaf, broccolini and cherry tomatoes Dessert - Chocolate Royale -or- Key Lime Pie in graham cracker crust with sweetened whipped cream AVAILABLE FOR PURCHASE - 2ND SHOW: Prawn Cocktail Calamari Mezze Arcadian Greens Veggie Lasagna Prime Rib French Dip Both NYE Dessert Selections",
     "url": "https://www.jazzalley.com/www-home/artist.jsp?shownum=8840",
     "event_url": "https://showout.ai/events/kenny-g-dimitrious-jazz-alley-2026-12-28-122449",
-    "producer_url": "",
-    "ticket_url": "https://www.jazzalley.com/www-home/artist.jsp?shownum=8840",
+    "producer_url": "https://www.jazzalley.com/www-home/artist.jsp?shownum=8840",
+    "ticket_url": "",
     "producer_type": "aggregator",
     "source_priority": 2,
     "id": "7b948b280c81b333",
@@ -59369,8 +59369,8 @@
       "2026-12-28"
     ],
     "venue": "Museum of Glass",
-    "producer": "",
-    "description": "Watch glass artist Jason Christian work in the Museum of Glass Hot Shop. Christian creates pieces inspired by Fabergé, using reticello and Venetian…",
+    "producer": "Museum of Glass",
+    "description": "Watch glass artist Jason Christian work in the Museum of Glass Hot Shop. Christian creates pieces inspired by Fabergé, using reticello and Venetian techniques.",
     "url": "https://showout.ai/events/jason-christian-in-the-hot-shop-museum-of-glass-2026-12-28-282636",
     "event_url": "https://showout.ai/events/jason-christian-in-the-hot-shop-museum-of-glass-2026-12-28-282636",
     "producer_url": "",
@@ -59453,8 +59453,8 @@
       "2026-12-28"
     ],
     "venue": "Museum of Glass",
-    "producer": "",
-    "description": "The Kareem Kandi World Orchestra, a nonprofit led by bandleader Kareem Kandi, performs at the Museum of Glass. Kareem Kandi blends jazz, blues,…",
+    "producer": "Museum of Glass",
+    "description": "The Kareem Kandi World Orchestra, a nonprofit led by bandleader Kareem Kandi, performs at the Museum of Glass. Kareem Kandi blends jazz, blues, classical, and funk with original compositions and new arrangements of classic songs.",
     "url": "https://showout.ai/events/kareem-kandi-world-orchestra-museum-of-glass-2026-12-28-282637",
     "event_url": "https://showout.ai/events/kareem-kandi-world-orchestra-museum-of-glass-2026-12-28-282637",
     "producer_url": "",
@@ -59906,7 +59906,7 @@
     "url": "https://app.opendate.io/e/irish-music-monday-laura-ploudre-paul-mooney-friends-december-28-2026-814428",
     "event_url": "https://showout.ai/events/irish-music-monday-laura-ploudre-paul-mooney-friends-conor-byrne-pub-cooperative-2026-12-28-353866",
     "producer_url": "https://app.opendate.io/e/irish-music-monday-laura-ploudre-paul-mooney-friends-december-28-2026-814428",
-    "ticket_url": "",
+    "ticket_url": "https://app.opendate.io/e/irish-music-monday-laura-ploudre-paul-mooney-friends-december-28-2026-814428",
     "producer_type": "aggregator",
     "source_priority": 2,
     "id": "c672496b37e8d28a",
@@ -60271,6 +60271,34 @@
     "id": "77bca08845f8523a",
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "DISNEY’S BEAUTY AND THE BEAST Sensory Friendly Talkback",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-02",
+    "performance_dates": [
+      "2027-01-02"
+    ],
+    "venue": "The Paramount Theatre",
+    "producer": "",
+    "description": "STG Presents DISNEY’S BEAUTY AND THE BEAST Sensory Friendly Talkback Saturday, Jan. 2, 2027 The Paramount Theatre Post-show following 2pm performance. Register Here",
+    "url": "https://www.stgpresents.org/events/disneys-beauty-and-the-beast-sensory-friendly-talkback/",
+    "event_url": "https://www.stgpresents.org/events/disneys-beauty-and-the-beast-sensory-friendly-talkback/",
+    "source_priority": 5,
+    "producer_type": "presenter",
+    "producer_url": "",
+    "ticket_url": "",
+    "id": "1cc53830e35f3be7",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-02",
+        "event_url": "https://www.stgpresents.org/events/disneys-beauty-and-the-beast-sensory-friendly-talkback/"
+      }
+    ],
+    "sources": [
+      "Seattle Theatre Group Calendar"
     ],
     "featured": false
   }
