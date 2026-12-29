@@ -2,7 +2,7 @@ import unittest
 from datetime import date
 from unittest.mock import Mock, patch
 
-from src.agent import official_schedule_dates, music_event_exclusion_reason
+from src.agent import official_schedule_dates, music_event_exclusion_reason, theatrical_eligibility_reason
 
 
 class OfficialScheduleTests(unittest.TestCase):
@@ -62,3 +62,39 @@ class MusicClassificationTests(unittest.TestCase):
     def test_theatrical_play_about_music_not_rejected(self, _get):
         item = {"title": "Once", "description": "A musical play about an Irish musician who finds love."}
         self.assertFalse(music_event_exclusion_reason(item))
+
+
+class TheatricalEligibilityTests(unittest.TestCase):
+    def test_killer_concert_rejected(self):
+        self.assertFalse(theatrical_eligibility_reason({"title":"Kenny G","description":"Kenny G live at Jazz Alley"}, "A world-renowned saxophonist performs his holiday show."))
+
+    def test_unknown_and_non_theatre_formats_rejected(self):
+        for title, description in [
+            ("Aqualizer", "An evening of live entertainment"),
+            ("Cathedral Yoga", "Join us for a relaxing session"),
+            ("Dragula Viewing Party", "Watch the finale"),
+            ("Adorn (release show)", "Three bands perform"),
+            ("Irish Music Monday", "Traditional music"),
+            ("Gingerbread Afternoon Tea", "A holiday experience"),
+            ("Baby Sitters Club Party", "Community gathering"),
+            ("Kareem Kandi World Orchestra", "Live music"),
+        ]:
+            with self.subTest(title=title):
+                self.assertFalse(theatrical_eligibility_reason({"title":title,"description":description}))
+
+    def test_staged_formats_accepted(self):
+        for title, description in [
+            ("Beauty and The Beast", "A musical theatre production"),
+            ("DB37", "Sketch comedy"),
+            ("Seattle Theatresports", "Long-form improv"),
+            ("Fellow Passengers", "A staged play"),
+            ("Once", "A musical about an Irish musician"),
+            ("An Evening", "A staged reading"),
+            ("The Mystery", "An immersive play"),
+        ]:
+            with self.subTest(title=title):
+                self.assertTrue(theatrical_eligibility_reason({"title":title,"description":description}))
+
+    def test_official_evidence_can_establish_format(self):
+        self.assertTrue(theatrical_eligibility_reason({"title":"A Mystery","description":""}, "A new theatrical production directed by Jane Doe"))
+        self.assertFalse(theatrical_eligibility_reason({"title":"A Mystery","description":""}, "Live entertainment tonight"))
