@@ -2,7 +2,7 @@ import unittest
 from datetime import date
 from unittest.mock import Mock, patch
 
-from src.agent import official_schedule_dates
+from src.agent import official_schedule_dates, music_event_exclusion_reason
 
 
 class OfficialScheduleTests(unittest.TestCase):
@@ -50,3 +50,15 @@ class OfficialScheduleTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MusicClassificationTests(unittest.TestCase):
+    @patch("src.agent.requests.get", side_effect=Exception("offline fixture"))
+    def test_irish_music_monday_rejected(self, _get):
+        item = {"title": "Irish Music Monday - Laura Ploudré + Paul Mooney + Friends", "description": "Laura Ploudré and Paul Mooney play traditional Irish music at Conor Byrne Pub, with an open session to follow."}
+        self.assertTrue(music_event_exclusion_reason(item))
+
+    @patch("src.agent.requests.get", side_effect=Exception("offline fixture"))
+    def test_theatrical_play_about_music_not_rejected(self, _get):
+        item = {"title": "Once", "description": "A musical play about an Irish musician who finds love."}
+        self.assertFalse(music_event_exclusion_reason(item))
