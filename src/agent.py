@@ -2104,9 +2104,9 @@ def music_event_exclusion_reason(item):
     # Recurring genre/music sessions and musician-led pub events are concerts,
     # not staged theatre. Keep these signals title-scoped or require an
     # explicit description of musicians playing, to protect theatrical plays.
-    if re.search(r"\\b(?:irish|jazz|folk|country|rock|blues|bluegrass|traditional|classical) music (?:monday|tuesday|wednesday|thursday|friday|saturday|sunday|night|session|jam)\\b|\\b(?:music|jazz|folk|bluegrass) (?:jam|session|open mic)\\b", title, re.I):
+    if re.search(r"\b(?:irish|jazz|folk|country|rock|blues|bluegrass|traditional|classical) music (?:monday|tuesday|wednesday|thursday|friday|saturday|sunday|night|session|jam)\b|\b(?:music|jazz|folk|bluegrass) (?:jam|session|open mic)\b", title, re.I):
         return "event title identifies a music session"
-    if re.search(r"\\b(?:plays?|perform(?:s|ing)?|present(?:s|ing)?)\\s+(?:live\\s+)?(?:traditional\\s+|irish\\s+|jazz\\s+|folk\\s+|country\\s+|rock\\s+|blues\\s+|classical\\s+){0,2}(?:music|tunes)\\b|\\bopen (?:music )?(?:jam|session)\\b", description, re.I):
+    if re.search(r"\b(?:plays?|perform(?:s|ing)?|present(?:s|ing)?)\s+(?:live\s+)?(?:traditional\s+|irish\s+|jazz\s+|folk\s+|country\s+|rock\s+|blues\s+|classical\s+){0,2}(?:music|tunes)\b|\bopen (?:music )?(?:jam|session)\b", description, re.I):
         return "event description identifies musicians performing music or a jam session"
 
     music_description_patterns = [
