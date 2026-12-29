@@ -2075,6 +2075,29 @@ def is_excluded_event(item):
     return any(term.casefold() in title for term in CFG.get("exclude_title_terms", []))
 
 
+def theatrical_eligibility_reason(item, official_text=""):
+    """Fail closed unless affirmative evidence identifies an eligible staged format."""
+    title = clean(item.get("title", ""))
+    description = clean(item.get("description", ""))
+    text = title + " " + description + " " + clean(official_text)
+    if is_excluded_event(item):
+        return ""
+    if re.search(r"\b(?:concert|jazz|orchestra|chorale|choir|symphony|music session|music monday|music night|release show|album release|viewing party|screening|movie|yoga|afternoon tea|dance night|square dance|fundraiser comedy show|stand[ -]?up)\b", title, re.I):
+        return ""
+    patterns = [
+        r"\b(?:stage|staged|theatrical|theatre|theater)\s+(?:production|play|adaptation|performance|reading|premiere|version)\b",
+        r"\b(?:a|an|the|original|new|full[- ]length|one[- ]act|two[- ]act|one[- ]person|solo|immersive)\s+(?:musical|play|drama|comedy|farce|monologue)\b",
+        r"\b(?:musical theatre|musical theater|stage play|straight play|staged reading|dramatic reading|sketch comedy|improv(?:ised|isation|ization)?|theatresports|theater sports)\b",
+        r"\b(?:cast of|cast includes|directed by|onstage|on stage)\b",
+        r"\b(?:performs?|presents?|starring)\s+.{1,100}\b(?:musical|play|comedy|drama|farce|adaptation|monologue)\b",
+        r"\b(?:comedy|drama|musical|theatre|theater|play|sketch|improv)\s+(?:production|show|performance|troupe)\b",
+    ]
+    for pattern in patterns:
+        if re.search(pattern, text, re.I):
+            return "eligible staged format"
+    return ""
+
+
 def music_event_exclusion_reason(item):
     """Identify concerts using event taxonomy and event-page evidence, not performer names."""
     title = clean(item.get("title", ""))
@@ -2668,6 +2691,21 @@ def main():
             if not pick["url"]:
                 print("FINAL PUBLICATION GUARD: no verified destination:", pick.get("title"))
                 continue
+            # A working URL and date do not establish theatre eligibility.
+            try:
+                format_response = requests.get(schedule_url, headers=HEADERS, timeout=12)
+                format_response.raise_for_status()
+                format_soup = BeautifulSoup(format_response.text, "html.parser")
+                format_root = format_soup.select_one("main, article, [role=main]") or format_soup
+                format_text = clean(format_root.get_text(" ", strip=True))
+            except Exception as exc:
+                print("FINAL THEATRE GUARD: official format lookup failed:", pick.get("title"), str(exc)[:180])
+                continue
+            format_reason = theatrical_eligibility_reason(pick, format_text)
+            if not format_reason:
+                print("FINAL THEATRE GUARD: no affirmative eligible theatre format:", pick.get("title"))
+                continue
+            print("FINAL THEATRE GUARD: confirmed", pick.get("title"), format_reason)
             pick["producer_url"] = schedule_url
             pick["ticket_url"] = pick["url"] if is_ticketing_host(urlparse(pick["url"]).netloc) else ""
             print("LINK RESOLUTION: verified destination=", pick["url"])
