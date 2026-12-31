@@ -2082,15 +2082,19 @@ def theatrical_eligibility_reason(item, official_text=""):
     text = title + " " + description + " " + clean(official_text)
     if is_excluded_event(item):
         return ""
-    if re.search(r"\b(?:concert|jazz|orchestra|chorale|choir|symphony|music session|music monday|music night|release show|album release|viewing party|screening|movie|yoga|afternoon tea|dance night|square dance|fundraiser comedy show|stand[ -]?up)\b", title, re.I):
+    # Stand-up and comedy lineups are not theatre, even when advertised as
+    # a comedy show or hosted by a venue with a stage.
+    non_theatre = r"\b(?:concert|jazz|orchestra|chorale|choir|symphony|music session|music monday|music night|release show|album release|viewing party|screening|movie|yoga|afternoon tea|dance night|square dance|fundraiser comedy show|stand[ -]?up|open[ -]?mic|comedy (?:showcase|club|lineup|night|open mic|roast|fundraiser)|comics? roasting|featuring (?:comics|comedians)|stand[ -]?up comedians?|comedy roast)\b"
+    if re.search(non_theatre, text, re.I):
         return ""
     patterns = [
         r"\b(?:stage|staged|theatrical|theatre|theater)\s+(?:production|play|adaptation|performance|reading|premiere|version)\b",
-        r"\b(?:a|an|the|original|new|full[- ]length|one[- ]act|two[- ]act|one[- ]person|solo|immersive)\s+(?:musical|play|drama|comedy|farce|monologue)\b",
+        r"\b(?:a|an|the|original|new|full[- ]length|one[- ]act|two[- ]act|one[- ]person|solo|immersive)\s+(?:musical|play|drama|farce|monologue)\b",
         r"\b(?:musical theatre|musical theater|stage play|straight play|staged reading|dramatic reading|sketch comedy|improv(?:ised|isation|ization)?|theatresports|theater sports)\b",
-        r"\b(?:cast of|cast includes|directed by|onstage|on stage)\b",
-        r"\b(?:performs?|presents?|starring)\s+.{1,100}\b(?:musical|play|comedy|drama|farce|adaptation|monologue)\b",
-        r"\b(?:comedy|drama|musical|theatre|theater|play|sketch|improv)\s+(?:production|show|performance|troupe)\b",
+        r"\b(?:a|an|the|original|new|full[- ]length|one[- ]act|two[- ]act|one[- ]person)\s+comedy\s+(?:play|production)\b",
+        r"\b(?:cast of|cast includes|onstage|on stage)\b",
+        r"\b(?:performs?|presents?|starring)\s+.{1,100}\b(?:musical|play|drama|farce|adaptation|monologue)\b",
+        r"\b(?:drama|musical|theatre|theater|play|sketch|improv)\s+(?:production|show|performance|troupe)\b",
     ]
     for pattern in patterns:
         if re.search(pattern, text, re.I):
