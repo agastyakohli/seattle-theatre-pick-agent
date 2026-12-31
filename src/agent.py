@@ -2654,8 +2654,8 @@ def main():
     if candidates:
         # Prefer locally affirmative leads without excluding sparse theatre listings.
         candidates.sort(key=lambda p: (not bool(theatrical_eligibility_reason(p)),
-            p.get("source_priority", 3),
             p.get("run_end_date") or "9999-12-31",
+            p.get("source_priority", 3),
             1 if producer_is_presenter(p) else 0,
             p["title"].casefold(), p.get("venue", "").casefold()))
         selected_verified = False
