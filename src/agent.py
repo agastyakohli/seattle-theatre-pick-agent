@@ -2620,6 +2620,7 @@ def main():
             p.get("run_end_date") or "9999-12-31",
             1 if producer_is_presenter(p) else 0, p.get("source_priority", 3),
             p["title"].casefold(), p.get("venue", "").casefold()))
+        selected_verified = False
         checked = 0
         max_candidate_checks = 30
         for pick in candidates:
@@ -2746,12 +2747,13 @@ def main():
             pick["producer_url"] = schedule_url
             pick["ticket_url"] = pick["url"] if is_ticketing_host(urlparse(pick["url"]).netloc) else ""
             print("LINK RESOLUTION: verified destination=", pick["url"])
+            selected_verified = True
             break
         else:
             print("No candidate has a verified publication link within the candidate loop. No post will be published.")
             productions_path.write_text(json.dumps(productions, indent=2, ensure_ascii=False) + "\n")
             return
-        if not schedule_ok or not pick.get("url") or not format_reason:
+        if not selected_verified:
             print("FINAL PUBLICATION GUARD: no fully verified candidate. No post will be published.")
             return
         description = clean(pick.get("description")) or ("A live theatre production from " + clean(pick.get("producer") or "a local theatre company") + ".")
