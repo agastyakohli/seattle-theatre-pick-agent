@@ -1798,6 +1798,24 @@ def verify_discovery_schedule(item):
         return []
     aggregator_soup = BeautifulSoup(aggregator.text, "html.parser")
     aggregator_host = urlparse(aggregator.url).netloc.casefold()
+    # A directory/index URL can be shared by many unrelated listings. Never
+    # harvest its links for a production unless the fetched page itself names
+    # this production; otherwise every card can inherit the same first ticket
+    # or producer URL (the Latitude/Eventbrite cross-association seen in logs).
+    title_words = {w for w in re.findall(r"[a-z0-9]+", clean(item.get("title")).casefold())
+                   if len(w) > 2 and w not in {"the", "and", "for", "from"}}
+    aggregator_title = clean(aggregator_soup.title.get_text(" ", strip=True) if aggregator_soup.title else "")
+    aggregator_headings = " ".join(clean(x.get_text(" ", strip=True))
+                                   for x in aggregator_soup.select("h1, h2, h3")[:8])
+    aggregator_visible = clean(aggregator_title + " " + aggregator_headings).casefold()
+    aggregator_words = set(re.findall(r"[a-z0-9]+", aggregator_visible))
+    title_match = len(title_words & aggregator_words) / max(1, len(title_words))
+    title_phrase = re.sub(r"[^a-z0-9]+", " ", clean(item.get("title")).casefold()).strip()
+    heading_phrase = re.sub(r"[^a-z0-9]+", " ", aggregator_visible)
+    if not title_words or (title_match < 0.6 and title_phrase not in heading_phrase):
+        print("SCHEDULE VERIFY SKIP: listing page is not production-specific for",
+              clean(item.get("title")), "| page:", aggregator.url)
+        return []
     # Restrict discovery to production content, not global navigation/footer
     # links such as BroadwayWorld's "Chat" link to forum.broadwayworld.com.
     content_root = aggregator_soup.select_one("main, article, #content, .content")
@@ -1842,6 +1860,21 @@ def verify_discovery_schedule(item):
     if producer_response and "villagetheatre.org" in urlparse(producer_response.url).netloc.casefold():
         return verify_village_theatre_schedule(item, producer_response.url)
     primary_soup = BeautifulSoup(primary_response.text, "html.parser")
+    # A link labelled "tickets" is not enough: the destination must identify
+    # the same production before its dates can be used as independent evidence.
+    primary_title = clean(primary_soup.title.get_text(" ", strip=True) if primary_soup.title else "")
+    primary_headings = " ".join(clean(x.get_text(" ", strip=True))
+                                for x in primary_soup.select("h1, h2, h3")[:8])
+    primary_words = set(re.findall(r"[a-z0-9]+", clean(primary_title + " " + primary_headings).casefold()))
+    title_words = {w for w in re.findall(r"[a-z0-9]+", clean(item.get("title")).casefold())
+                   if len(w) > 2 and w not in {"the", "and", "for", "from"}}
+    primary_overlap = len(title_words & primary_words) / max(1, len(title_words))
+    title_phrase = re.sub(r"[^a-z0-9]+", " ", clean(item.get("title")).casefold()).strip()
+    primary_phrase = re.sub(r"[^a-z0-9]+", " ", clean(primary_title + " " + primary_headings).casefold())
+    if not title_words or (primary_overlap < 0.6 and title_phrase not in primary_phrase):
+        print("SCHEDULE VERIFY SKIP: destination does not identify", clean(item.get("title")),
+              "| page:", primary_response.url)
+        return []
     schedule_terms = ("performance dates", "full list", "calendar", "view dates", "select a date", "get tickets", "buy tickets")
     schedule_links = [(label, href) for label, href in links_from(primary_soup, primary_response.url)
                       if any(term in label for term in schedule_terms)]
@@ -2482,10 +2515,14 @@ def main():
     verified_leads = 0
     discovery_leads.sort(key=lambda item: (
         0 if item.get("source") == "Village Theatre See a Show" else 1,
+        item.get("source_priority", 3),
         item.get("run_end_date") or "9999-12-31",
-        item.get("run_start_date") or "9999-12-31"))
+        item.get("run_start_date") or "9999-12-31",
+        clean(item.get("title")).casefold()))
     verified_discovery_ids = set()
-    for lead in discovery_leads[:40]:
+    # Keep discovery bounded, but prioritize first-party/high-quality sources
+    # before broad aggregators so noisy directory leads cannot crowd them out.
+    for lead in discovery_leads[:50]:
         occurrences = verify_discovery_schedule(lead)
         if occurrences:
             lead["performance_dates"] = sorted({x["date"] for x in occurrences})
@@ -2502,7 +2539,7 @@ def main():
             lead["start_date"] = None
             lead["end_date"] = None
             lead["performance_occurrences"] = []
-    print("DISCOVERY SCHEDULE SUMMARY:", min(40, len(discovery_leads)), "of", len(discovery_leads), "leads checked;",
+    print("DISCOVERY SCHEDULE SUMMARY:", min(50, len(discovery_leads)), "of", len(discovery_leads), "leads checked;",
           verified_leads, "productions with explicit dates verified")
     # Repair legacy records where TPS was incorrectly treated as the producer.
     for prior in productions:
@@ -2617,12 +2654,15 @@ def main():
     if candidates:
         # Prefer locally affirmative leads without excluding sparse theatre listings.
         candidates.sort(key=lambda p: (not bool(theatrical_eligibility_reason(p)),
+            p.get("source_priority", 3),
             p.get("run_end_date") or "9999-12-31",
-            1 if producer_is_presenter(p) else 0, p.get("source_priority", 3),
+            1 if producer_is_presenter(p) else 0,
             p["title"].casefold(), p.get("venue", "").casefold()))
         selected_verified = False
         checked = 0
-        max_candidate_checks = 30
+        # Do not let low-confidence NYE/community-event leads exhaust the
+        # final independent verification budget before theatre-source leads.
+        max_candidate_checks = 60
         for pick in candidates:
             if obvious_non_theatre(pick):
                 print("EARLY THEATRE GUARD: rejected obvious non-theatre:", pick.get("title"))
