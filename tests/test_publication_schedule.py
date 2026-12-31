@@ -98,3 +98,26 @@ class TheatricalEligibilityTests(unittest.TestCase):
     def test_official_evidence_can_establish_format(self):
         self.assertTrue(theatrical_eligibility_reason({"title":"A Mystery","description":""}, "A new theatrical production directed by Jane Doe"))
         self.assertFalse(theatrical_eligibility_reason({"title":"A Mystery","description":""}, "Live entertainment tonight"))
+
+    def test_standup_showcases_rejected(self):
+        cases = [
+            ("New Year, Who Dis? Comedy Showcase", "A comedy showcase at Laughs Comedy Club, with comics roasting the past year and ringing in the new one a day early."),
+            ("A Night with Nate Fundraiser Comedy Show", "An evening of comedy"),
+            ("Friday Comedy Night", "Live comedy performance"),
+            ("An Evening of Comedy", "A comedy show directed by Jane Doe"),
+            ("The Big Laugh", "Stand-up comedians perform tonight"),
+            ("Open Mic", "A comedy production featuring local comedians"),
+        ]
+        for title, description in cases:
+            with self.subTest(title=title):
+                self.assertFalse(theatrical_eligibility_reason({"title":title,"description":description}, "Comedy show and live performance directed by Jane Doe"))
+
+    def test_generic_comedy_is_not_affirmative_evidence(self):
+        for description in ["A comedy show", "A comedy performance", "A show directed by Jane Doe", "A comedy production"]:
+            with self.subTest(description=description):
+                self.assertFalse(theatrical_eligibility_reason({"title":"An Evening","description":description}))
+
+    def test_theatrical_comedy_remains_eligible(self):
+        for description in ["An original comedy play", "A sketch comedy show", "An improvised comedy show", "A theatrical comedy production", "A staged comedy play"]:
+            with self.subTest(description=description):
+                self.assertTrue(theatrical_eligibility_reason({"title":"An Evening","description":description}))
