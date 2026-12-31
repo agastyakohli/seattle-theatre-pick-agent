@@ -2075,6 +2075,18 @@ def is_excluded_event(item):
     return any(term.casefold() in title for term in CFG.get("exclude_title_terms", []))
 
 
+def obvious_non_theatre(item):
+    """Cheap title-only rejection before any candidate-specific network work."""
+    title = clean(item.get("title", ""))
+    return bool(re.search(
+        r"\b(?:rave|club night|countdown club night|dance party|listening party|"
+        r"viewing party|screening|movie|cinema|film screening|yoga|auction|"
+        r"soirée|soiree|new year'?s eve party|nye party|midnight kiss|"
+        r"stand[ -]?up|open[ -]?mic|comedy (?:showcase|club|lineup|night|roast)|"
+        r"concert|jazz|orchestra|chorale|choir|symphony|album release|release show)\b",
+        title, re.I))
+
+
 def theatrical_eligibility_reason(item, official_text=""):
     """Fail closed unless affirmative evidence identifies an eligible staged format."""
     title = clean(item.get("title", ""))
@@ -2603,7 +2615,21 @@ def main():
     if not candidates:
         print("No validated future production found. No post will be published.")
     if candidates:
+        # Prefer locally affirmative leads without excluding sparse theatre listings.
+        candidates.sort(key=lambda p: (not bool(theatrical_eligibility_reason(p)),
+            p.get("run_end_date") or "9999-12-31",
+            1 if producer_is_presenter(p) else 0, p.get("source_priority", 3),
+            p["title"].casefold(), p.get("venue", "").casefold()))
+        checked = 0
+        max_candidate_checks = 30
         for pick in candidates:
+            if obvious_non_theatre(pick):
+                print("EARLY THEATRE GUARD: rejected obvious non-theatre:", pick.get("title"))
+                continue
+            if checked >= max_candidate_checks:
+                print("FINAL PUBLICATION GUARD: candidate verification budget exhausted:", checked)
+                break
+            checked += 1
             # Last-chance publication guard: selection and publishing must share
             # the same theatre-scope rules, even if a future code path adds a
             # candidate without passing through the normal inventory filter.
@@ -2648,7 +2674,13 @@ def main():
                 for destination in (producer_url, ticket_url, occurrence_url):
                     if destination and destination not in resolved:
                         resolved.append(destination)
-            discovered = discover_official_show_page(pick)
+            # Existing official links are checked first. Avoid an external search
+            # when a producer-specific destination is already available.
+            known_hosts = {"showout.ai", "theatrepugetsound.org", "nwtheatre.org",
+                           "broadwayworld.com", "teentix.org", "eventbrite.com"}
+            has_official = any(urlparse(u).netloc.casefold().removeprefix("www.") not in known_hosts | calendar_hosts
+                               and not is_ticketing_host(urlparse(u).netloc) for u in resolved)
+            discovered = "" if has_official else discover_official_show_page(pick)
             if discovered and discovered not in resolved:
                 resolved.insert(0, discovered)
             # An aggregator occurrence is only a lead.  A production-specific
@@ -2716,8 +2748,11 @@ def main():
             print("LINK RESOLUTION: verified destination=", pick["url"])
             break
         else:
-            print("No candidate has a verified publication link. No post will be published.")
+            print("No candidate has a verified publication link within the candidate loop. No post will be published.")
             productions_path.write_text(json.dumps(productions, indent=2, ensure_ascii=False) + "\n")
+            return
+        if not schedule_ok or not pick.get("url") or not format_reason:
+            print("FINAL PUBLICATION GUARD: no fully verified candidate. No post will be published.")
             return
         description = clean(pick.get("description")) or ("A live theatre production from " + clean(pick.get("producer") or "a local theatre company") + ".")
         # Eventbrite-generated snippets can describe an unrelated dated occurrence.
