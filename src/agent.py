@@ -970,16 +970,9 @@ def showout_link_matches_title(anchor, href, title):
     url_words = title_tokens(urlparse(href).path.replace("-", " ").replace("_", " "))
     label_words = title_tokens(anchor.get_text(" ", strip=True))
     best = len(wanted & (url_words | label_words)) / len(wanted)
-    node = anchor
-    for _ in range(4):
-        node = node.parent if node else None
-        if not node:
-            break
-        context = clean(node.get_text(" ", strip=True))
-        if len(context) > 1200:
-            continue
-        context_words = title_tokens(context)
-        best = max(best, len(wanted & context_words) / len(wanted))
+    # Do not use surrounding card text as evidence: calendars often place
+    # unrelated global ticket links beside an event title. The destination or
+    # the anchor label itself must identify the production.
     return best >= 0.5
 
 
