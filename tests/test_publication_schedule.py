@@ -96,6 +96,8 @@ class TheatricalEligibilityTests(unittest.TestCase):
             ("Gingerbread Afternoon Tea", "A holiday experience"),
             ("Baby Sitters Club Party", "Community gathering"),
             ("Kareem Kandi World Orchestra", "Live music"),
+            ("Cabaret Roulette", "Cabaret performers improvise dance, song, and vaudeville acts based on a wheel."),
+            ("An Evening of Variety", "Cabaret performers improvise scenes and songs."),
         ]:
             with self.subTest(title=title):
                 self.assertFalse(theatrical_eligibility_reason({"title":title,"description":description}))
@@ -109,6 +111,9 @@ class TheatricalEligibilityTests(unittest.TestCase):
             ("Once", "A musical about an Irish musician"),
             ("An Evening", "A staged reading"),
             ("The Mystery", "An immersive play"),
+            ("ShotProv", "An improvised comedy show"),
+            ("Seattle Theatresports", "Long-form improv"),
+            ("Fa la la", "An improvised musical"),
         ]:
             with self.subTest(title=title):
                 self.assertTrue(theatrical_eligibility_reason({"title":title,"description":description}))
@@ -134,6 +139,12 @@ class TheatricalEligibilityTests(unittest.TestCase):
         for description in ["A comedy show", "A comedy performance", "A show directed by Jane Doe", "A comedy production"]:
             with self.subTest(description=description):
                 self.assertFalse(theatrical_eligibility_reason({"title":"An Evening","description":description}))
+
+    def test_generic_improvising_is_not_improv_theatre_evidence(self):
+        self.assertFalse(theatrical_eligibility_reason({
+            "title": "Cabaret Roulette",
+            "description": "Cabaret performers improvise dance, song, and vaudeville acts."
+        }))
 
     def test_theatrical_comedy_remains_eligible(self):
         for description in ["An original comedy play", "A sketch comedy show", "An improvised comedy show", "A theatrical comedy production", "A staged comedy play"]:
