@@ -2148,18 +2148,20 @@ def theatrical_eligibility_reason(item, official_text=""):
         return ""
     # Stand-up and comedy lineups are not theatre, even when advertised as
     # a comedy show or hosted by a venue with a stage.
-    non_theatre = r"\b(?:concert|jazz|orchestra|chorale|choir|symphony|music session|music monday|music night|release show|album release|viewing party|screening|movie|yoga|afternoon tea|dance night|square dance|fundraiser comedy show|stand[ -]?up|open[ -]?mic|comedy (?:showcase|club|lineup|night|open mic|roast|fundraiser)|comics? roasting|featuring (?:comics|comedians)|stand[ -]?up comedians?|comedy roast)\b"
+    # Cabaret/variety nights are not within the page's theatre-pick remit.
+    # Crucially, "performers improvise" is not evidence of an improv production.
+    non_theatre = r"\b(?:cabaret|variety night|concert|jazz|orchestra|chorale|choir|symphony|music session|music monday|music night|release show|album release|viewing party|screening|movie|yoga|afternoon tea|dance night|square dance|fundraiser comedy show|stand[ -]?up|open[ -]?mic|comedy (?:showcase|club|lineup|night|open mic|roast|fundraiser)|comics? roasting|featuring (?:comics|comedians)|stand[ -]?up comedians?|comedy roast)\b"
     if re.search(non_theatre, text, re.I):
         return ""
     patterns = [
         r"\b(?:stage|staged|theatrical|theatre|theater)\s+(?:production|play|adaptation|performance|reading|premiere|version)\b",
         r"\b(?:a|an|the|original|new|full[- ]length|one[- ]act|two[- ]act|one[- ]person|solo|immersive)\s+(?:musical|play|drama|farce|monologue)\b",
-        r"\b(?:musical theatre|musical theater|stage play|straight play|staged reading|dramatic reading|sketch comedy|improv(?:ised|isation|ization)?|theatresports|theater sports)\b",
+        r"\b(?:musical theatre|musical theater|stage play|straight play|staged reading|dramatic reading|sketch comedy|long[- ]form improv|short[- ]form improv|improv(?:ised|isational|isational|ization)? (?:comedy )?(?:show|production|performance|troupe)|improvised musical|improvisational comedy|theatresports|theater sports)\b",
         r"\b(?:a|an|the|original|new|full[- ]length|one[- ]act|two[- ]act|one[- ]person)\s+comedy\s+play\b",
         r"\b(?:theatrical|theatre|theater|stage|staged)\s+comedy\s+(?:play|production|performance)\b",
         r"\b(?:cast of|cast includes|onstage|on stage)\b",
         r"\b(?:performs?|presents?|starring)\s+.{1,100}\b(?:musical|play|drama|farce|adaptation|monologue)\b",
-        r"\b(?:drama|musical|theatre|theater|play|sketch|improv)\s+(?:production|show|performance|troupe)\b",
+        r"\b(?:drama|musical|theatre|theater|play|sketch)\s+(?:production|show|performance|troupe)\b",
     ]
     for pattern in patterns:
         if re.search(pattern, text, re.I):
