@@ -2,7 +2,8 @@ import unittest
 from datetime import date
 from unittest.mock import Mock, patch
 
-from src.agent import official_schedule_dates, music_event_exclusion_reason, theatrical_eligibility_reason
+from bs4 import BeautifulSoup
+from src.agent import official_schedule_dates, music_event_exclusion_reason, theatrical_eligibility_reason, showout_link_matches_title
 
 
 class OfficialScheduleTests(unittest.TestCase):
@@ -46,6 +47,23 @@ class OfficialScheduleTests(unittest.TestCase):
     def test_explicit_different_day_does_not_verify_today(self):
         dates, _ = self.check("Saturday, December 26, 2026 at 2:00 PM")
         self.assertEqual(dates, {"2026-12-26"})
+
+
+class ShowoutLinkAssociationTests(unittest.TestCase):
+    def test_unrelated_eventbrite_link_is_rejected(self):
+        soup = BeautifulSoup('<div><h2>A Klingon Christmas Carol</h2><a href="https://www.eventbrite.com/e/seattle-theatresports-2026-tickets-123">Get tickets</a></div>', "html.parser")
+        anchor = soup.find("a")
+        self.assertFalse(showout_link_matches_title(anchor, anchor["href"], "A Klingon Christmas Carol"))
+
+    def test_matching_event_link_is_accepted(self):
+        soup = BeautifulSoup('<div><h2>Seattle Theatresports New Year\'s Eve Party</h2><a href="https://www.eventbrite.com/e/seattle-theatresports-new-years-eve-123">Get tickets</a></div>', "html.parser")
+        anchor = soup.find("a")
+        self.assertTrue(showout_link_matches_title(anchor, anchor["href"], "Seattle Theatresports New Year’s Eve Party"))
+
+    def test_shared_generic_ticket_button_without_matching_context_is_rejected(self):
+        soup = BeautifulSoup('<div><h2>A Klingon Christmas Carol</h2></div><footer><a href="https://www.eventbrite.com/e/seattle-theatresports-2026-123">Get tickets</a></footer>', "html.parser")
+        anchor = soup.find("a")
+        self.assertFalse(showout_link_matches_title(anchor, anchor["href"], "A Klingon Christmas Carol"))
 
 
 if __name__ == "__main__":
