@@ -7837,7 +7837,7 @@
       "2027-06-06"
     ],
     "run_start_date": "2027-03-23",
-    "run_end_date": "2026-03-08",
+    "run_end_date": "2027-06-06",
     "venue": "",
     "producer": "Village Theatre",
     "description": "",
@@ -12429,7 +12429,7 @@
   {
     "title": "Garden d’Lights",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-30",
+    "end_date": "2027-01-01",
     "performance_dates": [
       "2026-12-15",
       "2026-12-16",
@@ -12445,13 +12445,14 @@
       "2026-12-27",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2027-01-01"
     ],
     "venue": "Bellevue Botanical Garden — Garden Grounds",
     "producer": "",
     "description": "The Bellevue Botanical Garden is filled with over half a million lights shaped like plants, flowers, birds, animals, and waterfalls. It's a holiday…",
     "url": "https://bellevuebotanical.org/garden-dlights/",
-    "event_url": "https://showout.ai/events/garden-dlights-bellevue-botanical-garden-2026-12-30-153110",
+    "event_url": "https://showout.ai/events/garden-dlights-bellevue-botanical-garden-2027-01-01-153112",
     "producer_url": "",
     "ticket_url": "https://bellevuebotanical.org/garden-dlights/",
     "producer_type": "aggregator",
@@ -12517,6 +12518,10 @@
       {
         "date": "2026-12-30",
         "event_url": "https://showout.ai/events/garden-dlights-bellevue-botanical-garden-2026-12-30-153110"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/garden-dlights-bellevue-botanical-garden-2027-01-01-153112"
       }
     ],
     "sources": [
@@ -12845,7 +12850,7 @@
   {
     "title": "Fauntleroy Church Festival of Trees 2026",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-30",
+    "end_date": "2027-01-01",
     "performance_dates": [
       "2026-12-15",
       "2026-12-16",
@@ -12854,13 +12859,14 @@
       "2026-12-20",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-30"
+      "2026-12-30",
+      "2027-01-01"
     ],
     "venue": "Fauntleroy Church",
     "producer": "Fauntleroy Church",
     "description": "Uniquely decorated trees are on display at Fauntleroy Church. Bring nonperishable food donations to vote for your favorite.",
-    "url": "https://showout.ai/events/fauntleroy-church-festival-of-trees-2026-2026-12-30-300575",
-    "event_url": "https://showout.ai/events/fauntleroy-church-festival-of-trees-2026-2026-12-30-300575",
+    "url": "https://showout.ai/events/fauntleroy-church-festival-of-trees-2026-2027-01-01-255731",
+    "event_url": "https://showout.ai/events/fauntleroy-church-festival-of-trees-2026-2027-01-01-255731",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -12898,6 +12904,10 @@
       {
         "date": "2026-12-30",
         "event_url": "https://showout.ai/events/fauntleroy-church-festival-of-trees-2026-2026-12-30-300575"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/fauntleroy-church-festival-of-trees-2026-2027-01-01-255731"
       }
     ],
     "sources": [
@@ -13060,7 +13070,7 @@
   {
     "title": "Fantasy Lights",
     "start_date": "2026-12-15",
-    "end_date": "2026-12-30",
+    "end_date": "2027-01-01",
     "performance_dates": [
       "2026-12-15",
       "2026-12-16",
@@ -13077,13 +13087,14 @@
       "2026-12-27",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2027-01-01"
     ],
     "venue": "Spanaway Park",
     "producer": "",
     "description": "Fantasy Lights at Spanaway Park is a holiday drive-through display with nearly 300 elaborate displays and thousands of lights along a 2-mile route by…",
     "url": "https://www.co.pierce.wa.us/1253/Fantasy-Lights",
-    "event_url": "https://showout.ai/events/fantasy-lights-spanaway-park-2026-12-30-207042",
+    "event_url": "https://showout.ai/events/fantasy-lights-spanaway-park-2027-01-01-207044",
     "producer_url": "",
     "ticket_url": "https://www.co.pierce.wa.us/1253/Fantasy-Lights",
     "producer_type": "aggregator",
@@ -13153,6 +13164,10 @@
       {
         "date": "2026-12-30",
         "event_url": "https://showout.ai/events/fantasy-lights-spanaway-park-2026-12-30-207042"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/fantasy-lights-spanaway-park-2027-01-01-207044"
       }
     ],
     "sources": [
@@ -15839,7 +15854,7 @@
   {
     "title": "Woodland Park Zoo Afternoon Tea in the Garden",
     "start_date": "2027-01-09",
-    "end_date": "2027-07-09",
+    "end_date": "2027-08-09",
     "performance_dates": [
       "2027-01-09",
       "2027-02-09",
@@ -15847,13 +15862,14 @@
       "2027-04-09",
       "2027-05-09",
       "2027-06-09",
-      "2027-07-09"
+      "2027-07-09",
+      "2027-08-09"
     ],
     "venue": "Woodland Park Zoo",
     "producer": "",
     "description": "An afternoon tea on the Pollinator Patio at Woodland Park Zoo, with tiered trays of tea sandwiches, petit fours, and scones. Guests 21 and older get a…",
-    "url": "https://showout.ai/events/woodland-park-zoo-afternoon-tea-in-the-garden-woodland-park-zoo-2027-07-09-369826",
-    "event_url": "https://showout.ai/events/woodland-park-zoo-afternoon-tea-in-the-garden-woodland-park-zoo-2027-07-09-369826",
+    "url": "https://showout.ai/events/woodland-park-zoo-afternoon-tea-in-the-garden-woodland-park-zoo-2027-08-09-371910",
+    "event_url": "https://showout.ai/events/woodland-park-zoo-afternoon-tea-in-the-garden-woodland-park-zoo-2027-08-09-371910",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -15887,6 +15903,10 @@
       {
         "date": "2027-07-09",
         "event_url": "https://showout.ai/events/woodland-park-zoo-afternoon-tea-in-the-garden-woodland-park-zoo-2027-07-09-369826"
+      },
+      {
+        "date": "2027-08-09",
+        "event_url": "https://showout.ai/events/woodland-park-zoo-afternoon-tea-in-the-garden-woodland-park-zoo-2027-08-09-371910"
       }
     ],
     "sources": [
@@ -21585,20 +21605,21 @@
   {
     "title": "Slover Family Lights",
     "start_date": "2026-12-17",
-    "end_date": "2026-12-29",
+    "end_date": "2027-01-01",
     "performance_dates": [
       "2026-12-17",
       "2026-12-18",
       "2026-12-20",
       "2026-12-22",
       "2026-12-26",
-      "2026-12-29"
+      "2026-12-29",
+      "2027-01-01"
     ],
     "venue": "Slover Family Lights",
     "producer": "",
     "description": "Slover Family Lights — Family & Kids, Slover Family Lights, Thursday, December 17, 2026.",
-    "url": "https://showout.ai/events/slover-family-lights-slover-family-lights-2026-12-29-349481",
-    "event_url": "https://showout.ai/events/slover-family-lights-slover-family-lights-2026-12-29-349481",
+    "url": "https://showout.ai/events/slover-family-lights-slover-family-lights-2027-01-01-351657",
+    "event_url": "https://showout.ai/events/slover-family-lights-slover-family-lights-2027-01-01-351657",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -21628,6 +21649,10 @@
       {
         "date": "2026-12-29",
         "event_url": "https://showout.ai/events/slover-family-lights-slover-family-lights-2026-12-29-349481"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/slover-family-lights-slover-family-lights-2027-01-01-351657"
       }
     ],
     "sources": [
@@ -25208,16 +25233,17 @@
   {
     "title": "Sri Mahalakshmi Abhishekam",
     "start_date": "2026-12-18",
-    "end_date": "2026-12-25",
+    "end_date": "2027-01-01",
     "performance_dates": [
       "2026-12-18",
-      "2026-12-25"
+      "2026-12-25",
+      "2027-01-01"
     ],
     "venue": "Hindu Temple & Cultural Center",
     "producer": "",
     "description": "Sri Mahalakshmi Abhishekam — Community & Social, Hindu Temple & Cultural Center, Friday, December 18, 2026.",
-    "url": "https://showout.ai/events/sri-mahalakshmi-abhishekam-hindu-temple-and-cultural-center-2026-12-25-358740",
-    "event_url": "https://showout.ai/events/sri-mahalakshmi-abhishekam-hindu-temple-and-cultural-center-2026-12-25-358740",
+    "url": "https://showout.ai/events/sri-mahalakshmi-abhishekam-hindu-temple-and-cultural-center-2027-01-01-372391",
+    "event_url": "https://showout.ai/events/sri-mahalakshmi-abhishekam-hindu-temple-and-cultural-center-2027-01-01-372391",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -25231,6 +25257,10 @@
       {
         "date": "2026-12-25",
         "event_url": "https://showout.ai/events/sri-mahalakshmi-abhishekam-hindu-temple-and-cultural-center-2026-12-25-358740"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/sri-mahalakshmi-abhishekam-hindu-temple-and-cultural-center-2027-01-01-372391"
       }
     ],
     "sources": [
@@ -26125,18 +26155,19 @@
   {
     "title": "Christmas Candlelight Yoga Experience",
     "start_date": "2026-12-18",
-    "end_date": "2026-12-25",
+    "end_date": "2027-01-01",
     "performance_dates": [
       "2026-12-18",
-      "2026-12-25"
+      "2026-12-25",
+      "2027-01-01"
     ],
     "venue": "Whim W'Him Contemporary Dance Center",
     "producer": "",
     "description": "A candlelit yoga session with gentle movement and meditation at Whim W'Him Contemporary Dance Center, open to all levels for a cozy holiday atmosphere.",
-    "url": "https://www.eventbrite.com/e/christmas-candlelight-yoga-experience-tickets-2004468982686",
-    "event_url": "https://showout.ai/events/christmas-candlelight-yoga-experience-whim-whim-contemporary-dance-center-2026-12-25-347028",
+    "url": "https://www.eventbrite.com/e/christmas-candlelight-yoga-experience-tickets-2004468983689",
+    "event_url": "https://showout.ai/events/christmas-candlelight-yoga-experience-whim-whim-contemporary-dance-center-2027-01-01-366609",
     "producer_url": "",
-    "ticket_url": "https://www.eventbrite.com/e/christmas-candlelight-yoga-experience-tickets-2004468982686",
+    "ticket_url": "https://www.eventbrite.com/e/christmas-candlelight-yoga-experience-tickets-2004468983689",
     "producer_type": "aggregator",
     "source_priority": 2,
     "id": "0ade75b9278cf70d",
@@ -26148,6 +26179,10 @@
       {
         "date": "2026-12-25",
         "event_url": "https://showout.ai/events/christmas-candlelight-yoga-experience-whim-whim-contemporary-dance-center-2026-12-25-347028"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/christmas-candlelight-yoga-experience-whim-whim-contemporary-dance-center-2027-01-01-366609"
       }
     ],
     "sources": [
@@ -26871,20 +26906,21 @@
   {
     "title": "Improv Happy Hour",
     "start_date": "2026-12-18",
-    "end_date": "2026-12-27",
+    "end_date": "2027-01-01",
     "performance_dates": [
       "2026-12-18",
       "2026-12-20",
       "2026-12-26",
-      "2026-12-27"
+      "2026-12-27",
+      "2027-01-01"
     ],
     "venue": "Unexpected Productions Improv Comedy at Pike Place Market",
     "producer": "",
     "description": "Improv Happy Hour at Unexpected Productions Improv Comedy at Pike Place Market features performers turning audience suggestions into scenes, from movie…",
-    "url": "https://www.eventbrite.com/e/1977544308260?aff=oddtdtcreator",
-    "event_url": "https://showout.ai/events/improv-happy-hour-unexpected-productions-improv-comedy-at-pike-place-market-2026-12-27-305722",
+    "url": "https://www.pikeplacemarket.org/events-calendar/improv-happy-hour-2/",
+    "event_url": "https://showout.ai/events/improv-happy-hour-unexpected-productions-improv-comedy-at-pike-place-market-2027-01-01-378070",
     "producer_url": "",
-    "ticket_url": "https://www.eventbrite.com/e/1977544308260?aff=oddtdtcreator",
+    "ticket_url": "https://www.pikeplacemarket.org/events-calendar/improv-happy-hour-2/",
     "producer_type": "aggregator",
     "source_priority": 2,
     "id": "b98536eab8ca9463",
@@ -26904,6 +26940,10 @@
       {
         "date": "2026-12-27",
         "event_url": "https://showout.ai/events/improv-happy-hour-unexpected-productions-improv-comedy-at-pike-place-market-2026-12-27-305722"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/improv-happy-hour-unexpected-productions-improv-comedy-at-pike-place-market-2027-01-01-378070"
       }
     ],
     "sources": [
@@ -27469,16 +27509,17 @@
   {
     "title": "Barbie World Y2K Drag Show",
     "start_date": "2026-12-18",
-    "end_date": "2026-12-25",
+    "end_date": "2027-01-01",
     "performance_dates": [
       "2026-12-18",
-      "2026-12-25"
+      "2026-12-25",
+      "2027-01-01"
     ],
     "venue": "Julia's on Broadway - Le Faux Seattle",
-    "producer": "",
-    "description": "Barbie World Y2K Drag Show — Nightlife, Julia's on Broadway - Le Faux Seattle, Friday, December 18, 2026.",
+    "producer": "Julia's on Broadway - Le Faux Seattle",
+    "description": "A Y2K-themed drag show at Julia's on Broadway - Le Faux Seattle, featuring iconic music, costumes, comedy, and dance inspired by Barbie fantasy.",
     "url": "https://www.eventbrite.com/e/barbie-world-y2k-seattle-drag-show-tickets-2002713911220",
-    "event_url": "https://showout.ai/events/barbie-world-y2k-drag-show-julias-on-broadway-le-faux-seattle-2026-12-25-318367",
+    "event_url": "https://showout.ai/events/barbie-world-y2k-drag-show-julias-on-broadway-le-faux-seattle-2027-01-01-318368",
     "producer_url": "",
     "ticket_url": "https://www.eventbrite.com/e/barbie-world-y2k-seattle-drag-show-tickets-2002713911220",
     "producer_type": "aggregator",
@@ -27496,6 +27537,10 @@
       {
         "date": "2026-12-25",
         "event_url": "https://showout.ai/events/barbie-world-y2k-drag-show-julias-on-broadway-le-faux-seattle-2026-12-25-318367"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/barbie-world-y2k-drag-show-julias-on-broadway-le-faux-seattle-2027-01-01-318368"
       }
     ],
     "sources": [
@@ -29216,18 +29261,19 @@
   {
     "title": "Illusions The Drag Queen Show: Drag Queen Dinner Show",
     "start_date": "2026-12-18",
-    "end_date": "2026-12-25",
+    "end_date": "2027-01-01",
     "performance_dates": [
       "2026-12-18",
-      "2026-12-25"
+      "2026-12-25",
+      "2027-01-01"
     ],
     "venue": "Illusions The Drag Queen Show Seattle",
     "producer": "",
     "description": "Illusions the Drag Queen Show Seattle combines burlesque and comedy with celebrity impersonators and drag queen hosts, performing tributes to classic and…",
-    "url": "https://www.eventbrite.com/e/illusions-the-drag-queen-show-seattle-drag-queen-dinner-show-seattle-wa-tickets-1252237107899",
-    "event_url": "https://showout.ai/events/illusions-the-drag-queen-show-drag-queen-dinner-show-illusions-the-drag-queen-show-seattle-2026-12-25-336705",
+    "url": "https://www.eventbrite.com/e/illusions-the-drag-queen-show-seattle-drag-queen-dinner-show-seattle-wa-tickets-1996736289994",
+    "event_url": "https://showout.ai/events/illusions-the-drag-queen-show-drag-queen-dinner-show-illusions-the-drag-queen-show-seattle-2027-01-01-354327",
     "producer_url": "",
-    "ticket_url": "https://www.eventbrite.com/e/illusions-the-drag-queen-show-seattle-drag-queen-dinner-show-seattle-wa-tickets-1252237107899",
+    "ticket_url": "https://www.eventbrite.com/e/illusions-the-drag-queen-show-seattle-drag-queen-dinner-show-seattle-wa-tickets-1996736289994",
     "producer_type": "aggregator",
     "source_priority": 2,
     "id": "cecece60017e7d49",
@@ -29239,6 +29285,10 @@
       {
         "date": "2026-12-25",
         "event_url": "https://showout.ai/events/illusions-the-drag-queen-show-drag-queen-dinner-show-illusions-the-drag-queen-show-seattle-2026-12-25-336705"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/illusions-the-drag-queen-show-drag-queen-dinner-show-illusions-the-drag-queen-show-seattle-2027-01-01-354327"
       }
     ],
     "sources": [
@@ -29866,15 +29916,16 @@
   {
     "title": "Lashes Cabaret! a Free Drag Show!",
     "start_date": "2026-12-18",
-    "end_date": "2026-12-18",
+    "end_date": "2027-01-01",
     "performance_dates": [
-      "2026-12-18"
+      "2026-12-18",
+      "2027-01-01"
     ],
     "venue": "Unicorn",
     "producer": "",
     "description": "Lashes Drag Show happens at Unicorn. Seating is first come first served.",
-    "url": "https://showout.ai/events/lashes-cabaret-a-free-drag-show-unicorn-2026-12-18-161932",
-    "event_url": "https://showout.ai/events/lashes-cabaret-a-free-drag-show-unicorn-2026-12-18-161932",
+    "url": "https://showout.ai/events/lashes-cabaret-a-free-drag-show-unicorn-2027-01-01-374466",
+    "event_url": "https://showout.ai/events/lashes-cabaret-a-free-drag-show-unicorn-2027-01-01-374466",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -29884,6 +29935,10 @@
       {
         "date": "2026-12-18",
         "event_url": "https://showout.ai/events/lashes-cabaret-a-free-drag-show-unicorn-2026-12-18-161932"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/lashes-cabaret-a-free-drag-show-unicorn-2027-01-01-374466"
       }
     ],
     "sources": [
@@ -31203,18 +31258,19 @@
   {
     "title": "Savage Men Male Revue",
     "start_date": "2026-12-18",
-    "end_date": "2026-12-25",
+    "end_date": "2027-01-01",
     "performance_dates": [
       "2026-12-18",
-      "2026-12-25"
+      "2026-12-25",
+      "2027-01-01"
     ],
     "venue": "Savage Men Male Strip Club",
     "producer": "",
     "description": "Savage Men Male Revue — Nightlife, Savage Men Male Strip Club, Friday, December 18, 2026.",
-    "url": "https://www.eventbrite.com/e/savage-men-male-revue-seattle-wa-tickets-1251830301129",
-    "event_url": "https://showout.ai/events/savage-men-male-revue-savage-men-male-strip-club-2026-12-25-336743",
+    "url": "https://www.eventbrite.com/e/savage-men-male-revue-seattle-wa-tickets-1996716142733",
+    "event_url": "https://showout.ai/events/savage-men-male-revue-savage-men-male-strip-club-2027-01-01-354334",
     "producer_url": "",
-    "ticket_url": "https://www.eventbrite.com/e/savage-men-male-revue-seattle-wa-tickets-1251830301129",
+    "ticket_url": "https://www.eventbrite.com/e/savage-men-male-revue-seattle-wa-tickets-1996716142733",
     "producer_type": "aggregator",
     "source_priority": 2,
     "id": "71fcf2edac317149",
@@ -31226,6 +31282,10 @@
       {
         "date": "2026-12-25",
         "event_url": "https://showout.ai/events/savage-men-male-revue-savage-men-male-strip-club-2026-12-25-336743"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/savage-men-male-revue-savage-men-male-strip-club-2027-01-01-354334"
       }
     ],
     "sources": [
@@ -31516,16 +31576,17 @@
   {
     "title": "Salsa and Bachata Dance Party and Classes",
     "start_date": "2026-12-18",
-    "end_date": "2026-12-25",
+    "end_date": "2027-01-01",
     "performance_dates": [
       "2026-12-18",
-      "2026-12-25"
+      "2026-12-25",
+      "2027-01-01"
     ],
     "venue": "LaVida Dance Studio",
     "producer": "",
     "description": "Bachata classes for absolute, advanced beginner, and intermediate levels are followed by salsa classes at the same levels, then a social dance party with…",
-    "url": "https://showout.ai/events/salsa-and-bachata-dance-party-and-classes-lavida-dance-studio-2026-12-25-207433",
-    "event_url": "https://showout.ai/events/salsa-and-bachata-dance-party-and-classes-lavida-dance-studio-2026-12-25-207433",
+    "url": "https://showout.ai/events/salsa-and-bachata-dance-party-and-classes-lavida-dance-studio-2027-01-01-243985",
+    "event_url": "https://showout.ai/events/salsa-and-bachata-dance-party-and-classes-lavida-dance-studio-2027-01-01-243985",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -31539,6 +31600,10 @@
       {
         "date": "2026-12-25",
         "event_url": "https://showout.ai/events/salsa-and-bachata-dance-party-and-classes-lavida-dance-studio-2026-12-25-207433"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/salsa-and-bachata-dance-party-and-classes-lavida-dance-studio-2027-01-01-243985"
       }
     ],
     "sources": [
@@ -31773,16 +31838,17 @@
   {
     "title": "Latin Night",
     "start_date": "2026-12-18",
-    "end_date": "2026-12-25",
+    "end_date": "2027-01-01",
     "performance_dates": [
       "2026-12-18",
-      "2026-12-25"
+      "2026-12-25",
+      "2027-01-01"
     ],
     "venue": "Seattle Harbor Restaurant",
     "producer": "",
     "description": "Latin music and dancing at Seattle Harbor Restaurant, with dance lessons followed by social dancing to practice what was taught.",
-    "url": "https://showout.ai/events/latin-night-seattle-harbor-restaurant-2026-12-25-211930",
-    "event_url": "https://showout.ai/events/latin-night-seattle-harbor-restaurant-2026-12-25-211930",
+    "url": "https://showout.ai/events/latin-night-seattle-harbor-restaurant-2027-01-01-251026",
+    "event_url": "https://showout.ai/events/latin-night-seattle-harbor-restaurant-2027-01-01-251026",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -31796,6 +31862,10 @@
       {
         "date": "2026-12-25",
         "event_url": "https://showout.ai/events/latin-night-seattle-harbor-restaurant-2026-12-25-211930"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/latin-night-seattle-harbor-restaurant-2027-01-01-251026"
       }
     ],
     "sources": [
@@ -32628,15 +32698,16 @@
   {
     "title": "SALSA | BACHATA | ZOUK | KIZOMBA",
     "start_date": "2026-12-18",
-    "end_date": "2026-12-18",
+    "end_date": "2027-01-01",
     "performance_dates": [
-      "2026-12-18"
+      "2026-12-18",
+      "2027-01-01"
     ],
     "venue": "Salsa Con Todo, Seattle Dance Studio",
     "producer": "",
     "description": "Drop-in classes and a social dance with salsa, bachata, zouk, and kizomba across three rooms with three DJs at Salsa Con Todo in Seattle Dance Studio.",
     "url": "https://www.salsacontodo.com/drop-ins",
-    "event_url": "https://showout.ai/events/salsa-bachata-zouk-kizomba-salsa-con-todo-seattle-dance-studio-2026-12-18-193627",
+    "event_url": "https://showout.ai/events/salsa-bachata-zouk-kizomba-salsa-con-todo-seattle-dance-studio-2027-01-01-251037",
     "producer_url": "",
     "ticket_url": "https://www.salsacontodo.com/drop-ins",
     "producer_type": "aggregator",
@@ -32646,6 +32717,10 @@
       {
         "date": "2026-12-18",
         "event_url": "https://showout.ai/events/salsa-bachata-zouk-kizomba-salsa-con-todo-seattle-dance-studio-2026-12-18-193627"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/salsa-bachata-zouk-kizomba-salsa-con-todo-seattle-dance-studio-2027-01-01-251037"
       }
     ],
     "sources": [
@@ -37238,7 +37313,7 @@
   {
     "title": "2026 Clam Lights - Sponsored by Ivar's",
     "start_date": "2026-12-19",
-    "end_date": "2026-12-30",
+    "end_date": "2027-01-01",
     "performance_dates": [
       "2026-12-19",
       "2026-12-20",
@@ -37250,13 +37325,14 @@
       "2026-12-27",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2027-01-01"
     ],
     "venue": "Gene Coulon Memorial Beach Park",
     "producer": "Gene Coulon Memorial Beach Park",
     "description": "The holiday season kicks off with lights, music, Santa, and a tree lighting at Gene Coulon Memorial Beach Park. The park becomes a glowing winter…",
     "url": "https://www.rentonwa.gov/Government/Departments-and-Offices/Parks-and-Recreation/Parks-and-Recreation-Events/Events-Calendar/Clam-Lights",
-    "event_url": "https://showout.ai/events/clam-lights-gene-coulon-memorial-beach-park-2026-12-30-352760",
+    "event_url": "https://showout.ai/events/2026-clam-lights-sponsored-by-ivars-gene-coulon-memorial-beach-park-2027-01-01-381211",
     "producer_url": "https://www.rentonwa.gov/Activities-Events/Parks-and-Trails/Gene-Coulon-Memorial-Beach-Park",
     "ticket_url": "https://www.rentonwa.gov/Government/Departments-and-Offices/Parks-and-Recreation/Parks-and-Recreation-Events/Events-Calendar/Clam-Lights",
     "producer_type": "aggregator",
@@ -37314,6 +37390,14 @@
       {
         "date": "2026-12-30",
         "event_url": "https://showout.ai/events/clam-lights-gene-coulon-memorial-beach-park-2026-12-30-352760"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/clam-lights-gene-coulon-memorial-beach-park-2027-01-01-352762"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/2026-clam-lights-sponsored-by-ivars-gene-coulon-memorial-beach-park-2027-01-01-381211"
       }
     ],
     "sources": [
@@ -39509,15 +39593,16 @@
   {
     "title": "Diva Royale Drag Queen Dinner Show",
     "start_date": "2026-12-19",
-    "end_date": "2026-12-19",
+    "end_date": "2027-01-01",
     "performance_dates": [
-      "2026-12-19"
+      "2026-12-19",
+      "2027-01-01"
     ],
     "venue": "SoDo Park — Diva Royale (Seattle)",
     "producer": "",
     "description": "A drag dinner show featuring celebrity impersonations at SoDo Park.",
     "url": "https://dragqueenshow.com/seattle-drag-queen-show.html",
-    "event_url": "https://showout.ai/events/diva-royale-drag-queen-dinner-show-diva-royale-2026-12-19-256711",
+    "event_url": "https://showout.ai/events/diva-royale-drag-queen-dinner-show-diva-royale-2027-01-01-256714",
     "producer_url": "",
     "ticket_url": "https://dragqueenshow.com/seattle-drag-queen-show.html",
     "producer_type": "aggregator",
@@ -39527,6 +39612,10 @@
       {
         "date": "2026-12-19",
         "event_url": "https://showout.ai/events/diva-royale-drag-queen-dinner-show-diva-royale-2026-12-19-256711"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/diva-royale-drag-queen-dinner-show-diva-royale-2027-01-01-256714"
       }
     ],
     "sources": [
@@ -39990,20 +40079,21 @@
   {
     "title": "The Dressing Room’s Mistletoe Manor",
     "start_date": "2026-12-19",
-    "end_date": "2026-12-27",
+    "end_date": "2027-01-01",
     "performance_dates": [
       "2026-12-19",
       "2026-12-20",
       "2026-12-24",
       "2026-12-25",
       "2026-12-26",
-      "2026-12-27"
+      "2026-12-27",
+      "2027-01-01"
     ],
     "venue": "Can Can Seattle: A Culinary Cabaret",
     "producer": "",
     "description": "The Dressing Room’s Mistletoe Manor is a festive hideaway above Pike Place Market with vintage Christmas decor, twinkling lights, and velvet bows. Can…",
     "url": "https://www.pikeplacemarket.org/events-calendar/the-dressing-rooms-mistletoe-manor/",
-    "event_url": "https://showout.ai/events/the-dressing-rooms-mistletoe-manor-can-can-seattle-a-culinary-cabaret-2026-12-27-365886",
+    "event_url": "https://showout.ai/events/the-dressing-rooms-mistletoe-manor-can-can-seattle-a-culinary-cabaret-2027-01-01-374559",
     "producer_url": "",
     "ticket_url": "https://www.pikeplacemarket.org/events-calendar/the-dressing-rooms-mistletoe-manor/",
     "producer_type": "aggregator",
@@ -40033,6 +40123,10 @@
       {
         "date": "2026-12-27",
         "event_url": "https://showout.ai/events/the-dressing-rooms-mistletoe-manor-can-can-seattle-a-culinary-cabaret-2026-12-27-365886"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/the-dressing-rooms-mistletoe-manor-can-can-seattle-a-culinary-cabaret-2027-01-01-374559"
       }
     ],
     "sources": [
@@ -46747,7 +46841,7 @@
   {
     "title": "Dhanurmasa-Margazhi Utsavam",
     "start_date": "2026-12-21",
-    "end_date": "2026-12-30",
+    "end_date": "2027-01-01",
     "performance_dates": [
       "2026-12-21",
       "2026-12-22",
@@ -46758,13 +46852,14 @@
       "2026-12-27",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2027-01-01"
     ],
     "venue": "SVETA LV Temple",
     "producer": "",
     "description": "Dhanurmasa-Margazhi Utsavam — Festivals & Parades, SVETA LV Temple, Monday, December 21, 2026.",
-    "url": "https://showout.ai/events/dhanurmasa-margazhi-utsavam-sveta-lv-temple-2026-12-30-349306",
-    "event_url": "https://showout.ai/events/dhanurmasa-margazhi-utsavam-sveta-lv-temple-2026-12-30-349306",
+    "url": "https://showout.ai/events/dhanurmasa-margazhi-utsavam-sveta-lv-temple-2027-01-01-349308",
+    "event_url": "https://showout.ai/events/dhanurmasa-margazhi-utsavam-sveta-lv-temple-2027-01-01-349308",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -46810,6 +46905,10 @@
       {
         "date": "2026-12-30",
         "event_url": "https://showout.ai/events/dhanurmasa-margazhi-utsavam-sveta-lv-temple-2026-12-30-349306"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/dhanurmasa-margazhi-utsavam-sveta-lv-temple-2027-01-01-349308"
       }
     ],
     "sources": [
@@ -53597,15 +53696,16 @@
   {
     "title": "Latin Fire Fridays",
     "start_date": "2026-12-25",
-    "end_date": "2026-12-25",
+    "end_date": "2027-01-01",
     "performance_dates": [
-      "2026-12-25"
+      "2026-12-25",
+      "2027-01-01"
     ],
     "venue": "Azteca Mexican Restaurant",
     "producer": "",
     "description": "Weekly salsa and bachata social at Azteca Mexican Restaurant with DJ Juanchata and DJ Maracas, plus cumbia, merengue, and social dancing.",
-    "url": "https://showout.ai/events/latin-fire-fridays-azteca-mexican-restaurant-2026-12-25-350495",
-    "event_url": "https://showout.ai/events/latin-fire-fridays-azteca-mexican-restaurant-2026-12-25-350495",
+    "url": "https://showout.ai/events/latin-fire-fridays-azteca-mexican-restaurant-2027-01-01-371402",
+    "event_url": "https://showout.ai/events/latin-fire-fridays-azteca-mexican-restaurant-2027-01-01-371402",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -53615,6 +53715,10 @@
       {
         "date": "2026-12-25",
         "event_url": "https://showout.ai/events/latin-fire-fridays-azteca-mexican-restaurant-2026-12-25-350495"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/latin-fire-fridays-azteca-mexican-restaurant-2027-01-01-371402"
       }
     ],
     "sources": [
@@ -54129,15 +54233,16 @@
   {
     "title": "Blackbird Tip-to-Tail Tours",
     "start_date": "2026-12-26",
-    "end_date": "2026-12-26",
+    "end_date": "2027-01-01",
     "performance_dates": [
-      "2026-12-26"
+      "2026-12-26",
+      "2027-01-01"
     ],
     "venue": "The Museum of Flight",
     "producer": "",
     "description": "Get an up-close look at the Museum of Flight's rare M/D-21 Blackbird. A guide leads you from tip to tail to learn about the aircraft and its…",
-    "url": "https://showout.ai/events/blackbird-tip-to-tail-tours-the-museum-of-flight-2026-12-26-272494",
-    "event_url": "https://showout.ai/events/blackbird-tip-to-tail-tours-the-museum-of-flight-2026-12-26-272494",
+    "url": "https://showout.ai/events/blackbird-tip-to-tail-tours-the-museum-of-flight-2027-01-01-377468",
+    "event_url": "https://showout.ai/events/blackbird-tip-to-tail-tours-the-museum-of-flight-2027-01-01-377468",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -54147,6 +54252,14 @@
       {
         "date": "2026-12-26",
         "event_url": "https://showout.ai/events/blackbird-tip-to-tail-tours-the-museum-of-flight-2026-12-26-272494"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/blackbird-tip-to-tail-tours-the-museum-of-flight-2027-01-01-374224"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/blackbird-tip-to-tail-tours-the-museum-of-flight-2027-01-01-377468"
       }
     ],
     "sources": [
@@ -61630,15 +61743,16 @@
   {
     "title": "Gut Check Wrestling Tournament",
     "start_date": "2026-12-30",
-    "end_date": "2026-12-30",
+    "end_date": "2027-01-01",
     "performance_dates": [
-      "2026-12-30"
+      "2026-12-30",
+      "2027-01-01"
     ],
     "venue": "accesso ShoWare Center",
     "producer": "",
     "description": "High school wrestlers from across the country compete at accesso ShoWare Center in Kent.",
-    "url": "https://showout.ai/events/gut-check-wrestling-tournament-accesso-showare-center-2026-12-30-342668",
-    "event_url": "https://showout.ai/events/gut-check-wrestling-tournament-accesso-showare-center-2026-12-30-342668",
+    "url": "https://showout.ai/events/gut-check-wrestling-tournament-2027-accesso-showare-center-2027-01-01-342669",
+    "event_url": "https://showout.ai/events/gut-check-wrestling-tournament-2027-accesso-showare-center-2027-01-01-342669",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -61648,6 +61762,10 @@
       {
         "date": "2026-12-30",
         "event_url": "https://showout.ai/events/gut-check-wrestling-tournament-accesso-showare-center-2026-12-30-342668"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/gut-check-wrestling-tournament-2027-accesso-showare-center-2027-01-01-342669"
       }
     ],
     "sources": [
@@ -61882,15 +62000,16 @@
   {
     "title": "Christmas Dive Bar",
     "start_date": "2026-12-30",
-    "end_date": "2026-12-30",
+    "end_date": "2027-01-01",
     "performance_dates": [
-      "2026-12-30"
+      "2026-12-30",
+      "2027-01-01"
     ],
     "venue": "Christmas Dive Bar",
     "producer": "Christmas Dive Bar",
     "description": "Christmas Dive Bar is a holiday pop-up in the former Havana Nightclub space on Capitol Hill, created by Joey Burgess and Murf Hall. It features tinsel and disco ball decor, themed drinks like Butterbeer Fizz and Grinch Martinis, and weekend entertainment.",
-    "url": "https://showout.ai/events/christmas-dive-bar-christmas-dive-bar-2026-12-30-374897",
-    "event_url": "https://showout.ai/events/christmas-dive-bar-christmas-dive-bar-2026-12-30-374897",
+    "url": "https://showout.ai/events/christmas-dive-bar-christmas-dive-bar-2027-01-01-374898",
+    "event_url": "https://showout.ai/events/christmas-dive-bar-christmas-dive-bar-2027-01-01-374898",
     "producer_url": "",
     "ticket_url": "",
     "producer_type": "aggregator",
@@ -61900,6 +62019,10 @@
       {
         "date": "2026-12-30",
         "event_url": "https://showout.ai/events/christmas-dive-bar-christmas-dive-bar-2026-12-30-374897"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/christmas-dive-bar-christmas-dive-bar-2027-01-01-374898"
       }
     ],
     "sources": [
@@ -62947,6 +63070,2419 @@
     "ticket_url": "",
     "performance_occurrences": [],
     "id": "b9ea2643892da25b",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Discover Pass free day at Lake Sammamish State Park",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Lake Sammamish State Park",
+    "producer": "",
+    "description": "Discover Pass free day, New Year’s Day: Fri, Jan 1 (Washington State Parks).",
+    "url": "https://showout.ai/events/discover-pass-free-day-at-lake-sammamish-state-park-lake-sammamish-state-park-2027-01-01-373117",
+    "event_url": "https://showout.ai/events/discover-pass-free-day-at-lake-sammamish-state-park-lake-sammamish-state-park-2027-01-01-373117",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "034105df25ce43d0",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/discover-pass-free-day-at-lake-sammamish-state-park-lake-sammamish-state-park-2027-01-01-373117"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Breakfast Club - New Years DAY 2027",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Monkey Loft",
+    "producer": "",
+    "description": "The Breakfast Club 2027 at Monkey Loft features multiple stages of music all day.",
+    "url": "https://www.eventbrite.com/e/the-breakfast-club-new-years-day-2027-tickets-2001420907812",
+    "event_url": "https://showout.ai/events/the-breakfast-club-new-years-day-2027-monkey-loft-2027-01-01-79717",
+    "producer_url": "",
+    "ticket_url": "https://www.eventbrite.com/e/the-breakfast-club-new-years-day-2027-tickets-2001420907812",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "b770c77bc6826091",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/the-breakfast-club-new-years-day-2027-monkey-loft-2027-01-01-79717"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "2027 New Year celebrations",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Lakshmi Venkateswara Temple",
+    "producer": "",
+    "description": "2027 New Year celebrations — Festivals & Parades, Lakshmi Venkateswara Temple, Friday, January 1, 2027.",
+    "url": "https://showout.ai/events/2027-new-year-celebrations-lakshmi-venkateswara-temple-2027-01-01-375028",
+    "event_url": "https://showout.ai/events/2027-new-year-celebrations-lakshmi-venkateswara-temple-2027-01-01-375028",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "afc6751d0b10304d",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/2027-new-year-celebrations-lakshmi-venkateswara-temple-2027-01-01-375028"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Polar Bear Plunge",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Point Defiance Boat Launch",
+    "producer": "",
+    "description": "Kick off the new year by plunging or walking into Puget Sound at Point Defiance Boat Launch. All ages are welcome, and participants are encouraged to…",
+    "url": "https://showout.ai/events/polar-bear-plunge-2027-01-01-134021",
+    "event_url": "https://showout.ai/events/polar-bear-plunge-2027-01-01-134021",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "b8812459b07f7e36",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/polar-bear-plunge-2027-01-01-134021"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Saltwater First Day Hike",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Saltwater State Park",
+    "producer": "",
+    "description": "Start the new year with a 1.5-mile hike along the McSorley Creek Loop Trail at Saltwater State Park, exploring at your own pace with park rangers.",
+    "url": "https://showout.ai/events/saltwater-state-park-saltwater-state-park-2027-01-01-318021",
+    "event_url": "https://showout.ai/events/saltwater-state-park-saltwater-state-park-2027-01-01-318021",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "0c658ac2de4abfd7",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/saltwater-state-park-saltwater-state-park-2027-01-01-318021"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "LSSP Polar Plunge 2027",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Lake Sammamish State Park",
+    "producer": "",
+    "description": "Friends of Lake Sammamish State Park is hosting the Polar Plunge at Lake Sammamish State Park. Attendees should dress for the weather and bring water…",
+    "url": "https://showout.ai/events/polar-plunge-2027-lake-sammamish-state-park-2027-01-01-318575",
+    "event_url": "https://showout.ai/events/polar-plunge-2027-lake-sammamish-state-park-2027-01-01-318575",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "33b1a0f173db9b3c",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/polar-plunge-2027-lake-sammamish-state-park-2027-01-01-318575"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Polar Bear Double Dip",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Gene Coulon Memorial Beach Park",
+    "producer": "",
+    "description": "Take a cold plunge into Lake Washington at Gene Coulon Memorial Beach Park. Bring a towel and dry clothes; flotation devices are allowed. Hot chowder and…",
+    "url": "https://showout.ai/events/polar-bear-plunge-in-renton-gene-coulon-gene-coulon-memorial-beach-park-2027-01-01-321929",
+    "event_url": "https://showout.ai/events/polar-bear-plunge-in-renton-gene-coulon-gene-coulon-memorial-beach-park-2027-01-01-321929",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "d55bf7918022da98",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/polar-bear-plunge-in-renton-gene-coulon-gene-coulon-memorial-beach-park-2027-01-01-321929"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "New Year’s Day Service (Gantan-e)",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Seattle Betsuin Buddhist Temple",
+    "producer": "",
+    "description": "A New Year’s Day Service (Gantan-e) at Seattle Betsuin Buddhist Temple.",
+    "url": "https://showout.ai/events/new-years-day-service-gantan-e-seattle-betsuin-buddhist-temple-2027-01-01-370118",
+    "event_url": "https://showout.ai/events/new-years-day-service-gantan-e-seattle-betsuin-buddhist-temple-2027-01-01-370118",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "cd0682275e896fb7",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/new-years-day-service-gantan-e-seattle-betsuin-buddhist-temple-2027-01-01-370118"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Model Train Festival",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Tacoma",
+    "producer": "",
+    "description": "The 28th Annual Model Train Festival features detailed model train displays at the Tacoma venue.",
+    "url": "https://showout.ai/events/model-train-festival-tacoma-2027-01-01-374167",
+    "event_url": "https://showout.ai/events/model-train-festival-tacoma-2027-01-01-374167",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "257f22d2a6b8c084",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/model-train-festival-tacoma-2027-01-01-374167"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Alki Polar Bear Plunge",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Alki Beach Park Bathhouse Lawn Outdoor Event Space",
+    "producer": "Alki Beach Park Bathhouse Lawn Outdoor Event Space",
+    "description": "The Main Hall has beautiful water and mountain views and holds up to 84 guests seated or 100 standing.",
+    "url": "https://showout.ai/events/alki-polar-bear-plunge-alki-beach-park-bathhouse-lawn-outdoor-event-space-2027-01-01-375529",
+    "event_url": "https://showout.ai/events/alki-polar-bear-plunge-alki-beach-park-bathhouse-lawn-outdoor-event-space-2027-01-01-375529",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "9ed72a7e835b4727",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/alki-polar-bear-plunge-alki-beach-park-bathhouse-lawn-outdoor-event-space-2027-01-01-375529"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Resolution Run 5K and Polar Bear Dive",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Warren G. Magnuson Park",
+    "producer": "",
+    "description": "A 5K run at Magnuson Park with an optional cold plunge into Lake Washington, plus awards, snacks, and a beer garden. There is also a kids dash.",
+    "url": "https://showout.ai/events/resolution-run-5k-and-polar-bear-dive-warren-g-magnuson-park-2027-01-01-277485",
+    "event_url": "https://showout.ai/events/resolution-run-5k-and-polar-bear-dive-warren-g-magnuson-park-2027-01-01-277485",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "d230d82b685293b3",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/resolution-run-5k-and-polar-bear-dive-warren-g-magnuson-park-2027-01-01-277485"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Flow State Friday : New Year's Day Wellness Party Edition!",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Space BAR Wellness West Seattle",
+    "producer": "",
+    "description": "Flow State Friday at Space BAR Wellness West Seattle is a New Year's Day party focused on wellness and good vibes, offering a chance to start the year…",
+    "url": "https://www.eventbrite.com/e/flow-state-friday-new-years-day-wellness-party-edition-tickets-2006608659517",
+    "event_url": "https://showout.ai/events/flow-state-friday-new-years-day-wellness-party-edition-space-bar-wellness-west-seattle-2027-01-01-330563",
+    "producer_url": "",
+    "ticket_url": "https://www.eventbrite.com/e/flow-state-friday-new-years-day-wellness-party-edition-tickets-2006608659517",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "50e7dbdea83975a3",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/flow-state-friday-new-years-day-wellness-party-edition-space-bar-wellness-west-seattle-2027-01-01-330563"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Polar Bear Plunge",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Normandy Park Community Club",
+    "producer": "",
+    "description": "Take a dip in Puget Sound or watch participants at Normandy Park Community Club's fourth annual Polar Bear Plunge.",
+    "url": "https://showout.ai/events/polar-bear-plunge-normandy-park-community-club-2027-01-01-374886",
+    "event_url": "https://showout.ai/events/polar-bear-plunge-normandy-park-community-club-2027-01-01-374886",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "ebc2f05175b6996c",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/polar-bear-plunge-normandy-park-community-club-2027-01-01-374886"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "18th Annual POLAR PLUNGE",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "The Brownsville Deli",
+    "producer": "The Brownsville Deli",
+    "description": "The Brownsville Community runs into the water to ring in the New Year, with donation-based breakfast at the Brownsville Hall and a portion of sales at The Brownsville Deli going to Fishline.",
+    "url": "https://showout.ai/events/18th-annual-brownsville-polar-plunge-the-brownsville-deli-2027-01-01-263347",
+    "event_url": "https://showout.ai/events/18th-annual-brownsville-polar-plunge-the-brownsville-deli-2027-01-01-263347",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "8a20ab9dd090c124",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/18th-annual-brownsville-polar-plunge-the-brownsville-deli-2027-01-01-263347"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "2027 Polar Bear Plunge",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Matthews Beach Park",
+    "producer": "Matthews Beach Park",
+    "description": "Matthews Beach is Seattle’s largest freshwater bathing beach.",
+    "url": "https://partiful.com/e/8CfuPj8dB9LvghABuk68",
+    "event_url": "https://showout.ai/events/polar-plunge-seattle-free-matthews-beach-park-2027-01-01-277486",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "5e6e13e33b7564ad",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/polar-plunge-seattle-free-matthews-beach-park-2027-01-01-277486"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Polar Bear Plunge in Renton (Henry Moses)",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Henry Moses Aquatic Center",
+    "producer": "",
+    "description": "Ring in the new year with a chilly dip at Henry Moses Aquatic Center. Bring a towel and dry clothes; hot chowder and beverages follow the plunge.…",
+    "url": "https://showout.ai/events/polar-bear-plunge-in-renton-henry-moses-henry-moses-aquatic-center-2027-01-01-321933",
+    "event_url": "https://showout.ai/events/polar-bear-plunge-in-renton-henry-moses-henry-moses-aquatic-center-2027-01-01-321933",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "ed4200b8f997816b",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/polar-bear-plunge-in-renton-henry-moses-henry-moses-aquatic-center-2027-01-01-321933"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "New Years Yoga and Mindfulness",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Mount Baker Community Club",
+    "producer": "",
+    "description": "Krista Hanson and Lenna Liu co-teach a yoga and mindfulness session at Mount Baker Community Club, raising funds for Colectiva Legal del Pueblo.",
+    "url": "https://showout.ai/events/new-years-yoga-and-mindfulness-mount-baker-community-club-2027-01-01-332481",
+    "event_url": "https://showout.ai/events/new-years-yoga-and-mindfulness-mount-baker-community-club-2027-01-01-332481",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "3065da1bef19b30e",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/new-years-yoga-and-mindfulness-mount-baker-community-club-2027-01-01-332481"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Walk Our Labyrinth",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Ballard First Lutheran Church",
+    "producer": "",
+    "description": "Ballard First Lutheran Church opens its labyrinth for walking, a form of meditation where you follow a contained path for reflective thought or prayer.…",
+    "url": "https://showout.ai/events/walk-our-labyrinth-ballard-first-lutheran-church-2027-01-01-372472",
+    "event_url": "https://showout.ai/events/walk-our-labyrinth-ballard-first-lutheran-church-2027-01-01-372472",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "40773019c81bdbcb",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/walk-our-labyrinth-ballard-first-lutheran-church-2027-01-01-372472"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Edmonds Uplift Society Polar Bear Plunge",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Downtown Edmonds",
+    "producer": "",
+    "description": "The Edmonds Uplift Society marches from Daphne's down Main Street to Brackett's Landing for a dip in the sound. All are welcome to join.",
+    "url": "https://showout.ai/events/edmonds-uplift-society-polar-bear-plunge-downtown-edmonds-2027-01-01-321935",
+    "event_url": "https://showout.ai/events/edmonds-uplift-society-polar-bear-plunge-downtown-edmonds-2027-01-01-321935",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "638f8136b2386d57",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/edmonds-uplift-society-polar-bear-plunge-downtown-edmonds-2027-01-01-321935"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Good Luck 2027: A New Year’s Day Charm Social",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Lonely Siren",
+    "producer": "",
+    "description": "Spend the first afternoon of 2027 at Lonely Siren's Glass House with cocktails, good company, and vintage charms. Join Sam of Grandpa Squirrel to create…",
+    "url": "https://www.pikeplacemarket.org/events-calendar/good-luck-2027-a-new-years-day-charm-social/",
+    "event_url": "https://showout.ai/events/good-luck-2027-a-new-years-day-charm-social-lonely-siren-2027-01-01-378069",
+    "producer_url": "",
+    "ticket_url": "https://www.pikeplacemarket.org/events-calendar/good-luck-2027-a-new-years-day-charm-social/",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "59a00bc8e2bafa9f",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/good-luck-2027-a-new-years-day-charm-social-lonely-siren-2027-01-01-378069"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "New Year Yoga w/ Jodi Boone",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "OmCulture",
+    "producer": "",
+    "description": "Join Jodi Boone at OmCulture for a workshop combining hatha flow, yin yoga, intention setting, and meditation. The session includes guided journaling to…",
+    "url": "https://showout.ai/events/new-year-yoga-w-jodi-boone-omculture-2027-01-01-215072",
+    "event_url": "https://showout.ai/events/new-year-yoga-w-jodi-boone-omculture-2027-01-01-215072",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "9ba66cdc260597ff",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/new-year-yoga-w-jodi-boone-omculture-2027-01-01-215072"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "New Year's Day Pajama & Recovery Party",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Lumberyard Bar",
+    "producer": "",
+    "description": "Spend New Year's Day at Lumberyard Bar in your pajamas for a dinner special, a resolution roast, a pajama contest, a tea dance, and Guilty Pleasure…",
+    "url": "https://showout.ai/events/new-years-day-pajama-and-recovery-party-lumberyard-bar-2027-01-01-382686",
+    "event_url": "https://showout.ai/events/new-years-day-pajama-and-recovery-party-lumberyard-bar-2027-01-01-382686",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "5ddc39b7b5821514",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/new-years-day-pajama-and-recovery-party-lumberyard-bar-2027-01-01-382686"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Candy Cane Lane",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Candy Cane Lane",
+    "producer": "",
+    "description": "A holiday light display in Seattle's Ravenna neighborhood.",
+    "url": "https://showout.ai/events/candy-cane-lane-candy-cane-lane-2027-01-01-243659",
+    "event_url": "https://showout.ai/events/candy-cane-lane-candy-cane-lane-2027-01-01-243659",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "38239cc7c650251b",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/candy-cane-lane-candy-cane-lane-2027-01-01-243659"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Candlelight Singing Meditation & Sound Bath",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Fremont Abbey Arts Center",
+    "producer": "",
+    "description": "Grounded Sound Healing and Tone Circle lead a candlelit singing meditation and surround-sound bath at Fremont Abbey. Participants set intentions, do…",
+    "url": "https://showout.ai/events/candlelight-singing-meditation-and-sound-bath-fremont-abbey-arts-center-2027-01-01-292756",
+    "event_url": "https://showout.ai/events/candlelight-singing-meditation-and-sound-bath-fremont-abbey-arts-center-2027-01-01-292756",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "9ca789a9e1e942b2",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/candlelight-singing-meditation-and-sound-bath-fremont-abbey-arts-center-2027-01-01-292756"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "2001: A Space Odyssey",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "The Egyptian Theater",
+    "producer": "The Egyptian Theater",
+    "description": "Stanley Kubrick's 1968 sci-fi film '2001: A Space Odyssey' screens at The Egyptian Theater. A to-scale prop Monolith is on display at the venue.",
+    "url": "https://www.strangertickets.com/events/189956050/2001-a-space-odyssey",
+    "event_url": "https://showout.ai/events/2001-a-space-odyssey-the-egyptian-theater-2027-01-01-331927",
+    "producer_url": "",
+    "ticket_url": "https://www.strangertickets.com/events/189956050/2001-a-space-odyssey",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "216124f59122f154",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/2001-a-space-odyssey-the-egyptian-theater-2027-01-01-331927"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Tacoma Light Trail",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Tollefson Plaza",
+    "producer": "",
+    "description": "The Tacoma Light Trail brings outdoor performances, dragon parades, lumens concerts, a lighted bike ride, and illuminated art to Tollefson Plaza and…",
+    "url": "https://showout.ai/events/tacoma-light-trail-tollefson-plaza-2027-01-01-207007",
+    "event_url": "https://showout.ai/events/tacoma-light-trail-tollefson-plaza-2027-01-01-207007",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "3e1626f17b9e28dc",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/tacoma-light-trail-tollefson-plaza-2027-01-01-207007"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Wizard of Oz YE",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Tacoma Musical Playhouse",
+    "producer": "",
+    "description": "Wizard of Oz YE — Theater, Tacoma Musical Playhouse, Friday, January 1, 2027.",
+    "url": "https://showout.ai/events/wizard-of-oz-ye-tacoma-musical-playhouse-2027-01-01-372546",
+    "event_url": "https://showout.ai/events/wizard-of-oz-ye-tacoma-musical-playhouse-2027-01-01-372546",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "a8b74caa0a3ee65d",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/wizard-of-oz-ye-tacoma-musical-playhouse-2027-01-01-372546"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "First Friday Flash Tattoos, Books, & Vision Boarding",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Old Stove Brewing Co - Gardens",
+    "producer": "",
+    "description": "Old Stove Brewing Co - Gardens hosts a bookish First Friday with a mobile bookstore, flash tattoos, a book swap, and vision-board crafting.",
+    "url": "https://www.eventbrite.com/e/first-friday-flash-tattoos-books-vision-boarding-old-stove-gardens-tickets-2004834865050",
+    "event_url": "https://showout.ai/events/first-friday-flash-tattoos-books-and-vision-boarding-old-stove-brewing-co-gardens-2027-01-01-382923",
+    "producer_url": "",
+    "ticket_url": "https://www.eventbrite.com/e/first-friday-flash-tattoos-books-vision-boarding-old-stove-gardens-tickets-2004834865050",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "829b61bbda446652",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/first-friday-flash-tattoos-books-and-vision-boarding-old-stove-brewing-co-gardens-2027-01-01-382923"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Silvertips vs. Seattle Thunderbirds: Skate Shot Glass Giveaway",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Angel of the Winds Arena",
+    "producer": "",
+    "description": "A grassroots Pride section takeover at the Everett Silvertips vs. Seattle Thunderbirds hockey game at Angel of the Winds Arena, in sections 110, 209, 210…",
+    "url": "https://showout.ai/events/everett-silvertips-unofficial-pride-night-at-the-rink-2027-01-01-338134",
+    "event_url": "https://showout.ai/events/everett-silvertips-unofficial-pride-night-at-the-rink-2027-01-01-338134",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "462788b6d7eb16df",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/everett-silvertips-unofficial-pride-night-at-the-rink-2027-01-01-338134"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Brian Nova",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Four Seasons Hotel Seattle",
+    "producer": "Four Seasons Hotel Seattle",
+    "description": "Jazz guitarist and singer Brian Nova performs live at the Four Seasons Hotel Seattle.",
+    "url": "http://www.songkick.com/concerts/43532179-brian-nova-at-four-seasons-hotel-seattle?utm_medium=organic&utm_source=microformat",
+    "event_url": "https://showout.ai/events/brian-nova-four-seasons-hotel-seattle-2027-01-01-382630",
+    "producer_url": "",
+    "ticket_url": "http://www.songkick.com/concerts/43532179-brian-nova-at-four-seasons-hotel-seattle?utm_medium=organic&utm_source=microformat",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "93183b5b143c50c0",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/brian-nova-four-seasons-hotel-seattle-2027-01-01-382630"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Salsa Con Todo with DJ Lady Dee & DJ Suave",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Salsa Con Todo, Seattle Dance Studio",
+    "producer": "",
+    "description": "A drop-in beginner bachata class at Seattle Dance Studio leads into social dancing with Salsa, Bachata, Kizomba, and Zouk across multiple rooms, with…",
+    "url": "https://showout.ai/events/salsa-con-todo-with-dj-lady-dee-and-dj-suave-salsa-con-todo-seattle-dance-studio-2027-01-01-373940",
+    "event_url": "https://showout.ai/events/salsa-con-todo-with-dj-lady-dee-and-dj-suave-salsa-con-todo-seattle-dance-studio-2027-01-01-373940",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "c2dea4af8619b757",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/salsa-con-todo-with-dj-lady-dee-and-dj-suave-salsa-con-todo-seattle-dance-studio-2027-01-01-373940"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Shane Torres",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Emerald City Comedy Club",
+    "producer": "",
+    "description": "Shane Torres, a standup comedian, performs at Emerald City Comedy Club. Torres has appeared on CONAN and THE LATE SHOW WITH STEPHEN COLBERT, and his…",
+    "url": "https://showout.ai/events/shane-torres-emerald-city-comedy-club-2027-01-01-331755",
+    "event_url": "https://showout.ai/events/shane-torres-emerald-city-comedy-club-2027-01-01-331755",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "dd97c1e9065c2472",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/shane-torres-emerald-city-comedy-club-2027-01-01-331754"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/shane-torres-emerald-city-comedy-club-2027-01-01-331755"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Jack Grady ~ New Years Day Show!",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "The Rabbit Box",
+    "producer": "",
+    "description": "Jack Grady, a comedy magician, performs at The Rabbit Box.",
+    "url": "https://showout.ai/events/jack-grady-new-years-day-show-the-rabbit-box-2027-01-01-345349",
+    "event_url": "https://showout.ai/events/jack-grady-new-years-day-show-the-rabbit-box-2027-01-01-345349",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "0815cfef277c9234",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/jack-grady-new-years-day-show-the-rabbit-box-2027-01-01-345349"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "First Friday Bellydance",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Sheridan Market and Roadhouse",
+    "producer": "",
+    "description": "Indigo, Andrea-Irene, Marion, Imei, Zanuba, and hostess Paulina perform bellydance at Sheridan Market and Roadhouse, with live drum solos by David Metz.…",
+    "url": "https://showout.ai/events/first-friday-bellydance-sheridan-market-and-roadhouse-2027-01-01-368241",
+    "event_url": "https://showout.ai/events/first-friday-bellydance-sheridan-market-and-roadhouse-2027-01-01-368241",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "9b6dd41269843f43",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/first-friday-bellydance-sheridan-market-and-roadhouse-2027-01-01-368241"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "BT Kingsley",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Nate Jackson's Super Funny Comedy Club",
+    "producer": "Nate Jackson's Super Funny Comedy Club",
+    "description": "BT Kingsley, a comedian based in LA, performs at Super Funny Comedy Club.",
+    "url": "https://www.ticketweb.com/event/bt-kingsley-nate-jacksons-super-funny-comedy-tickets/15142773",
+    "event_url": "https://showout.ai/events/bt-kingsley-super-funny-comedy-club-2027-01-01-369787",
+    "producer_url": "",
+    "ticket_url": "https://www.ticketweb.com/event/bt-kingsley-nate-jacksons-super-funny-comedy-tickets/15142773",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "eda491edf4d1286a",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/bt-kingsley-super-funny-comedy-club-2027-01-01-369786"
+      },
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/bt-kingsley-super-funny-comedy-club-2027-01-01-369787"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Queen Mother: Tribute to Queen",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Canoes Cabaret at Tulalip Resort Casino",
+    "producer": "",
+    "description": "Queen Mother, a Seattle-based group, performs Queen's songs like 'Bohemian Rhapsody' and 'We Are the Champions' at Canoes Cabaret at Tulalip Resort Casino.",
+    "url": "https://showout.ai/events/queen-mother-tribute-to-queen-canoes-cabaret-at-tulalip-resort-casino-2027-01-01-371947",
+    "event_url": "https://showout.ai/events/queen-mother-tribute-to-queen-canoes-cabaret-at-tulalip-resort-casino-2027-01-01-371947",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "2663a36e6abbc476",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/queen-mother-tribute-to-queen-canoes-cabaret-at-tulalip-resort-casino-2027-01-01-371947"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Cj Hooper",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Slahal Steakhouse",
+    "producer": "",
+    "description": "CJ Hooper performs at Slahal Steakhouse. Hooper is a Washington-based country singer/songwriter with Texas roots.",
+    "url": "https://showout.ai/events/cj-hooper-slahal-steakhouse-2027-01-01-382633",
+    "event_url": "https://showout.ai/events/cj-hooper-slahal-steakhouse-2027-01-01-382633",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "c0dc3cfbdb486ac0",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/cj-hooper-slahal-steakhouse-2027-01-01-382633"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Comedy Show: Raanan Hershberg",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Laughs Comedy Club",
+    "producer": "",
+    "description": "Raanan Hershberg performs at Laughs Comedy Club. Hershberg has appeared on The Tonight Show and Comedy Central, and his specials include Jokes from the…",
+    "url": "https://laughscomedyclub.com/tickets/comedy-show-raanan-hershberg-jan-1st-and-2nd-at-laughs-comedy-seattle/",
+    "event_url": "https://showout.ai/events/comedy-show-raanan-hershberg-jan-1st-and-2nd-at-laughs-comedy-seattle-laughs-comedy-club-2027-01-01-88462",
+    "producer_url": "",
+    "ticket_url": "https://laughscomedyclub.com/tickets/comedy-show-raanan-hershberg-jan-1st-and-2nd-at-laughs-comedy-seattle/",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "ef9c63383ff7f47f",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/comedy-show-raanan-hershberg-jan-1st-and-2nd-at-laughs-comedy-seattle-laughs-comedy-club-2027-01-01-88462"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Seattle Hustle Club 1st Friday Dance",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Juanita Community Club",
+    "producer": "",
+    "description": "The Seattle Hustle Club hosts a dance at Juanita Community Club with two hustle lessons by Vicki Gabrielle, followed by dancing to a mix of music…",
+    "url": "https://showout.ai/events/seattle-hustle-club-1st-friday-dance-juanita-community-club-2027-01-01-68627",
+    "event_url": "https://showout.ai/events/seattle-hustle-club-1st-friday-dance-juanita-community-club-2027-01-01-68627",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "d6a4b26b21792438",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/seattle-hustle-club-1st-friday-dance-juanita-community-club-2027-01-01-68627"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Tangoesque: Alt/Nuevo Tribute to Michael Bieterman w/ DJ Host Michelle Badion",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "OmCulture",
+    "producer": "",
+    "description": "A community dance at OmCulture honoring Michael Bieterman, with DJ Michelle Badion leading a 30-minute ice-breaker class. This monthly Alternative/Nuevo…",
+    "url": "https://showout.ai/events/1st-friday-tangoesque-alt-nuevo-omculture-2027-01-01-215073",
+    "event_url": "https://showout.ai/events/1st-friday-tangoesque-alt-nuevo-omculture-2027-01-01-215073",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "3760b5b34d6f2ce6",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/1st-friday-tangoesque-alt-nuevo-omculture-2027-01-01-215073"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Stand-up for Your Resolutions 2027",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "SecondStory Repertory",
+    "producer": "",
+    "description": "Stand-up comedians perform their sets, then an improv troupe uses that material as inspiration for unscripted scenes and jokes at SecondStory Repertory.…",
+    "url": "https://showout.ai/events/eastside-improv-stand-up-for-your-resolutions-2027-secondstory-repertory-2027-01-01-297289",
+    "event_url": "https://showout.ai/events/eastside-improv-stand-up-for-your-resolutions-2027-secondstory-repertory-2027-01-01-297289",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "def93abbab04e58f",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/eastside-improv-stand-up-for-your-resolutions-2027-secondstory-repertory-2027-01-01-297289"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Heather Shaw: Stand-Up Comedy (5 Shows)",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Tacoma Comedy Club - 6th and Proctor",
+    "producer": "",
+    "description": "Stand up comedian Heather Shaw performs five comedy shows at Tacoma Comedy Club on 6th and Proctor.",
+    "url": "https://showout.ai/events/heather-shaw-stand-up-comedy-5-shows-tacoma-comedy-club-6th-and-proctor-2027-01-01-297338",
+    "event_url": "https://showout.ai/events/heather-shaw-stand-up-comedy-5-shows-tacoma-comedy-club-6th-and-proctor-2027-01-01-297338",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "5078244c2b677b91",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/heather-shaw-stand-up-comedy-5-shows-tacoma-comedy-club-6th-and-proctor-2027-01-01-297338"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Steve Rannazzisi",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Tacoma Comedy Club",
+    "producer": "",
+    "description": "Steve Rannazzisi, known for playing Kevin McArthur on the FX series The League, performs stand-up at Tacoma Comedy Club.",
+    "url": "https://showout.ai/events/steve-rannazzisi-tacoma-comedy-club-2027-01-01-310716",
+    "event_url": "https://showout.ai/events/steve-rannazzisi-tacoma-comedy-club-2027-01-01-310716",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "c26d07bc25ccb370",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/steve-rannazzisi-tacoma-comedy-club-2027-01-01-310716"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Lambert House Benefit: Accidental Stuntmen / Fetus Joe / FUCK YOU! / Head Plague",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Funhouse",
+    "producer": "",
+    "description": "A benefit show for Lambert House LGBTQ Youth Center at Funhouse, featuring Accidental Stuntmen, Fetus Joe, FUCK YOU!, and Head Plague.",
+    "url": "https://www.elcorazonseattle.com/shows/lambert-house-benefit-accidental-stuntman-fetus-joe-fuck-you-head-plague-01-jan",
+    "event_url": "https://showout.ai/events/lambert-house-benefit-accidental-stuntman-fetus-joe-fuck-you-head-plague-funhouse-2027-01-01-348999",
+    "producer_url": "",
+    "ticket_url": "https://www.elcorazonseattle.com/shows/lambert-house-benefit-accidental-stuntman-fetus-joe-fuck-you-head-plague-01-jan",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "19400ad30e335c2f",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/lambert-house-benefit-accidental-stuntman-fetus-joe-fuck-you-head-plague-funhouse-2027-01-01-348999"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Patzer’s Challenge",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Orlov Chess Academy",
+    "producer": "",
+    "description": "A chess tournament at Orlov Chess Academy where players are paired by rating, starting with the lowest-rated player choosing their opponent. It's a…",
+    "url": "https://seattlechess.club/events/patzers-challenge-2/",
+    "event_url": "https://showout.ai/events/patzers-challenge-orlov-chess-academy-2027-01-01-370026",
+    "producer_url": "",
+    "ticket_url": "https://seattlechess.club/events/patzers-challenge-2/",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "ac43fcc1fd2629ea",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/patzers-challenge-orlov-chess-academy-2027-01-01-370026"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "SINGING IN THE RAIN JR",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Tacoma Musical Playhouse",
+    "producer": "",
+    "description": "SINGING IN THE RAIN JR — Theater, Tacoma Musical Playhouse, Friday, January 1, 2027.",
+    "url": "https://showout.ai/events/singing-in-the-rain-jr-tacoma-musical-playhouse-2027-01-01-372550",
+    "event_url": "https://showout.ai/events/singing-in-the-rain-jr-tacoma-musical-playhouse-2027-01-01-372550",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "205b15b2c941df46",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/singing-in-the-rain-jr-tacoma-musical-playhouse-2027-01-01-372550"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The True Romans",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Vino Bella",
+    "producer": "",
+    "description": "The True Romans, a group of Seattle musicians, play songs from the last six decades across pop, blues, rock, and current hits at Vino Bella.",
+    "url": "https://showout.ai/events/the-true-romans-vino-bella-2027-01-01-382909",
+    "event_url": "https://showout.ai/events/the-true-romans-vino-bella-2027-01-01-382909",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "bfffc55742ad11af",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/the-true-romans-vino-bella-2027-01-01-382909"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Cabaret Roulette",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "The Atlas Theatre",
+    "producer": "The Atlas Theatre",
+    "description": "At The Atlas Theatre, cabaret performers improvise dance, song, and vaudeville acts based on whatever the wheel lands on.",
+    "url": "https://www.crowdwork.com/e/cabaret-roulette",
+    "event_url": "https://showout.ai/events/cabaret-roulette-the-atlas-theatre-2027-01-01-382922",
+    "producer_url": "https://www.crowdwork.com/e/cabaret-roulette",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "00fb54a527e05d93",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/cabaret-roulette-the-atlas-theatre-2027-01-01-382922"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": true
+  },
+  {
+    "title": "High On Fire",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "The Showbox",
+    "producer": "",
+    "description": "High On Fire plays metal and rock at The Showbox in Seattle.",
+    "url": "https://www.axs.com/events/1612168/high-on-fire-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+    "event_url": "https://showout.ai/events/high-on-fire-the-showbox-2027-01-01-2552",
+    "producer_url": "",
+    "ticket_url": "https://www.axs.com/events/1612168/high-on-fire-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "c6f1485f442b7c7b",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/high-on-fire-the-showbox-2027-01-01-2552"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Sam Miller's Hangover Extravaganza",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Spanish Ballroom at Elks Temple",
+    "producer": "",
+    "description": "Sam Miller, a comedian from Olympia, performs at the Spanish Ballroom at Elks Temple. He jokes about being a sober parent and his experiences in Yakima…",
+    "url": "https://showout.ai/events/sam-millers-hangover-extravaganza-spanish-ballroom-at-elks-temple-2027-01-01-151196",
+    "event_url": "https://showout.ai/events/sam-millers-hangover-extravaganza-spanish-ballroom-at-elks-temple-2027-01-01-151196",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "c6b1b583a5c3ca47",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/sam-millers-hangover-extravaganza-spanish-ballroom-at-elks-temple-2027-01-01-151196"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Taytonic",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Sea Monster Lounge",
+    "producer": "",
+    "description": "Taytonic, described as Seattle's own groove machines, play at Sea Monster Lounge, blending deep funk with live energy.",
+    "url": "https://showout.ai/events/taytonic-sea-monster-lounge-2027-01-01-262941",
+    "event_url": "https://showout.ai/events/taytonic-sea-monster-lounge-2027-01-01-262941",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "2cbf3dcaad1faca6",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/taytonic-sea-monster-lounge-2027-01-01-262941"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "SMITH. Presented by Rockwell x Professional Headbangerz",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Forum Social House",
+    "producer": "",
+    "description": "SMITH performs at Forum Social House with support from SPLATA, Turtles, JUST JAVI, and SUNSHINE Bloomed B2B PANIOLO. Presented by Rockwell x Professional…",
+    "url": "https://showout.ai/events/smith-presented-by-rockwell-x-professional-headbangerz-forum-social-house-2027-01-01-348756",
+    "event_url": "https://showout.ai/events/smith-presented-by-rockwell-x-professional-headbangerz-forum-social-house-2027-01-01-348756",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "c0f2191232188a9c",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/smith-presented-by-rockwell-x-professional-headbangerz-forum-social-house-2027-01-01-348756"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Margo Adrift • Petrichor • Mason Riley",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "The Valley",
+    "producer": "",
+    "description": "Margo Adrift, Petrichor, and Mason Riley play at The Valley.",
+    "url": "https://showout.ai/events/margo-adrift-petrichor-mason-riley-the-valley-2027-01-01-378840",
+    "event_url": "https://showout.ai/events/margo-adrift-petrichor-mason-riley-the-valley-2027-01-01-378840",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "ec758f6c0d5264f5",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/margo-adrift-petrichor-mason-riley-the-valley-2027-01-01-378840"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Andrew Aasen",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "The Cottage",
+    "producer": "The Cottage",
+    "description": "Andrew Aasen, a songwriter and producer whose music spans pop, electronic, and experimental sounds, performs at The Cottage. His work is known for cinematic atmosphere, layered vocals, and emotionally direct storytelling.",
+    "url": "https://showout.ai/events/andrew-aasen-the-cottage-2027-01-01-382634",
+    "event_url": "https://showout.ai/events/andrew-aasen-the-cottage-2027-01-01-382634",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "47fd575d021a9417",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/andrew-aasen-the-cottage-2027-01-01-382634"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Yotes",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Emerald Queen Casino and Hotel",
+    "producer": "",
+    "description": "Yotes — Concert, Emerald Queen Casino and Hotel, Friday, January 1, 2027.",
+    "url": "https://showout.ai/events/yotes-emerald-queen-casino-and-hotel-2027-01-01-382635",
+    "event_url": "https://showout.ai/events/yotes-emerald-queen-casino-and-hotel-2027-01-01-382635",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "6c90f1049a501b5b",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/yotes-emerald-queen-casino-and-hotel-2027-01-01-382635"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Groove Plug NYD",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Roam",
+    "producer": "",
+    "description": "Groove Plug NYD — DJ Night, Roam, Friday, January 1, 2027.",
+    "url": "https://showout.ai/events/groove-plug-nyd-roam-2027-01-01-382917",
+    "event_url": "https://showout.ai/events/groove-plug-nyd-roam-2027-01-01-382917",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "510e0cbf60614764",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/groove-plug-nyd-roam-2027-01-01-382917"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Hair Nation – 80s Arena Rock Tribute",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Beach Rock Music and Sports Lounge",
+    "producer": "",
+    "description": "Hair Nation plays covers of 80s rock hits like 'Livin’ on a Prayer' and 'Pour Some Sugar on Me' at Beach Rock Music and Sports Lounge. Big vocals and…",
+    "url": "https://www.ticketmaster.com/hair-nation-80s-arena-rock-tribute-suquamish-washington-01-01-2027/event/0F006563A65F633A",
+    "event_url": "https://showout.ai/events/hair-nation-80s-arena-rock-tribute-beach-rock-music-and-sports-lounge-2027-01-01-197645",
+    "producer_url": "",
+    "ticket_url": "https://www.ticketmaster.com/hair-nation-80s-arena-rock-tribute-suquamish-washington-01-01-2027/event/0F006563A65F633A",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "afc989650fe93692",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/hair-nation-80s-arena-rock-tribute-beach-rock-music-and-sports-lounge-2027-01-01-197645"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Will Roesner + Brand New Companion + Tahoma + Sean Atkins",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Conor Byrne Pub (Cooperative)",
+    "producer": "",
+    "description": "Will Roesner, Brand New Companion, Tahoma, and Sean Atkins play at Conor Byrne Pub.",
+    "url": "https://app.opendate.io/e/will-roesner-brand-new-companion-tahoma-sean-atkins-january-01-2027-804766",
+    "event_url": "https://showout.ai/events/will-roesner-brand-new-companion-tahoma-sean-atkins-conor-byrne-pub-cooperative-2027-01-01-271378",
+    "producer_url": "",
+    "ticket_url": "https://app.opendate.io/e/will-roesner-brand-new-companion-tahoma-sean-atkins-january-01-2027-804766",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "bc0c3f845916909e",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/will-roesner-brand-new-companion-tahoma-sean-atkins-conor-byrne-pub-cooperative-2027-01-01-271378"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Lady Faith x LNY TNZ",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Substation Seattle",
+    "producer": "",
+    "description": "Lady Faith and LNY TNZ are performing at Substation Seattle. Lady Faith is a Hardstyle DJ and producer, and LNY TNZ is a Dutch act.",
+    "url": "https://www.eventbrite.com/e/lady-faith-x-lny-tnz-tickets-2003028405882",
+    "event_url": "https://showout.ai/events/lady-faith-x-lny-tnz-substation-seattle-2027-01-01-86427",
+    "producer_url": "",
+    "ticket_url": "https://www.eventbrite.com/e/lady-faith-x-lny-tnz-tickets-2003028405882",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "b290e35de540731c",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/lady-faith-x-lny-tnz-substation-seattle-2027-01-01-86427"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Fisher",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "WAMU Theater",
+    "producer": "",
+    "description": "Fisher performs at WAMU Theater. The event is standing-room only with limited accessible seating.",
+    "url": "https://showout.ai/events/fisher-wamu-theater-2027-01-01-150787",
+    "event_url": "https://showout.ai/events/fisher-wamu-theater-2027-01-01-150787",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "16ccc62a32e6e80f",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/fisher-wamu-theater-2027-01-01-150787"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Unofficial Fisher Afterparty with Dilly Disco",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Central Saloon",
+    "producer": "",
+    "description": "Dilly Disco hosts an unofficial afterparty at Central Saloon.",
+    "url": "https://centralsaloon.com/events/the-unofficial-fisher-afterparty-w-dilly-disco/",
+    "event_url": "https://showout.ai/events/the-unofficial-fisher-afterparty-with-dilly-disco-central-saloon-2027-01-01-200691",
+    "producer_url": "",
+    "ticket_url": "https://centralsaloon.com/events/the-unofficial-fisher-afterparty-w-dilly-disco/",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "1d19105dfe6193cc",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/the-unofficial-fisher-afterparty-with-dilly-disco-central-saloon-2027-01-01-200691"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Ephemerality: Angel's Symphony",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Kremwerk",
+    "producer": "",
+    "description": "A night of trance music at Kremwerk with three DJs: VioletNoise, DJ Braincell, and Enable Secret. The event is for those feeling lost or seeking…",
+    "url": "https://showout.ai/events/ephemerality-angels-symphony-kremwerk-2027-01-01-304246",
+    "event_url": "https://showout.ai/events/ephemerality-angels-symphony-kremwerk-2027-01-01-304246",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "4bae04125b22337e",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/ephemerality-angels-symphony-kremwerk-2027-01-01-304246"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Candi Pop!",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Chop Suey",
+    "producer": "",
+    "description": "A dance party at Chop Suey playing pop hits from artists like Spice Girls, Justin Bieber, and Taylor Swift, with glitter, lollipops, and a girl power…",
+    "url": "https://www.ticketweb.com/event/candi-pop-chop-suey-tickets/15103093?REFID=clientsitewp",
+    "event_url": "https://showout.ai/events/candi-pop-christmas-party-chop-suey-2027-01-01-313861",
+    "producer_url": "",
+    "ticket_url": "https://www.ticketweb.com/event/candi-pop-chop-suey-tickets/15103093?REFID=clientsitewp",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "e454b231ab5e7c33",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/candi-pop-christmas-party-chop-suey-2027-01-01-313861"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "SALSA CUMBIANDO - Sonidero",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Club Sur",
+    "producer": "",
+    "description": "SALSA CUMBIANDO - Sonidero — DJ Night, Club Sur, Friday, January 1, 2027.",
+    "url": "https://www.eventbrite.com/e/salsa-cumbiando-sonidero-tickets-2007274623433",
+    "event_url": "https://showout.ai/events/salsa-cumbiando-sonidero-club-sur-2027-01-01-346217",
+    "producer_url": "",
+    "ticket_url": "https://www.eventbrite.com/e/salsa-cumbiando-sonidero-tickets-2007274623433",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "329d490526037e80",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/salsa-cumbiando-sonidero-club-sur-2027-01-01-346217"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Tripp Rezac & the Champagne Cowboys",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Little Red Hen",
+    "producer": "",
+    "description": "Tripp Rezac & the Champagne Cowboys play at Little Red Hen.",
+    "url": "https://showout.ai/events/tripp-rezac-and-the-champagne-cowboys-little-red-hen-2027-01-01-382911",
+    "event_url": "https://showout.ai/events/tripp-rezac-and-the-champagne-cowboys-little-red-hen-2027-01-01-382911",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "be6f84f3e0dc7f06",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/tripp-rezac-and-the-champagne-cowboys-little-red-hen-2027-01-01-382911"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "ALL MY FRIENDS",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Sam's Tavern",
+    "producer": "Sam's Tavern",
+    "description": "ALL MY FRIENDS — Nightlife, Sam's Tavern, Friday, January 1, 2027.",
+    "url": "https://posh.vip/e/all-my-friends-20",
+    "event_url": "https://showout.ai/events/all-my-friends-sams-tavern-2027-01-01-382913",
+    "producer_url": "",
+    "ticket_url": "https://posh.vip/e/all-my-friends-20",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "088d77c61ea0ed9b",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/all-my-friends-sams-tavern-2027-01-01-382913"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Low Orbit",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "The Wash",
+    "producer": "",
+    "description": "Low Orbit — DJ Night, The Wash, Friday, January 1, 2027.",
+    "url": "https://showout.ai/events/low-orbit-the-wash-2027-01-01-382914",
+    "event_url": "https://showout.ai/events/low-orbit-the-wash-2027-01-01-382914",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "7ea7ab1a41ba8289",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/low-orbit-the-wash-2027-01-01-382914"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "First Dance",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Origen Seattle",
+    "producer": "",
+    "description": "First Dance — DJ Night, Origen Seattle, Friday, January 1, 2027.",
+    "url": "https://posh.vip/e/first-dance-seattle",
+    "event_url": "https://showout.ai/events/first-dance-origen-seattle-2027-01-01-382916",
+    "producer_url": "",
+    "ticket_url": "https://posh.vip/e/first-dance-seattle",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "65c7f54b6b724b85",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/first-dance-origen-seattle-2027-01-01-382916"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "New Year's Day Event (Free with RSVP)",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Vice Seattle",
+    "producer": "",
+    "description": "Vice Seattle hosts a New Year's Day party with DJs playing hip-hop, EDM, and throwbacks.",
+    "url": "https://showout.ai/events/white-rabbit-group-fridays-vice-seattle-2027-01-01-154675",
+    "event_url": "https://showout.ai/events/white-rabbit-group-fridays-vice-seattle-2027-01-01-154675",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "3e9b863d481639c0",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/white-rabbit-group-fridays-vice-seattle-2027-01-01-154675"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "CLUB UNICORN w/ DJ MIXX AMERICA",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Unicorn",
+    "producer": "",
+    "description": "DJ Mixx America and DJ Essex play at Unicorn, with an invitation to dance.",
+    "url": "https://showout.ai/events/club-unicorn-w-dj-mixx-america-unicorn-2027-01-01-374467",
+    "event_url": "https://showout.ai/events/club-unicorn-w-dj-mixx-america-unicorn-2027-01-01-374467",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "4f0bd2a8f5572ef9",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/club-unicorn-w-dj-mixx-america-unicorn-2027-01-01-374467"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Sh80s: Seattle's Hottest 80s Experience",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Canoes Cabaret at Tulalip Resort Casino",
+    "producer": "",
+    "description": "The Sh80s: Seattle's Hottest 80s Experience — Concert, Canoes Cabaret at Tulalip Resort Casino, Friday, January 1, 2027.",
+    "url": "https://showout.ai/events/the-sh80s-seattles-hottest-80s-experience-canoes-cabaret-at-tulalip-resort-casino-2027-01-01-378015",
+    "event_url": "https://showout.ai/events/the-sh80s-seattles-hottest-80s-experience-canoes-cabaret-at-tulalip-resort-casino-2027-01-01-378015",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "2a1f6706bf822b92",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/the-sh80s-seattles-hottest-80s-experience-canoes-cabaret-at-tulalip-resort-casino-2027-01-01-378015"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Funky 2 Death",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Sea Monster Lounge",
+    "producer": "",
+    "description": "Woogie D, Mark Mattrey, Melissa Montalto, Roc Phizzle, Jimmy James, Trevor Parrish, and friends play funky music at Sea Monster Lounge.",
+    "url": "https://www.seamonsterlounge.com/event-info/funky-2-death-2027-01-01-22-00",
+    "event_url": "https://showout.ai/events/funky-2-death-sea-monster-lounge-2027-01-01-270044",
+    "producer_url": "",
+    "ticket_url": "https://www.seamonsterlounge.com/event-info/funky-2-death-2027-01-01-22-00",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "5b04b0905b6b0273",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/funky-2-death-sea-monster-lounge-2027-01-01-270044"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Resolutions are so 2000s Rave (18+)",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Ora Nightclub",
+    "producer": "",
+    "description": "A 2000s throwback night at Ora Seattle, with Y2K pop and sing-alongs. It's for anyone who wants to party like social media never existed.",
+    "url": "https://tickets.oraseattle.com/e/resolutions-are-so-2000s-rave-at-ora-level-one-2/tickets",
+    "event_url": "https://showout.ai/events/resolutions-are-so-2000s-ora-2027-01-01-282754",
+    "producer_url": "",
+    "ticket_url": "https://tickets.oraseattle.com/e/resolutions-are-so-2000s-rave-at-ora-level-one-2/tickets",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "2627b4b1f0cef81e",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/resolutions-are-so-2000s-ora-2027-01-01-282754"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Baby Powder • First Fridays",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "The Octopus Bar",
+    "producer": "The Octopus Bar",
+    "description": "Baby Powder hosts a club night at The Octopus Bar on first Fridays, with deep house, deep soulful, amapiano, and rotating DJs.",
+    "url": "https://theoctopusbar.com/events/first-friday-baby-powder",
+    "event_url": "https://showout.ai/events/baby-powder-first-fridays-the-octopus-bar-2027-01-01-292697",
+    "producer_url": "",
+    "ticket_url": "https://theoctopusbar.com/events/first-friday-baby-powder",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "fe465e45fc9dbb8b",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/baby-powder-first-fridays-the-octopus-bar-2027-01-01-292697"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Cuff Presents: Essex",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "The Cuff Complex",
+    "producer": "",
+    "description": "Essex, a Black queer open-format DJ and Queer/Bar resident, plays hip-hop, R&B, disco, house, reggaeton and Afrobeats on the dance floor at The Cuff…",
+    "url": "https://showout.ai/events/cuff-presents-essex-the-cuff-complex-2027-01-01-331744",
+    "event_url": "https://showout.ai/events/cuff-presents-essex-the-cuff-complex-2027-01-01-331744",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "43d372f78860ce2f",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/cuff-presents-essex-the-cuff-complex-2027-01-01-331744"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Day 1: A Hard Reset | Alan Fitzpatrick (UK)",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Massive",
+    "producer": "",
+    "description": "Alan Fitzpatrick, the UK techno and house artist behind We Are The Brave, makes his Massive debut at this New Year's Eve afters. Overwrite and TUNZ…",
+    "url": "https://www.tixr.com/groups/massive/events/day-1-a-hard-reset-alan-fitzpatrick-uk--219697",
+    "event_url": "https://showout.ai/events/day-1-a-hard-reset-alan-fitzpatrick-uk-massive-2027-01-01-353747",
+    "producer_url": "",
+    "ticket_url": "https://www.tixr.com/groups/massive/events/day-1-a-hard-reset-alan-fitzpatrick-uk--219697",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "7261a8945e977287",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/day-1-a-hard-reset-alan-fitzpatrick-uk-massive-2027-01-01-353747"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Atmosphérique with JENNGREEN ft. Sauna",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "The Timbre Room",
+    "producer": "The Timbre Room",
+    "description": "JENNGREEN and Sauna play at The Timbre Room. Sauna draws from Baja California dance-floors with overdriven breaks and percussive techno, while JENNGREEN brings her Detroit and Chicago roots into underground music.",
+    "url": "https://showout.ai/events/atmospherique-with-jenngreen-the-timbre-room-2027-01-01-369912",
+    "event_url": "https://showout.ai/events/atmospherique-with-jenngreen-the-timbre-room-2027-01-01-369912",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "d641bd8d4ac8394d",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/atmospherique-with-jenngreen-the-timbre-room-2027-01-01-369912"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Q'D UP feat. JAYCSZN & CIENNA J",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Sugar Hill",
+    "producer": "",
+    "description": "Q'D UP feat. JAYCSZN & CIENNA J — Concert, Sugar Hill, Friday, January 1, 2027.",
+    "url": "https://showout.ai/events/qd-up-feat-jaycszn-and-cienna-j-sugar-hill-2027-01-01-375111",
+    "event_url": "https://showout.ai/events/qd-up-feat-jaycszn-and-cienna-j-sugar-hill-2027-01-01-375111",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "d02437d35db6dbba",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/qd-up-feat-jaycszn-and-cienna-j-sugar-hill-2027-01-01-375111"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "MR.WORLDWIDE A PITBULL RAVE",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Cultura Seattle",
+    "producer": "",
+    "description": "A Pitbull-inspired dance party at Cultura Seattle, where bald caps are encouraged.",
+    "url": "https://www.eventbrite.com/e/mrworldwide-a-pitbull-rave-tickets-2007984127579",
+    "event_url": "https://showout.ai/events/mr-worldwide-a-pitbull-rave-cultura-seattle-2027-01-01-375669",
+    "producer_url": "",
+    "ticket_url": "https://www.eventbrite.com/e/mrworldwide-a-pitbull-rave-tickets-2007984127579",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "c199a8d09d250e3c",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/mr-worldwide-a-pitbull-rave-cultura-seattle-2027-01-01-375669"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "PUSSY PINK",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Cherry",
+    "producer": "",
+    "description": "PUSSY PINK — DJ Night, Cherry, Friday, January 1, 2027.",
+    "url": "https://tickets.kremwerk.com/event/kremwerk-pussy-pink-01-01-2027-2200/tickets/seg",
+    "event_url": "https://showout.ai/events/pussy-pink-cherry-2027-01-01-382921",
+    "producer_url": "",
+    "ticket_url": "https://tickets.kremwerk.com/event/kremwerk-pussy-pink-01-01-2027-2200/tickets/seg",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "183cbefd989f3e8c",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/pussy-pink-cherry-2027-01-01-382921"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "KIZOMBA Fly Friday (21+)",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "performance_dates": [
+      "2027-01-01"
+    ],
+    "venue": "Reverie Ballroom",
+    "producer": "",
+    "description": "DJ Farenji Spiral plays Kizomba, Ghetto Zouk, UrbanKiz, Semba, and Kompa music at Reverie Ballroom for a night of dancing.",
+    "url": "https://showout.ai/events/kizomba-fly-friday-21-reverie-ballroom-2027-01-01-30254",
+    "event_url": "https://showout.ai/events/kizomba-fly-friday-21-reverie-ballroom-2027-01-01-30254",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "5fcb6150cb4ab5a0",
+    "performance_occurrences": [
+      {
+        "date": "2027-01-01",
+        "event_url": "https://showout.ai/events/kizomba-fly-friday-21-reverie-ballroom-2027-01-01-30254"
+      }
+    ],
+    "sources": [
+      "Showout Seattle Daily"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Minus tide at Carkeek Park (−1.7 ft)",
+    "start_date": "2027-08-30",
+    "end_date": "2027-08-30",
+    "performance_dates": [
+      "2027-08-30"
+    ],
+    "venue": "Carkeek Park",
+    "producer": "",
+    "description": "A −1.7 ft low tide at 10:16 AM: good tide-pooling at Carkeek Park.",
+    "url": "https://showout.ai/events/minus-tide-at-carkeek-park-1-7-ft-carkeek-park-2027-08-30-87767",
+    "event_url": "https://showout.ai/events/minus-tide-at-carkeek-park-1-7-ft-carkeek-park-2027-08-30-87767",
+    "producer_url": "",
+    "ticket_url": "",
+    "producer_type": "aggregator",
+    "source_priority": 2,
+    "id": "7199c50881fca6ec",
+    "performance_occurrences": [
+      {
+        "date": "2027-08-30",
+        "event_url": "https://showout.ai/events/minus-tide-at-carkeek-park-1-7-ft-carkeek-park-2027-08-30-87767"
+      }
+    ],
+    "sources": [
+      "Showout Greenwood (Taproot backup)"
+    ],
+    "featured": false
+  },
+  {
+    "title": "The Velvet Tropicana",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "run_start_date": "2027-04-01",
+    "run_end_date": "2027-04-04",
+    "venue": "",
+    "producer": "Intiman Theatre",
+    "description": "The Velvet Tropicana The Velvet Tropicana will transform the theater into a neon-soaked 1990s Miami nightlife fantasy filled with dance, drag, and high-energy spectacle from Cabaret artists-in-residence BeautyBoiz. This revue is inspired by the nightclub in the classic film, The Birdcage, and features some of the most iconic queer talent Seattle has to offer. April 1 - 4 2027 Intiman Cabaret at the Erickson Theatre Buy Tickets",
+    "url": "https://www.intiman.org/",
+    "event_url": "https://www.intiman.org/",
+    "producer_url": "https://www.intiman.org/",
+    "ticket_url": "https://intiman.my.salesforce-sites.com/ticket#/events/a0SUP000002JGRJ2A4",
+    "performance_occurrences": [],
+    "id": "3a106614e00ee117",
+    "sources": [
+      "Intiman Theatre Official Productions"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Beowulf",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "run_start_date": "2027-04-04",
+    "run_end_date": "2027-04-11",
+    "venue": "",
+    "producer": "Intiman Theatre",
+    "description": "Beowulf Beowulf is the story of a good man living in dark times. A pillar in his community, Beowulf travels with his band of soldiers to kill a monster that is wreaking terror on a neighboring community. But this act of righteous violence awakens a deeper wound in the dark heart of the earth, and our hero is called upon again and again to protect his neighbors and his people. Return to a darker time in human history, when monsters hid in daylight, waiting until night to strike. The beloved classic comes to life in this all new adaption! April 4 -11 2027 Erickson Theatre Buy Tickets",
+    "url": "https://www.intiman.org/",
+    "event_url": "https://www.intiman.org/",
+    "producer_url": "https://www.intiman.org/",
+    "ticket_url": "https://intiman.my.salesforce-sites.com/ticket#/events/a0SUP000002JJVd2AO",
+    "performance_occurrences": [],
+    "id": "48f3007bc46fd961",
+    "sources": [
+      "Intiman Theatre Official Productions"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Scott Shoemaker's: PROBED!",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "run_start_date": "2027-04-14",
+    "run_end_date": "2027-04-17",
+    "venue": "",
+    "producer": "Intiman Theatre",
+    "description": "Scott Shoemaker's: PROBED! :PROBED! is a hilarious supernatural comedy that “deeply probes” the depths of paranormal phenomena. In this all new version of the show, Scott Shoemaker will be your host and guide for the evening, sharing strange and outrageous tales of the unknown, connections from beyond the grave, and scintillating signals from space! You’ll be transported by this extraterrestrial comedy with songs, dance, and video that will leave you convinced that the truth is out there. WAY out there. April 14 -17 2027 Erickson Theatre Buy Tickets",
+    "url": "https://www.intiman.org/",
+    "event_url": "https://www.intiman.org/",
+    "producer_url": "https://www.intiman.org/",
+    "ticket_url": "https://intiman.my.salesforce-sites.com/ticket#/events/a0SUP000002JJtp2AG",
+    "performance_occurrences": [],
+    "id": "4ea7984628c09855",
+    "sources": [
+      "Intiman Theatre Official Productions"
+    ],
+    "featured": false
+  },
+  {
+    "title": "Whidbey Island Film Festival",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Whidbey Island Center for the Arts",
+    "producer": "Whidbey Island Center for the Arts",
+    "description": "On the 100th anniversary of the Oscars, the Whidbey Island Film Festival presents Oscar winners from the past on the big screen, from 1927's Wings, the first Best Picture winner, to 2024's Wicked. The lineup includes Schindler's List, Forrest Gump, Cabaret, On the Waterfront, A River Runs Through It, and Hugo. The festival opens with a Red Carpet Opening and closes with the Festival Party, and includes The Art of the Score, a concert of film music performed by violinist Gloria Ferry-Brennan...",
+    "url": "https://www.broadwayworld.com/seattle/regional/Whidbey-Island-Film-Festival",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/Whidbey-Island-Film-Festival",
+    "run_start_date": "2027-01-21",
+    "run_end_date": "2027-01-31",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "f4beec159c692607",
+    "sources": [
+      "BroadwayWorld Seattle Regional Shows"
+    ],
+    "featured": false
+  },
+  {
+    "title": "SCMS Winter Festival 2027",
+    "start_date": null,
+    "end_date": null,
+    "performance_dates": [],
+    "venue": "Nordstrom Recital Hall at Benaroya Hall",
+    "producer": "Nordstrom Recital Hall at Benaroya Hall",
+    "description": "The Seattle Chamber Music Society presents its 2027 Winter Festival featuring six concerts of chamber music programmed by violinist James Ehnes. Highlights include performances of all three Robert Schumann string quartets alongside works by Bach, Borodin, Grieg, Kodály, Mozart, Schubert, Suk, and Tchaikovsky. Musicians include James Ehnes, Charles Richard-Hamelin, Tom Borrow, Erin Keefe, and Josef Špaček, among others. The Festival marks SCMS debuts for pianist Tom Borrow, violist Blythe Teh...",
+    "url": "https://www.broadwayworld.com/seattle/regional/SCMS-Winter-Festival-2027",
+    "event_url": "https://www.broadwayworld.com/seattle/regional/SCMS-Winter-Festival-2027",
+    "run_start_date": "2027-01-22",
+    "run_end_date": "2027-01-31",
+    "source_priority": 2,
+    "producer_type": "aggregator",
+    "producer_url": "",
+    "ticket_url": "",
+    "performance_occurrences": [],
+    "id": "8f74e80b92fb9e09",
     "sources": [
       "BroadwayWorld Seattle Regional Shows"
     ],
