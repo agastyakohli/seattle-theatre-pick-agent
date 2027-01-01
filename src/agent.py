@@ -962,6 +962,27 @@ def parse_taproot_theatre_page(soup, source):
     return results
 
 
+def showout_link_matches_title(anchor, href, title):
+    """Accept a detail-page destination only when its local card/context belongs to this event."""
+    wanted = title_tokens(title)
+    if len(wanted) < 2:
+        return False
+    url_words = title_tokens(urlparse(href).path.replace("-", " ").replace("_", " "))
+    label_words = title_tokens(anchor.get_text(" ", strip=True))
+    best = len(wanted & (url_words | label_words)) / len(wanted)
+    node = anchor
+    for _ in range(4):
+        node = node.parent if node else None
+        if not node:
+            break
+        context = clean(node.get_text(" ", strip=True))
+        if len(context) > 1200:
+            continue
+        context_words = title_tokens(context)
+        best = max(best, len(wanted & context_words) / len(wanted))
+    return best >= 0.5
+
+
 def parse_showout_listing_page(soup, source):
     """Read exact-dated theatre/comedy events from Showout listing pages.
 
@@ -1063,6 +1084,11 @@ def parse_showout_listing_page(soup, source):
                 label = clean(anchor.get_text(" ", strip=True)).casefold()
                 host = urlparse(href).netloc.casefold().removeprefix("www.")
                 if not href.startswith(("http://", "https://")):
+                    continue
+                # Detail pages can contain global recommendations and unrelated
+                # event links. Only accept destinations whose URL, label, or
+                # nearby card text identifies this exact production.
+                if not showout_link_matches_title(anchor, href, detail_title):
                     continue
                 if not ticket_url and ("get tickets" in label or "buy tickets" in label
                                        or is_ticketing_host(host)):
